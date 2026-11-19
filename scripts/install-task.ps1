@@ -43,7 +43,9 @@ if (-not (Test-Path (Join-Path $root 'package.json'))) {
 
 New-Item -ItemType Directory -Force -Path $logDir | Out-Null
 $logFile = Join-Path $logDir 'refresh.log'
-$command = "Set-Location -LiteralPath '$root'; npm run refresh *>> '$logFile'"
+# La redireccion la hace cmd.exe, no PowerShell: asi el registro queda en UTF-8
+# y los `npm notice` (stderr) no aparecen como falsos NativeCommandError.
+$command = "Set-Location -LiteralPath '$root'; Add-Content -LiteralPath '$logFile' -Encoding UTF8 ('=== ' + (Get-Date -Format s)); cmd.exe /d /c 'npm run refresh >> ""$logFile"" 2>&1'"
 
 $action = New-ScheduledTaskAction -Execute 'powershell.exe' `
   -Argument "-NoProfile -NonInteractive -WindowStyle Hidden -Command `"$command`"" `
