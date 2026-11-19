@@ -1,4 +1,4 @@
-export type SourceId = 'boe' | 'boc' | 'cabildo';
+export type SourceId = 'boe' | 'boc' | 'cabildo' | 'bop';
 
 export type Scope = 'estado' | 'canarias' | 'tenerife' | 'local-canarias' | 'otra';
 
@@ -49,7 +49,7 @@ export interface Offer {
   grupo: string | null;
   titulacion: string[];
   deadline: string | null;
-  deadlineBasis: 'texto' | 'estimado' | 'desconocido';
+  deadlineBasis: 'texto' | 'calculado' | 'estimado' | 'desconocido';
   deadlineQuote: string | null;
   deadlineDays: number | null;
   deadlineStatus: DeadlineStatus;

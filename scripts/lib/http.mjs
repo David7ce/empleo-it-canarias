@@ -21,7 +21,7 @@ export function sleep(ms) {
  * GET con reintentos y un User-Agent identificable.
  * Los 404 NO se reintentan: en el BOE significan "ese día no hubo boletín".
  */
-export async function get(url, { timeoutMs = 30000, retries = 2, headers = {}, accept = 'text/html' } = {}) {
+export async function get(url, { timeoutMs = 30000, retries = 2, headers = {}, accept = 'text/html', charset = null } = {}) {
   let lastError;
   for (let attempt = 0; attempt <= retries; attempt += 1) {
     const controller = new AbortController();
@@ -32,7 +32,7 @@ export async function get(url, { timeoutMs = 30000, retries = 2, headers = {}, a
         signal: controller.signal,
         redirect: 'follow',
       });
-      const body = await res.text();
+      const body = await decodeBody(res, charset);
       if (!res.ok) {
         if (res.status === 404 || res.status === 403 || res.status === 410) {
           throw new HttpError(url, res.status);
@@ -49,6 +49,32 @@ export async function get(url, { timeoutMs = 30000, retries = 2, headers = {}, a
     }
   }
   throw lastError ?? new Error(`Fallo de red en ${url}`);
+}
+
+/**
+ * Decodifica según la cabecera, el `<meta charset>` o el parámetro. El BOP de
+ * Santa Cruz sirve ISO-8859-1 con un `<meta>` que lo declara y sin cabecera,
+ * así que leerlo como UTF-8 convierte cada acento en basura.
+ */
+async function decodeBody(res, charset) {
+  const buffer = Buffer.from(await res.arrayBuffer());
+  let encoding = charset;
+  if (!encoding) {
+    const fromHeader = (res.headers.get('content-type') || '').match(/charset=([\w-]+)/i);
+    if (fromHeader) encoding = fromHeader[1];
+  }
+  if (!encoding) {
+    const head = buffer.subarray(0, 4096).toString('latin1');
+    const fromMeta = head.match(/charset\s*=\s*["']?([\w-]+)/i);
+    if (fromMeta) encoding = fromMeta[1];
+  }
+  const normalized = String(encoding || 'utf-8').toLowerCase();
+  if (normalized === 'utf-8' || normalized === 'utf8') return buffer.toString('utf8');
+  try {
+    return new TextDecoder(normalized).decode(buffer);
+  } catch {
+    return buffer.toString('utf8');
+  }
 }
 
 export async function getJson(url, options) {

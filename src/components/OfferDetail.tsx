@@ -29,6 +29,7 @@ const WHERE_LABELS: Record<string, string> = {
 export function OfferDetail({ offer, onClose, today }: Props) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [copied, setCopied] = useState(false);
+  const [linkCopied, setLinkCopied] = useState(false);
   const left = daysLeft(offer, today);
   const urgency = urgencyOf(offer, today);
 
@@ -50,6 +51,17 @@ export function OfferDetail({ offer, onClose, today }: Props) {
       setTimeout(() => setCopied(false), 1800);
     } catch {
       setCopied(false);
+    }
+  };
+
+  const copyLink = async () => {
+    const url = `${window.location.origin}${window.location.pathname}#/oferta/${encodeURIComponent(offer.id)}`;
+    try {
+      await navigator.clipboard.writeText(url);
+      setLinkCopied(true);
+      setTimeout(() => setLinkCopied(false), 1800);
+    } catch {
+      setLinkCopied(false);
     }
   };
 
@@ -123,6 +135,10 @@ export function OfferDetail({ offer, onClose, today }: Props) {
                   Descargar PDF
                 </a>
               )}
+              <button type="button" className="btn btn-ghost" onClick={copyLink} title="Enlace directo a esta ficha">
+                {linkCopied ? <IconCheck width={15} height={15} /> : <IconCopy width={15} height={15} />}
+                {linkCopied ? 'Enlace copiado' : 'Copiar enlace'}
+              </button>
             </div>
           </section>
 
@@ -138,7 +154,9 @@ export function OfferDetail({ offer, onClose, today }: Props) {
                 <p className="deadline-basis">
                   {offer.deadlineBasis === 'texto'
                     ? 'Fecha final citada literalmente en la convocatoria.'
-                    : `Calculado como ${offer.deadlineDays} días hábiles desde el día siguiente a la publicación. No descuenta festivos: puede variar en uno o dos días.`}
+                    : offer.deadlineBasis === 'calculado'
+                      ? `Calculado como ${offer.deadlineDays} días hábiles desde el día siguiente a la publicación, descontando fines de semana y festivos de Canarias y Tenerife (festivos locales del municipio no incluidos).`
+                      : `Calculado como ${offer.deadlineDays} días hábiles desde el día siguiente a la publicación, descontando solo fines de semana: el año no está verificado en el calendario de festivos.`}
                 </p>
                 {offer.deadlineQuote && <blockquote>{offer.deadlineQuote}</blockquote>}
               </div>

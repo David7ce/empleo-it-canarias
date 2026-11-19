@@ -63,6 +63,39 @@ GET https://tenerife.es/convocatorias-de-empleo-publico
   cascarón de la SPA. Por eso el plazo del Cabildo se consulta siempre en la
   sede, y la app lo dice.
 
+## BOP — Boletín Oficial de la Provincia de Santa Cruz de Tenerife
+
+```
+GET https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=AAAA-MM-DD
+GET https://bopsantacruzdetenerife.es/boletines/AAAA/D-M-AA/D-M-AA.pdf
+```
+
+- El parámetro debe ser una **fecha real de publicación**. Si ese día no hubo
+  boletín devuelve la plantilla vacía (sin número, sin fecha, sin anuncios); por
+  eso se pide día a día dentro de la ventana y se descartan las vacías.
+- La página declara `charset=iso-8859-1` y no manda cabecera de charset: hay que
+  decodificar como latin-1 o cada acento se rompe.
+- Estructura: secciones (`II. ADMINISTRACION DE LA COMUNIDAD AUTONOMA`,
+  `III. ADMINISTRACION LOCAL`) y, dentro, organismo en mayúsculas y anuncios en
+  líneas que empiezan por `- `.
+- **No hay enlace por anuncio ni texto completo**: el detalle está en el PDF del
+  boletín. Se indexa el título (que en el BOP sí nombra la plaza) y se enlaza al
+  sumario y al PDF; el plazo queda «sin dato».
+- 90 días ≈ 40 boletines y ~250 anuncios de empleo; el resto son anuncios
+  urbanísticos, de tráfico y de subvenciones, que no entran en el corpus.
+
+## Festivos
+
+`scripts/lib/holidays.mjs` contiene los festivos de Canarias y de Tenerife de
+2026 y 2027, con su fuente. Comprobaciones que conviene no olvidar:
+
+- En Canarias **el 6 de diciembre de 2026 no es festivo**: el descanso se
+  trasladó al 30 de mayo. La lista se escribe fecha a fecha por esto.
+- 2 de febrero es festivo insular en Tenerife (Candelaria).
+- 2026: Resolución de 17/10/2025 (BOE-A-2025-21667) y Decreto 61/2025.
+- 2027: Resolución de 8/10/2026 (BOE-A-2026-21254) y Decreto 115/2026.
+- Los dos festivos locales de cada municipio **no** se descuentan.
+
 ## Fuentes consultadas a mano
 
 | Fuente | Por qué no se indexa |
@@ -71,7 +104,6 @@ GET https://tenerife.es/convocatorias-de-empleo-publico
 | Oferta de Empleo Público canaria | Marco anual de plazas, no convocatorias. |
 | Servicio Canario de Empleo | Parte del servicio exige demanda registrada; no se accede a cuentas. |
 | Sede del Cabildo | SPA Angular sin HTML de detalle (ver arriba). |
-| BOP de Santa Cruz de Tenerife (`bopsantacruzdetenerife.es`) | PDFs por número sin listado estable por materia. Pendiente de adaptador. |
 | Punto de Acceso General (`administracion.gob.es/empleopublico`) | Buscador con formulario; el BOE ya cubre la publicación oficial. |
 
 ## Añadir otro cabildo
@@ -83,7 +115,8 @@ No hay un formato común. Pasos:
    `collect<Cabildo>({ cache, seen, log })` que devuelva `{ offers, corpus, stats, seen }`
    como el de Tenerife.
 3. Registrarlo en `scripts/lib/sources.mjs` y en `scripts/ingest.mjs`
-   (`--sources`).
+   (`--sources`), y añadir su `SourceId` en `src/lib/types.ts` y sus colores en
+   `src/styles.css`.
 4. Añadir su fixture y sus pruebas en `test/`.
 5. Si no publica plazo, dejarlo a `null` con `openByPortal: true` y enlazar al
    trámite: no inventar una fecha.

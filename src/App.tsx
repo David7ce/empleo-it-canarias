@@ -2,6 +2,8 @@ import { useEffect, useMemo, useState } from 'react';
 import offersRaw from '../data/offers.json';
 import sourcesRaw from '../data/sources.json';
 import type { CorpusItem, Offer, OffersPayload, SourceId, SourcesPayload } from './lib/types';
+import { downloadFile, exportFilename, toCsv, toIcs, toJson } from './lib/export';
+import { decodeCorpus, type CorpusPayload } from './lib/corpus';
 import {
   FAMILY_LABELS,
   LEVEL_LABELS,
@@ -29,7 +31,7 @@ type LevelFilter = 'todas' | 'claras';
 type ScopeFilter = 'canarias' | 'todas';
 type SortMode = 'recientes' | 'plazo' | 'plazas';
 
-const ALL_SOURCES: SourceId[] = ['boe', 'boc', 'cabildo'];
+const ALL_SOURCES: SourceId[] = ['boe', 'boc', 'cabildo', 'bop'];
 
 export function App() {
   const [view, setView] = useState<View>('ofertas');
@@ -40,6 +42,8 @@ export function App() {
   const [level, setLevel] = useState<LevelFilter>('claras');
   const [scope, setScope] = useState<ScopeFilter>('canarias');
   const [sort, setSort] = useState<SortMode>('plazo');
+  const [titulacion, setTitulacion] = useState('');
+  const [onlyFree, setOnlyFree] = useState(false);
   const [selected, setSelected] = useState<Offer | null>(null);
 
   const [corpus, setCorpus] = useState<CorpusItem[] | null>(null);
@@ -48,6 +52,38 @@ export function App() {
 
   const today = useMemo(() => new Date(), []);
   const freshness = dataFreshness(payload.generatedAt);
+
+  // Enlaces profundos: #/oferta/<id> abre la ficha directamente y permite
+  // guardarla o compartirla. Al cerrar se limpia el hash sin recargar.
+  useEffect(() => {
+    const apply = () => {
+      const match = window.location.hash.match(/^#\/oferta\/(.+)$/);
+      if (!match) return;
+      const id = decodeURIComponent(match[1]);
+      const found = payload.offers.find((offer) => offer.id === id);
+      if (found) setSelected(found);
+    };
+    apply();
+    window.addEventListener('hashchange', apply);
+    return () => window.removeEventListener('hashchange', apply);
+  }, []);
+
+  const openOffer = (offer: Offer) => {
+    setSelected(offer);
+    history.replaceState(null, '', `#/oferta/${encodeURIComponent(offer.id)}`);
+  };
+
+  const closeOffer = () => {
+    setSelected(null);
+    history.replaceState(null, '', `${window.location.pathname}${window.location.search}`);
+  };
+
+  const exportAs = (kind: 'csv' | 'json' | 'ics') => {
+    if (!filtered.length) return;
+    if (kind === 'csv') downloadFile(exportFilename('csv'), toCsv(filtered), 'text/csv');
+    if (kind === 'json') downloadFile(exportFilename('json'), toJson(filtered, payload.generatedAt), 'application/json');
+    if (kind === 'ics') downloadFile(exportFilename('ics'), toIcs(filtered), 'text/calendar');
+  };
 
   const loadCorpus = () => {
     if (corpus || corpusLoading) return;
@@ -58,7 +94,7 @@ export function App() {
         if (!response.ok) throw new Error(`HTTP ${response.status}`);
         return response.json();
       })
-      .then((data: { items: CorpusItem[] }) => setCorpus(data.items))
+      .then((data: CorpusPayload) => setCorpus(decodeCorpus(data)))
       .catch((error: Error) => setCorpusError(error.message))
       .finally(() => setCorpusLoading(false));
   };
@@ -76,10 +112,21 @@ export function App() {
         if (!sourceFilter.has(offer.source)) return false;
         if (scope === 'canarias' && !['canarias', 'local-canarias', 'tenerife'].includes(offer.scope)) return false;
         if (level === 'claras' && offer.it.level === 'posible') return false;
+        if (onlyFree && offer.access !== 'libre') return false;
+        if (titulacion && !offer.titulacion.includes(titulacion)) return false;
         return true;
       }),
-    [sourceFilter, scope, level],
+    [sourceFilter, scope, level, onlyFree, titulacion],
   );
+
+  // Titulaciones realmente presentes, para no ofrecer una lista inventada.
+  const titulaciones = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const offer of payload.offers) {
+      for (const title of offer.titulacion) counts.set(title, (counts.get(title) ?? 0) + 1);
+    }
+    return [...counts.entries()].sort((a, b) => b[1] - a[1]);
+  }, []);
 
   const families = useMemo(() => {
     const counts = new Map<string, number>();
@@ -179,6 +226,8 @@ export function App() {
     setLevel('claras');
     setScope('canarias');
     setSort('plazo');
+    setTitulacion('');
+    setOnlyFree(false);
   };
 
   return (
@@ -200,7 +249,7 @@ export function App() {
           </span>
           <div>
             <h1>Empleo TIC Canarias</h1>
-            <p>Convocatorias verificadas del BOE, el BOC y el Cabildo de Tenerife</p>
+            <p>Convocatorias verificadas del BOE, el BOC, el Cabildo y el BOP de Tenerife</p>
           </div>
         </div>
         <div className="header-tools">
@@ -305,14 +354,29 @@ export function App() {
                 </select>
               </label>
 
-              <label className="select-field">
-                <span>Orden</span>
-                <select value={sort} onChange={(event) => setSort(event.target.value as SortMode)}>
-                  <option value="plazo">Por plazo</option>
-                  <option value="recientes">Más recientes</option>
-                  <option value="plazas">Más plazas</option>
-                </select>
-              </label>
+              {titulaciones.length > 0 && (
+                <label className="select-field">
+                  <span>Mi titulación</span>
+                  <select value={titulacion} onChange={(event) => setTitulacion(event.target.value)}>
+                    <option value="">Cualquiera</option>
+                    {titulaciones.map(([title, count]) => (
+                      <option key={title} value={title}>
+                        {title} ({count})
+                      </option>
+                    ))}
+                  </select>
+                </label>
+              )}
+
+              <button
+                type="button"
+                className={`chip ${onlyFree ? 'on' : ''}`}
+                onClick={() => setOnlyFree((value) => !value)}
+                aria-pressed={onlyFree}
+                title="Oculta las convocatorias de promoción interna y libre designación"
+              >
+                Solo acceso libre
+              </button>
             </div>
 
             {families.length > 1 && (
@@ -352,6 +416,23 @@ export function App() {
                   {plural(hiddenByLevel, 'posible oculta', 'posibles ocultas')}
                 </button>
               )}
+              <div className="export-group" role="group" aria-label="Exportar resultados">
+                <button type="button" className="btn btn-ghost" onClick={() => exportAs('csv')} disabled={!filtered.length}>
+                  CSV
+                </button>
+                <button type="button" className="btn btn-ghost" onClick={() => exportAs('json')} disabled={!filtered.length}>
+                  JSON
+                </button>
+                <button
+                  type="button"
+                  className="btn btn-ghost"
+                  onClick={() => exportAs('ics')}
+                  disabled={!filtered.some((offer) => offer.deadline)}
+                  title="Calendario con el día de cierre de las convocatorias visibles"
+                >
+                  Calendario .ics
+                </button>
+              </div>
               <select value={sort} onChange={(event) => setSort(event.target.value as SortMode)} aria-label="Ordenar por">
                 <option value="plazo">Ordenar: por plazo</option>
                 <option value="recientes">Ordenar: más recientes</option>
@@ -365,7 +446,7 @@ export function App() {
 
           <div className="offer-list">
             {filtered.map((offer) => (
-              <OfferCard key={offer.id} offer={offer} onOpen={setSelected} today={today} />
+              <OfferCard key={offer.id} offer={offer} onOpen={openOffer} today={today} />
             ))}
             {filtered.length === 0 && (
               <div className="empty">
@@ -470,7 +551,7 @@ export function App() {
         </span>
       </footer>
 
-      {selected && <OfferDetail offer={selected} onClose={() => setSelected(null)} today={today} />}
+      {selected && <OfferDetail offer={selected} onClose={closeOffer} today={today} />}
     </div>
   );
 }

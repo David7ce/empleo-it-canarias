@@ -9,6 +9,9 @@
     "build": "tsc -b && vite build",
     "preview": "vite preview",
     "test": "vitest run",
+    "test:live": "node scripts/live-check.mjs",
+    "task:install": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/install-task.ps1",
+    "task:remove": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/install-task.ps1 -Uninstall",
     "ingest": "node scripts/ingest.mjs",
     "refresh": "npm run ingest && npm run build"
   },

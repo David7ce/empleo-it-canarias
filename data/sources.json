@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-19T00:51:52.329Z",
+  "generatedAt": "2026-11-19T02:09:55.277Z",
   "sources": [
     {
       "id": "boe",
@@ -32,7 +32,18 @@
       "scope": "Cabildo Insular de Tenerife",
       "what": "Convocatorias de empleo público abiertas del Cabildo, enlazadas a su trámite en la sede electrónica.",
       "method": "HTML del portal institucional (listado de convocatorias abiertas)",
-      "caveat": "El portal no publica la fecha de la convocatoria ni el plazo: se muestra la fecha en que la app la detectó y el enlace a la sede, que es la única fuente válida para presentarse."
+      "caveat": "El portal no publica la fecha de la convocatoria ni el plazo: se muestra la fecha en que la app la detectó y el enlace a la sede, que es la única fuente válida para presentarse. Cuando el listado solo muestra «Grupo A/E», el título se reconstruye del enlace y puede perder acentos."
+    },
+    {
+      "id": "bop",
+      "label": "BOP Tenerife",
+      "longLabel": "Boletín Oficial de la Provincia de Santa Cruz de Tenerife",
+      "url": "https://bopsantacruzdetenerife.es/bopsc2/main1.php",
+      "api": "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente={AAAA-MM-DD}",
+      "scope": "Ayuntamientos y entidades locales de la provincia de Santa Cruz de Tenerife",
+      "what": "Anuncios de la administración local de la provincia: convocatorias de plazas, procesos selectivos y bolsas de empleo de ayuntamientos y organismos.",
+      "method": "HTML del sumario diario (ISO-8859-1) + PDF del boletín",
+      "caveat": "El sumario da el título del anuncio, no su texto: no se puede leer el plazo. Cada fila enlaza al sumario y al PDF oficiales del boletín, donde están las bases."
     }
   ],
   "manualSources": [
@@ -61,12 +72,6 @@
       "whyNotIndexed": "La sede es una aplicación Angular sin HTML de detalle; se enlaza cada convocatoria a su trámite."
     },
     {
-      "label": "BOP de Santa Cruz de Tenerife",
-      "url": "https://bopsantacruzdetenerife.es/",
-      "what": "Boletín Oficial de la Provincia: anuncios de ayuntamientos y entidades locales de la provincia.",
-      "whyNotIndexed": "Publica en PDF y no ofrece un listado por materia estable; empieza a prepararse un adaptador."
-    },
-    {
       "label": "Punto de Acceso General · empleo público",
       "url": "https://administracion.gob.es/empleopublico/resultados-empleo",
       "what": "Buscador del Estado que reúne convocatorias de todas las administraciones.",
@@ -74,48 +79,58 @@
     }
   ],
   "report": {
-    "generatedAt": "2026-11-19T00:51:52.329Z",
+    "generatedAt": "2026-11-19T02:09:55.277Z",
     "window": {
-      "days": 30,
-      "from": "2026-10-21",
+      "days": 90,
+      "from": "2026-08-22",
       "to": "2026-11-19"
     },
     "sources": {
       "boe": {
         "ok": true,
-        "ms": 2159,
-        "days": 25,
-        "daysWithoutBulletin": 5,
-        "items": 849,
-        "itCandidates": 1,
-        "textFetched": 5,
+        "ms": 9560,
+        "days": 76,
+        "daysWithoutBulletin": 14,
+        "items": 2279,
+        "itCandidates": 4,
+        "textFetched": 11,
         "errors": [],
-        "offers": 1
+        "offers": 4
       },
       "boc": {
         "ok": true,
-        "ms": 503,
-        "bulletins": 24,
-        "items": 443,
-        "itCandidates": 3,
-        "textFetched": 102,
+        "ms": 967,
+        "bulletins": 65,
+        "items": 1015,
+        "itCandidates": 4,
+        "textFetched": 223,
         "errors": [],
-        "daysWithoutBulletin": 6,
-        "offers": 3
+        "daysWithoutBulletin": 25,
+        "offers": 4
       },
       "cabildo": {
         "ok": true,
-        "ms": 19,
+        "ms": 16,
         "items": 32,
         "itCandidates": 4,
         "errors": [],
         "offers": 4
+      },
+      "bop": {
+        "ok": true,
+        "ms": 246,
+        "days": 40,
+        "daysWithoutBulletin": 50,
+        "items": 1438,
+        "employmentItems": 251,
+        "offers": 4,
+        "errors": []
       }
     },
     "errors": []
   },
   "cache": {
-    "hits": 133,
-    "misses": 25
+    "hits": 391,
+    "misses": 76
   }
 }

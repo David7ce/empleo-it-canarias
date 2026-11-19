@@ -83,10 +83,11 @@ export function OfferCard({ offer, onOpen, today }: Props) {
         ))}
       </div>
 
-      {offer.deadlineBasis === 'estimado' && offer.deadline && (
+      {offer.deadline && offer.deadlineBasis !== 'texto' && (
         <p className="offer-note">
-          Plazo estimado: {formatDate(offer.deadline)} ({offer.deadlineDays} días hábiles desde la publicación, sin descontar
-          festivos).
+          {offer.deadlineBasis === 'calculado' ? 'Plazo calculado' : 'Plazo estimado'}: {formatDate(offer.deadline)} ({offer.deadlineDays}{' '}
+          días hábiles desde la publicación
+          {offer.deadlineBasis === 'calculado' ? ', descontando fines de semana y festivos de Canarias y Tenerife' : ', solo fines de semana'}).
         </p>
       )}
 

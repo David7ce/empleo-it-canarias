@@ -1,19 +1,20 @@
 {
-  "generatedAt": "2026-11-19T00:51:52.329Z",
+  "generatedAt": "2026-11-19T02:09:55.277Z",
   "window": {
-    "days": 30,
-    "from": "2026-10-21",
+    "days": 90,
+    "from": "2026-08-22",
     "to": "2026-11-19"
   },
   "counts": {
-    "offers": 8,
-    "corpus": 1324,
+    "offers": 16,
+    "corpus": 3577,
     "bySource": {
       "cabildo": 4,
-      "boc": 3,
-      "boe": 1
+      "boc": 4,
+      "boe": 4,
+      "bop": 4
     },
-    "open": 8
+    "open": 11
   },
   "offers": [
     {
@@ -231,8 +232,8 @@
       "titulacion": [
         "Titulación universitaria de grado"
       ],
-      "deadline": "2026-12-18",
-      "deadlineBasis": "estimado",
+      "deadline": "2026-12-21",
+      "deadlineBasis": "calculado",
       "deadlineQuote": "El plazo de presentación de instancias será de (20) veinte días hábiles contados desde el día siguiente al de la publicación del anuncio de la convocatoria en el Boletín Oficial del Estado.",
       "deadlineDays": 20,
       "it": {
@@ -327,6 +328,48 @@
       "classifierVersion": 6
     },
     {
+      "source": "bop",
+      "officialId": "BOP-SCT-2026-11-06-49c67002",
+      "title": "Anuncio relativo a la convocatoria pública y las Bases para la provisión, por el sistema de libre designación, del puesto de trabajo FC1272 “Jefe/a de Servicio Técnico de Planificación TIC y Soporte al Dato”",
+      "organism": "CABILDO INSULAR DE TENERIFE",
+      "scope": "local-canarias",
+      "place": "Tenerife",
+      "publishedAt": "2026-11-06",
+      "bulletin": "BOP Santa Cruz de Tenerife núm. 133 · 2026-11-06",
+      "section": "III. ADMINISTRACION LOCAL",
+      "url": "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-11-06",
+      "pdfUrl": "https://bopsantacruzdetenerife.es/boletines/2026/6-11-26/6-11-26.pdf",
+      "plazas": null,
+      "access": "libre-designacion",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "probable",
+        "families": [
+          "gestion-tic"
+        ],
+        "reasons": [
+          {
+            "term": "tic",
+            "family": "gestion-tic",
+            "where": "titulo",
+            "weight": 3
+          }
+        ],
+        "score": 9,
+        "plazaNames": []
+      },
+      "excerpt": "Anuncio relativo a la convocatoria pública y las Bases para la provisión, por el sistema de libre designación, del puesto de trabajo FC1272 “Jefe/a de Servicio Técnico de Planificación TIC y Soporte al Dato”",
+      "hasFullText": false,
+      "id": "bop:BOP-SCT-2026-11-06-49c67002",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 6
+    },
+    {
       "source": "boc",
       "officialId": "BOC-A-2026-217-3723",
       "title": "Secretaría General Técnica.- Resolución de 16 de octubre de 2026, por la que se convoca, por el procedimiento de libre designación, la provisión del puesto de trabajo n.º 13367510, denominado Jefatura de Servicio de Sistemas Económico-Financieros, adscrito a la Intervención General de esta Consejería.",
@@ -342,8 +385,8 @@
       "access": "libre-designacion",
       "grupo": null,
       "titulacion": [],
-      "deadline": "2026-11-19",
-      "deadlineBasis": "estimado",
+      "deadline": "2026-11-20",
+      "deadlineBasis": "calculado",
       "deadlineQuote": "Segunda.- De conformidad con lo dispuesto en el artículo 78.3 de la Ley 2/1987, de 30 de marzo, de la Función Pública Canaria, los puestos de trabajo de libre designación se proveerán mediante convocatoria pública anunciada en el Boletín Oficial de Canarias, indicando la denominación, nivel, localización, así como los requisitos mínimos exigibles a las personas funcionarias que aspiren a desempeñarlos, concediéndose",
       "deadlineDays": 15,
       "it": {
@@ -411,8 +454,8 @@
       "access": "libre-designacion",
       "grupo": null,
       "titulacion": [],
-      "deadline": "2026-11-19",
-      "deadlineBasis": "estimado",
+      "deadline": "2026-11-20",
+      "deadlineBasis": "calculado",
       "deadlineQuote": "Segunda.- De conformidad con lo dispuesto en el artículo 78.3 de la Ley 2/1987, de 30 de marzo, de la Función Pública Canaria, los puestos de trabajo de libre designación se proveerán mediante convocatoria pública anunciada en el Boletín Oficial de Canarias, indicando la denominación, nivel, localización, así como los requisitos mínimos exigibles a las personas funcionarias que aspiren a desempeñarlos, concediéndose",
       "deadlineDays": 15,
       "it": {
@@ -455,6 +498,395 @@
       "hasFullText": true,
       "id": "boc:BOC-A-2026-217-3724",
       "deadlineStatus": "abierta",
+      "classifierVersion": 6
+    },
+    {
+      "source": "boe",
+      "officialId": "BOE-A-2026-21474",
+      "title": "Resolución de 8 de octubre de 2026, de la Secretaría General del Senado, por la que se convoca proceso selectivo para la provisión, por turno libre y de discapacidad, de plazas de Técnico/a Superior de Tecnologías de la Información.",
+      "organism": "Cortes Generales",
+      "scope": "estado",
+      "place": "Cortes Generales",
+      "publishedAt": "2026-10-15",
+      "bulletin": "BOE núm. 256 — 15 de octubre de 2026",
+      "section": "II.B Oposiciones y concursos",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-21474",
+      "pdfUrl": "https://www.boe.es/boe/dias/2026/10/15/pdfs/BOE-A-2026-21474.pdf",
+      "plazas": 3,
+      "access": "promocion-interna",
+      "grupo": null,
+      "titulacion": [
+        "Titulación universitaria de grado"
+      ],
+      "deadline": "2026-11-09",
+      "deadlineBasis": "calculado",
+      "deadlineQuote": "Las solicitudes para tomar parte en este proceso de selección se presentarán dentro del plazo de quince días hábiles, contados desde las 10:00 horas del día siguiente al de la publicación de la presente convocatoria en el «Boletín Oficial de las Cortes Generales (Sección Senado)».",
+      "deadlineDays": 15,
+      "it": {
+        "level": "probable",
+        "families": [
+          "gestion-tic",
+          "desarrollo",
+          "sistemas",
+          "ciberseguridad",
+          "datos",
+          "redes"
+        ],
+        "reasons": [
+          {
+            "term": "tecnologias de la informacion",
+            "family": "gestion-tic",
+            "where": "titulo",
+            "weight": 4
+          },
+          {
+            "term": "desarrollo de software",
+            "family": "desarrollo",
+            "where": "texto",
+            "weight": 5
+          },
+          {
+            "term": "desarrollo de aplicaciones",
+            "family": "desarrollo",
+            "where": "texto",
+            "weight": 5
+          },
+          {
+            "term": "administracion de sistemas",
+            "family": "sistemas",
+            "where": "texto",
+            "weight": 5
+          },
+          {
+            "term": "redes de comunicaciones",
+            "family": "redes",
+            "where": "texto",
+            "weight": 5
+          },
+          {
+            "term": "big data",
+            "family": "datos",
+            "where": "texto",
+            "weight": 5
+          }
+        ],
+        "score": 47,
+        "plazaNames": [
+          "Técnico/a Superior de Tecnologías de la Información"
+        ]
+      },
+      "excerpt": "de la convocatoria, superen las pruebas selectivas y, en su momento, acrediten el indicado grado de discapacidad, así como la compatibilidad con el desempeño de las tareas y funciones correspondientes. Si dicha plaza no se cubriera incrementará el turno libre.…",
+      "hasFullText": true,
+      "id": "boe:BOE-A-2026-21474",
+      "deadlineStatus": "cerrada",
+      "classifierVersion": 6
+    },
+    {
+      "source": "boc",
+      "officialId": "BOC-A-2026-200-3442",
+      "title": "Dirección General de la Función Pública.- Resolución de 19 de septiembre 2026, por la que se hace pública la relación de personas aspirantes seleccionadas en las pruebas selectivas para ingresar, por el sistema general de acceso libre, en el Cuerpo Facultativo Técnico de Grado Medio, Escala de Arquitectura e Ingeniería Técnica, Especialidad de Ingeniería Técnica de Telecomunicaciones (Grupo A, Subgrupo A2), de la Administración Pública de la Comunidad Autónoma de Canarias, convocadas por Resolución de 28 de noviembre de 2024, y se les ofertan puestos de trabajo a los efectos de manifestar sus preferencias.",
+      "organism": "Consejería de Presidencia, Administraciones Públicas, Justicia y Seguridad",
+      "scope": "canarias",
+      "place": "Canarias",
+      "publishedAt": "2026-10-06",
+      "bulletin": "BOC núm. 200 · 06/10/2026",
+      "section": "II. Autoridades y personal · Oposiciones y concursos",
+      "url": "https://www.gobiernodecanarias.org/boc/2026/200/3442.html",
+      "pdfUrl": "https://sede.gobiernodecanarias.org/boc/boc-a-2026-200-3442.pdf",
+      "plazas": null,
+      "access": "libre",
+      "grupo": "A",
+      "titulacion": [
+        "Titulación universitaria de grado"
+      ],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "probable",
+        "families": [
+          "redes"
+        ],
+        "reasons": [
+          {
+            "term": "telecomunicaciones",
+            "family": "redes",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "exigidos, tanto en el apartado 7.º de las bases generales como en el apartado 3.º de las bases específicas contenidas en el anexo de la Resolución de 28 de noviembre de 2024 (BOC n.º 239, de 29.11.2024), conforme al procedimiento recogido en el punto 3 del apartado 18 de las citadas bases generales.…",
+      "hasFullText": true,
+      "id": "boc:BOC-A-2026-200-3442",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 6
+    },
+    {
+      "source": "boe",
+      "officialId": "BOE-A-2026-19566",
+      "title": "Resolución de 12 de septiembre de 2026, de la Dirección de la Agencia Española de Supervisión de Inteligencia Artificial, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
+      "organism": "Ministerio para la Transformación Digital y de la Función Pública",
+      "scope": "estado",
+      "place": "Ministerio para la Transformación Digital y de la Función Pública",
+      "publishedAt": "2026-09-21",
+      "bulletin": "BOE núm. 233 — 21 de septiembre de 2026",
+      "section": "II.B Oposiciones y concursos",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-19566",
+      "pdfUrl": "https://www.boe.es/boe/dias/2026/09/21/pdfs/BOE-A-2026-19566.pdf",
+      "plazas": null,
+      "access": "libre-designacion",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": "2026-10-02",
+      "deadlineBasis": "estimado",
+      "deadlineQuote": "Los interesados dirigirán sus solicitudes, que deberán ajustarse al modelo que figura en el anexo II, a la Dirección de la Agencia Española de Supervisión de Inteligencia Artificial, dentro del plazo de diez días naturales contados a partir del siguiente al de la publicación de esta convocatoria en el «Boletín Oficial del Estado».",
+      "deadlineDays": 10,
+      "it": {
+        "level": "probable",
+        "families": [
+          "datos"
+        ],
+        "reasons": [
+          {
+            "term": "inteligencia artificial",
+            "family": "datos",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "que se establecen para el desempeño del mismo. Segunda. Los interesados dirigirán sus solicitudes, que deberán ajustarse al modelo que figura en el anexo II, a la Dirección de la Agencia Española de Supervisión de Inteligencia Artificial, dentro del plazo de diez días naturales contados a partir del siguiente al de la publicación de esta convocatoria en el «Boletín Oficial del Estado».…",
+      "hasFullText": true,
+      "id": "boe:BOE-A-2026-19566",
+      "deadlineStatus": "cerrada",
+      "classifierVersion": 6
+    },
+    {
+      "source": "bop",
+      "officialId": "BOP-SCT-2026-09-11-9de2c1de",
+      "title": "Anuncio relativo a Decreto dictado por la Concejalía Delegada en materia de Recursos Humanos con fecha 18 de agosto de 2026, mediante el que se aprueban las Bases específicas que rigen la convocatoria para la provisión del puesto de trabajo denominado “Coordinador/a Tecnológico/a de Canales de Atención”, adscrito al Servicio Técnico de Administración Electrónica y Tecnología, Escala de Administración Especial, Subescala Técnica Media, Grupo de Clasificación Profesional A, Subgrupo A2, vinculado a plazas de Ingeniero/a Técnico/a en Informática de Gestión, Ingeniero/a Técnico/a en Informática de Sistemas, Diplomado/a en Informática o Ingeniero/a Técnico/a de Telecomunicaciones, por el procedimiento de concurso general",
+      "organism": "AYUNTAMIENTO DE SANTA CRUZ DE TENERIFE",
+      "scope": "local-canarias",
+      "place": "Tenerife",
+      "publishedAt": "2026-09-11",
+      "bulletin": "BOP Santa Cruz de Tenerife núm. 109 · 2026-09-11",
+      "section": "III. ADMINISTRACION LOCAL",
+      "url": "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-09-11",
+      "pdfUrl": "https://bopsantacruzdetenerife.es/boletines/2026/11-9-26/11-9-26.pdf",
+      "plazas": null,
+      "access": "concurso",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "gestion-tic",
+          "redes",
+          "electronica",
+          "sistemas"
+        ],
+        "reasons": [
+          {
+            "term": "telecomunicaciones",
+            "family": "redes",
+            "where": "titulo",
+            "weight": 5
+          },
+          {
+            "term": "administracion electronica",
+            "family": "gestion-tic",
+            "where": "titulo",
+            "weight": 4
+          },
+          {
+            "term": "informatica",
+            "family": "gestion-tic",
+            "where": "titulo",
+            "weight": 4
+          },
+          {
+            "term": "electronica",
+            "family": "electronica",
+            "where": "titulo",
+            "weight": 4
+          },
+          {
+            "term": "sistemas",
+            "family": "sistemas",
+            "where": "titulo",
+            "weight": 2
+          }
+        ],
+        "score": 81,
+        "plazaNames": []
+      },
+      "excerpt": "Anuncio relativo a Decreto dictado por la Concejalía Delegada en materia de Recursos Humanos con fecha 18 de agosto de 2026, mediante el que se aprueban las Bases específicas que rigen la convocatoria para la provisión del puesto de trabajo denominado “Coordinador/a Tecnológico/a de Canales de Atención”, adscrito al Servicio Técnico de Administración Electrónica y Tecnología, Escala de Administración Especial, Subescala Técnica Media, Grupo de Clasificación Profesional A, Subgrupo A2, vinculado a plazas de Ingeniero/a Técnico/a en Informática de Gestión, Ingeniero/a Técnico/a en Informática de Sistemas, Diplomado/a en Informática o Ingeniero/a Técnico/a de Telecomunicaciones, por el procedimiento de concurso general",
+      "hasFullText": false,
+      "id": "bop:BOP-SCT-2026-09-11-9de2c1de",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 6
+    },
+    {
+      "source": "boe",
+      "officialId": "BOE-A-2026-18783",
+      "title": "Resolución de 3 de septiembre de 2026, de la Secretaría de Estado de Digitalización e Inteligencia Artificial, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
+      "organism": "Ministerio para la Transformación Digital y de la Función Pública",
+      "scope": "estado",
+      "place": "Ministerio para la Transformación Digital y de la Función Pública",
+      "publishedAt": "2026-09-08",
+      "bulletin": "BOE núm. 222 — 8 de septiembre de 2026",
+      "section": "II.B Oposiciones y concursos",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18783",
+      "pdfUrl": "https://www.boe.es/boe/dias/2026/09/08/pdfs/BOE-A-2026-18783.pdf",
+      "plazas": null,
+      "access": "libre-designacion",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": "2026-09-18",
+      "deadlineBasis": "estimado",
+      "deadlineQuote": "Las personas interesadas dirigirán sus solicitudes, que deberán ajustarse al modelo que figura en el anexo II, a la Subsecretaría para la Transformación Digital y de la Función Pública, dentro del plazo de diez días naturales siguientes al de la publicación de la convocatoria en el «Boletín Oficial del Estado».",
+      "deadlineDays": 10,
+      "it": {
+        "level": "probable",
+        "families": [
+          "datos",
+          "gestion-tic"
+        ],
+        "reasons": [
+          {
+            "term": "inteligencia artificial",
+            "family": "datos",
+            "where": "titulo",
+            "weight": 5
+          },
+          {
+            "term": "digitalizacion",
+            "family": "gestion-tic",
+            "where": "titulo",
+            "weight": 3
+          },
+          {
+            "term": "transformacion digital",
+            "family": "gestion-tic",
+            "where": "texto",
+            "weight": 4
+          }
+        ],
+        "score": 28,
+        "plazaNames": []
+      },
+      "excerpt": "establecidos para su desempeño. Segunda. Las personas interesadas dirigirán sus solicitudes, que deberán ajustarse al modelo que figura en el anexo II, a la Subsecretaría para la Transformación Digital y de la Función Pública, dentro del plazo de diez días naturales siguientes al de la publicación de la convocatoria en el «Boletín Oficial del Estado».…",
+      "hasFullText": true,
+      "id": "boe:BOE-A-2026-18783",
+      "deadlineStatus": "cerrada",
+      "classifierVersion": 6
+    },
+    {
+      "source": "bop",
+      "officialId": "BOP-SCT-2026-09-04-fce6b819",
+      "title": "Anuncio relativo a la convocatoria pública para la provisión, con carácter definitivo, mediante el procedimiento de concurso ordinario y concurso específico, de los puestos de trabajo vacantes en la Relación de Puestos de Trabajo del Cabildo Insular de Tenerife, vinculados a la plaza de Técnico/a de Grado Superior de Sistemas de Información",
+      "organism": "CABILDO INSULAR DE TENERIFE",
+      "scope": "local-canarias",
+      "place": "Tenerife",
+      "publishedAt": "2026-09-04",
+      "bulletin": "BOP Santa Cruz de Tenerife núm. 106 · 2026-09-04",
+      "section": "III. ADMINISTRACION LOCAL",
+      "url": "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-09-04",
+      "pdfUrl": "https://bopsantacruzdetenerife.es/boletines/2026/4-9-26/4-9-26.pdf",
+      "plazas": null,
+      "access": "concurso",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "probable",
+        "families": [
+          "gestion-tic",
+          "sistemas"
+        ],
+        "reasons": [
+          {
+            "term": "sistemas de informacion",
+            "family": "gestion-tic",
+            "where": "titulo",
+            "weight": 4
+          },
+          {
+            "term": "sistemas",
+            "family": "sistemas",
+            "where": "titulo",
+            "weight": 2
+          }
+        ],
+        "score": 18,
+        "plazaNames": []
+      },
+      "excerpt": "Anuncio relativo a la convocatoria pública para la provisión, con carácter definitivo, mediante el procedimiento de concurso ordinario y concurso específico, de los puestos de trabajo vacantes en la Relación de Puestos de Trabajo del Cabildo Insular de Tenerife, vinculados a la plaza de Técnico/a de Grado Superior de Sistemas de Información",
+      "hasFullText": false,
+      "id": "bop:BOP-SCT-2026-09-04-fce6b819",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 6
+    },
+    {
+      "source": "bop",
+      "officialId": "BOP-SCT-2026-08-28-44450bab",
+      "title": "Anuncio relativo a la convocatoria pública para la provisión, con carácter definitivo, mediante el procedimiento de concurso ordinario y concurso específico, de los puestos de trabajo vacantes en la Relación de Puestos de Trabajo del Cabildo Insular de Tenerife, vinculados a las plazas de Técnico/a de Grado Superior de Sistemas de Información",
+      "organism": "CABILDO INSULAR DE TENERIFE",
+      "scope": "local-canarias",
+      "place": "Tenerife",
+      "publishedAt": "2026-08-28",
+      "bulletin": "BOP Santa Cruz de Tenerife núm. 103 · 2026-08-28",
+      "section": "III. ADMINISTRACION LOCAL",
+      "url": "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-08-28",
+      "pdfUrl": "https://bopsantacruzdetenerife.es/boletines/2026/28-8-26/28-8-26.pdf",
+      "plazas": null,
+      "access": "concurso",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "probable",
+        "families": [
+          "gestion-tic",
+          "sistemas"
+        ],
+        "reasons": [
+          {
+            "term": "sistemas de informacion",
+            "family": "gestion-tic",
+            "where": "titulo",
+            "weight": 4
+          },
+          {
+            "term": "sistemas",
+            "family": "sistemas",
+            "where": "titulo",
+            "weight": 2
+          }
+        ],
+        "score": 18,
+        "plazaNames": []
+      },
+      "excerpt": "Anuncio relativo a la convocatoria pública para la provisión, con carácter definitivo, mediante el procedimiento de concurso ordinario y concurso específico, de los puestos de trabajo vacantes en la Relación de Puestos de Trabajo del Cabildo Insular de Tenerife, vinculados a las plazas de Técnico/a de Grado Superior de Sistemas de Información",
+      "hasFullText": false,
+      "id": "bop:BOP-SCT-2026-08-28-44450bab",
+      "deadlineStatus": "sin-plazo",
       "classifierVersion": 6
     }
   ]

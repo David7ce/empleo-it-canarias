@@ -4,12 +4,14 @@ export const SOURCE_LABELS: Record<SourceId, string> = {
   boe: 'BOE',
   boc: 'BOC',
   cabildo: 'Cabildo Tenerife',
+  bop: 'BOP Tenerife',
 };
 
 export const SOURCE_COLORS: Record<SourceId, string> = {
   boe: 'var(--src-boe)',
   boc: 'var(--src-boc)',
   cabildo: 'var(--src-cabildo)',
+  bop: 'var(--src-bop)',
 };
 
 export const FAMILY_LABELS: Record<string, string> = {

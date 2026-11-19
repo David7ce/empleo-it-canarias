@@ -389,6 +389,8 @@ const RESULT_MARKERS = [
   'nombramientos',
   'relacion definitiva',
   'relacion provisional',
+  'lista definitiva',
+  'lista provisional',
   'personas admitidas',
   'personas excluidas',
   'aspirantes que han superado',

@@ -177,14 +177,20 @@ export function addDays(iso, days) {
   return d.toISOString().slice(0, 10);
 }
 
-/** Suma días hábiles (lunes-viernes). No conoce festivos: eso lo dice la UI. */
-export function addBusinessDays(iso, days) {
+/**
+ * Suma días hábiles. Sin `holidays` solo descuenta sábados y domingos; con un
+ * conjunto de festivos (ver holidays.mjs) descuenta también esos días.
+ */
+export function addBusinessDays(iso, days, holidays = null) {
   const d = new Date(`${iso}T00:00:00Z`);
   let left = days;
   while (left > 0) {
     d.setUTCDate(d.getUTCDate() + 1);
     const wd = d.getUTCDay();
-    if (wd !== 0 && wd !== 6) left -= 1;
+    if (wd === 0 || wd === 6) continue;
+    const key = d.toISOString().slice(0, 10);
+    if (holidays && holidays.has(key)) continue;
+    left -= 1;
   }
   return d.toISOString().slice(0, 10);
 }

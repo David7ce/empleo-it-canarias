@@ -25,7 +25,7 @@ export const BOC_SOURCE = {
   scope: 'Gobierno de Canarias, cabildos, ayuntamientos y universidades públicas canarias',
   what: 'Anuncios de la sección II (autoridades y personal): oposiciones, concursos y procesos selectivos de la administración canaria y local.',
   method: 'HTML oficial del boletín (archivo anual + sumario diario)',
-  caveat: 'El plazo se estima a partir de los días hábiles que cita la resolución; no descuenta festivos.',
+  caveat: 'El plazo se calcula descontando fines de semana y los festivos de Canarias y Tenerife; los festivos locales del municipio no se descuentan.',
 };
 
 const TOKEN =

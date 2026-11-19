@@ -2,7 +2,7 @@
 
 Verificador de convocatorias de empleo del sector de informática y afines en
 Canarias, construido sobre lo que publican el **BOE**, el **BOC** (Gobierno de
-Canarias) y el **Cabildo de Tenerife**.
+Canarias), el **Cabildo de Tenerife** y el **BOP de Santa Cruz de Tenerife**.
 
 La app hace dos cosas:
 
@@ -12,6 +12,11 @@ La app hace dos cosas:
 2. **Verifica** un anuncio que te llega por cualquier vía: pegas el texto, el
    enlace o el identificador y lo compara con lo publicado en los boletines,
    además de señalar correos personales, pagos, urgencias y enlaces acortados.
+   El corpus conserva 180 días, no solo la ventana de la última ingesta.
+
+La lista se puede exportar a CSV o JSON y las fechas de cierre a un calendario
+`.ics`; cada ficha tiene enlace propio (`#/oferta/<id>`) para guardarla o
+compartirla.
 
 No hay servidor, ni cuentas, ni analítica: los datos se generan con una orden y
 viajan dentro de la propia app.
@@ -21,17 +26,22 @@ viajan dentro de la propia app.
 ## Estado
 
 Datos generados el **19 de noviembre de 2026** para la ventana
-**21 oct – 19 nov 2026** (30 días):
+**22 ago – 19 nov 2026** (90 días):
 
 | Fuente | Publicaciones leídas | Convocatorias TIC |
 | --- | ---: | ---: |
-| BOE (sección II.B) | 849 | 1 |
-| BOC (autoridades y personal) | 443 | 3 |
+| BOE (sección II.B) | 2.279 | 4 |
+| BOC (autoridades y personal) | 1.015 | 4 |
 | Cabildo de Tenerife | 32 | 4 |
-| **Total** | **1.324 en el corpus** | **8** |
+| BOP Santa Cruz de Tenerife | 1.438 (251 de empleo) | 4 |
+| **Total** | **3.577 en el corpus** | **16** |
 
 Los números cambian con cada ingesta; `data/sources.json` guarda los de la
 última y la propia app los muestra en la pestaña **Fuentes**.
+
+El corpus de verificación conserva **180 días** (no solo la ventana de la
+última ingesta) y se publica como filas con nombres de columna para que el JSON
+pese la mitad.
 
 ---
 
@@ -40,18 +50,24 @@ Los números cambian con cada ingesta; `data/sources.json` guarda los de la
 ```bash
 npm install
 
-npm run ingest     # descarga BOE, BOC y Cabildo de los últimos 30 días
+npm run ingest     # descarga BOE, BOC, Cabildo y BOP de los últimos 90 días
 npm run dev        # desarrollo con recarga
 npm run build      # genera dist/ con los datos dentro
 npm run preview    # sirve dist/ (aquí el verificador puede cargar el corpus)
-npm test           # 39 pruebas de clasificación, plazos y verificación
+npm test           # pruebas de clasificación, plazos, BOP y exportación (49, sin red)
+npm run test:live  # comprueba que las cuatro fuentes siguen respondiendo
+npm run task:install  # tarea diaria de Windows que ejecuta npm run refresh
 ```
+
+`npm run task:install` registra una tarea en el usuario actual (sin
+administrador) que corre `npm run refresh` cada día a las 08:00 y deja el
+registro en `logs/refresh.log`. Se quita con `npm run task:remove`.
 
 Opciones de ingesta:
 
 ```bash
-npm run ingest -- --days 60            # ventana más amplia (más lento la primera vez)
-npm run ingest -- --sources boe,boc    # solo esas fuentes
+npm run ingest -- --days 30            # ventana más corta (más rápido)
+npm run ingest -- --sources boe,boc    # solo esas fuentes (boe,boc,cabildo,bop)
 npm run ingest -- --refresh            # ignora la caché y vuelve a descargar
 npm run ingest -- --today 2026-11-19   # fecha de referencia (reproducible)
 ```
@@ -105,8 +121,13 @@ Reglas principales (`scripts/lib/classify.mjs`):
 - Si el texto da la **fecha final** («finaliza el 5 de diciembre de 2026»), se
   usa tal cual y se marca como *texto*.
 - Si da un **número de días hábiles** («veinte días hábiles desde el día
-  siguiente al de la publicación»), se calcula y se marca como *estimado*: **no
-  descuenta festivos**, y la ficha lo dice.
+  siguiente al de la publicación»), se calcula descontando sábados, domingos y
+  **los festivos de Canarias y de Tenerife** publicados en el BOE/BOC, y se
+  marca como *calculado*. La lista de festivos está en
+  `scripts/lib/holidays.mjs`, año a año y con su fuente; si el año no está
+  verificado, el cálculo se queda en fines de semana y se marca como *estimado*.
+- No se descuentan los dos festivos locales de cada municipio: la ficha lo
+  advierte.
 - Una fecha anterior a la publicación o a más de seis meses se descarta: el
   texto está citando otra resolución.
 - Si no hay nada, no se inventa: «sin plazo publicado», con enlace al documento.
@@ -115,8 +136,9 @@ Reglas principales (`scripts/lib/classify.mjs`):
 
 - **No cubre empleo privado** (InfoJobs, portales de empresa, ETT) ni bolsas
   internas: no hay publicación oficial estable que verificar.
-- **No lee PDFs** del BOP provincial ni de las bases completas. El BOP de Santa
-  Cruz de Tenerife queda enlazado como consulta manual.
+- **No lee PDFs**: ni las bases completas del BOC/BOE ni el boletín del BOP. El
+  BOP publica cada anuncio solo como texto en el sumario y PDF completo; se
+  indexa el título y se enlaza al boletín, así que su plazo queda «sin dato».
 - **No entra en la sede electrónica del Cabildo**: es una aplicación Angular sin
   HTML de detalle. Se indexa el título y el enlace oficial; el plazo hay que
   verlo allí.
@@ -133,10 +155,11 @@ Reglas principales (`scripts/lib/classify.mjs`):
 | BOE | Sección II.B (oposiciones y concursos) | API de datos abiertos `boe.es/datosabiertos/api/boe/sumario/AAAAMMDD` (JSON, sin clave) + XML oficial de cada disposición |
 | BOC | Sección II (autoridades y personal) y anuncios de empleo | Archivo anual `gobiernodecanarias.org/boc/archivo/AAAA` + sumario de cada boletín + versión HTML de cada disposición |
 | Cabildo de Tenerife | Convocatorias de empleo público abiertas | Portal `tenerife.es/convocatorias-de-empleo-publico` (listado + enlace a la sede) |
+| BOP de Santa Cruz de Tenerife | Anuncios de empleo de la administración local | Sumario diario `bopsantacruzdetenerife.es/bopsc2/sumario.php` (ISO-8859-1) + PDF del boletín |
 
-Las seis fuentes que se consultan a mano (Función Pública del Gobierno de
-Canarias, Oferta de Empleo Público, SCE, sede del Cabildo, BOP y buscador del
-Estado) están en la pestaña **Fuentes**, con el motivo de no estar indexadas.
+Las fuentes que se consultan a mano (Función Pública del Gobierno de Canarias,
+Oferta de Empleo Público, SCE, sede del Cabildo y buscador del Estado) están en
+la pestaña **Fuentes**, con el motivo de no estar indexadas.
 
 ---
 
@@ -145,24 +168,29 @@ Estado) están en la pestaña **Fuentes**, con el motivo de no estar indexadas.
 ```
 scripts/
   ingest.mjs            orquesta la descarga y escribe data/
+  live-check.mjs        comprobación opcional de las cuatro fuentes reales
+  install-task.ps1      tarea diaria de Windows (npm run refresh)
   lib/text.mjs          normalización, fechas, días hábiles
+  lib/holidays.mjs      festivos de Canarias y Tenerife, por año y con fuente
   lib/classify.mjs      familias TIC, niveles, filtros de oferta/resultado
   lib/parse.mjs         plazas, acceso, grupo, titulación, plazo, nombres de plaza
   lib/boe.mjs           adaptador BOE
   lib/boc.mjs           adaptador BOC
   lib/cabildo.mjs       adaptador Cabildo de Tenerife
+  lib/bop.mjs           adaptador BOP de Santa Cruz de Tenerife
   lib/sources.mjs       registro de fuentes y enlaces manuales
-  lib/http.mjs          GET con reintentos + caché en disco
+  lib/http.mjs          GET con reintentos, charset y caché en disco
 src/
-  App.tsx               lista, filtros y navegación
+  App.tsx               lista, filtros, exportación y navegación
   components/           tarjeta, ficha, verificador, fuentes
   lib/format.ts         fechas, urgencia, etiquetas
   lib/verify.ts         identificadores, coincidencia por título y señales
+  lib/export.ts         CSV, JSON y calendario .ics
   lib/types.ts          modelo de datos
-public/data/corpus.json corpus para el verificador (generado)
+public/data/corpus.json corpus para el verificador (generado, 180 días)
 data/offers.json        convocatorias TIC (generado)
 data/sources.json       fuentes y última ejecución (generado)
-test/                   pruebas de ingest, app y datos generados
+test/                   pruebas de ingest, app, BOP, festivos y exportación
 docs/                   fuentes verificadas y notas de mantenimiento
 ```
 

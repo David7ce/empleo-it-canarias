@@ -18,18 +18,19 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createCache, HttpError } from './lib/http.mjs';
-import { isoRange } from './lib/text.mjs';
+import { isoRange, addDays } from './lib/text.mjs';
 import { CLASSIFIER_VERSION } from './lib/classify.mjs';
 import { collectBoe } from './lib/boe.mjs';
 import { collectBoc } from './lib/boc.mjs';
 import { collectCabildo } from './lib/cabildo.mjs';
+import { collectBop } from './lib/bop.mjs';
 import { MANUAL_SOURCES, SOURCES } from './lib/sources.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data');
 
 function parseArgs(argv) {
-  const args = { days: 21, sources: 'boe,boc,cabildo', refresh: false, cache: true, maxText: 80, today: null };
+  const args = { days: 90, sources: 'boe,boc,cabildo,bop', refresh: false, cache: true, maxText: 80, today: null };
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
     if (arg === '--days') args.days = Number(argv[++i]);
@@ -55,6 +56,20 @@ async function writeJson(path, value) {
   await writeFile(path, `${JSON.stringify(value, null, 2)}\n`, 'utf8');
 }
 
+/**
+ * El corpus se sirve como filas (`fields` + arrays) para que el JSON pese la
+ * mitad. Se acepta también el formato antiguo de objetos por si hay una copia
+ * anterior en disco.
+ */
+const CORPUS_FIELDS = ['id', 'source', 'officialId', 'title', 'organism', 'publishedAt', 'firstSeenAt', 'url'];
+
+function decodeCorpusPayload(payload) {
+  const rows = payload?.items ?? [];
+  const fields = payload?.fields;
+  if (!Array.isArray(fields)) return rows;
+  return rows.map((row) => Object.fromEntries(fields.map((field, index) => [field, row[index] ?? null])));
+}
+
 /** Conserva convocatorias antiguas solo mientras sigan siendo útiles. */
 function keepPrevious(offer, todayIso) {
   if (!offer || !offer.id) return false;
@@ -68,7 +83,7 @@ function keepPrevious(offer, todayIso) {
   }
   if (!offer.publishedAt) return false;
   const age = (Date.parse(`${todayIso}T00:00:00Z`) - Date.parse(`${offer.publishedAt}T00:00:00Z`)) / 86400000;
-  return age <= 120;
+  return age <= 45;
 }
 
 async function main() {
@@ -130,6 +145,19 @@ async function main() {
     }
   }
 
+  if (enabled.has('bop')) {
+    const t0 = Date.now();
+    try {
+      const res = await collectBop({ dates, cache, log });
+      offers.push(...res.offers);
+      corpus.push(...res.corpus);
+      report.sources.bop = { ok: true, ms: Date.now() - t0, ...res.stats, offers: res.offers.length };
+    } catch (error) {
+      report.sources.bop = { ok: false, error: error.message, ms: Date.now() - t0 };
+      report.errors.push(`BOP: ${error.message}`);
+    }
+  }
+
   // Normaliza identificadores y fusiona con lo que ya se había ingestado.
   const previous = await readJson(join(DATA, 'offers.json'), { offers: [] });
   const merged = new Map();
@@ -147,8 +175,9 @@ async function main() {
     return a.title.localeCompare(b.title, 'es');
   });
 
-  // El verificador compara contra títulos oficiales: corpus único por id y
-  // acotado a la ventana (se dice en la UI).
+  // El verificador compara contra títulos oficiales. Se conserva lo indexado en
+  // ejecuciones anteriores (hasta 180 días) para que una oferta de hace meses
+  // siga siendo comprobable aunque ya no esté en la ventana de esta ingesta.
   const corpusMap = new Map();
   for (const item of corpus) {
     const id = `${item.source}:${item.officialId}`;
@@ -169,9 +198,30 @@ async function main() {
     }
   }
 
+  const previousCorpus = await readJson(join(ROOT, 'public', 'data', 'corpus.json'), { items: [] });
+  const retentionFrom = addDays(todayIso, -180);
+  let inherited = 0;
+  for (const item of decodeCorpusPayload(previousCorpus)) {
+    if (!item?.id || !item?.title || corpusMap.has(item.id)) continue;
+    const reference = item.publishedAt ?? item.firstSeenAt;
+    if (!reference || reference < retentionFrom) continue;
+    corpusMap.set(item.id, item);
+    inherited += 1;
+  }
+
+  // Tope de tamaño: el corpus se sirve como JSON. Si se pasa, se conservan las
+  // publicaciones más recientes.
+  const MAX_CORPUS = 6000;
+  let corpusItems = [...corpusMap.values()];
+  if (corpusItems.length > MAX_CORPUS) {
+    corpusItems = corpusItems
+      .sort((a, b) => String(b.publishedAt ?? b.firstSeenAt ?? '').localeCompare(String(a.publishedAt ?? a.firstSeenAt ?? '')))
+      .slice(0, MAX_CORPUS);
+  }
+
   const bySource = {};
   for (const offer of finalOffers) bySource[offer.source] = (bySource[offer.source] ?? 0) + 1;
-  for (const item of corpusMap.values()) {
+  for (const item of corpusItems) {
     report.sources[item.source] = report.sources[item.source] ?? { ok: true };
   }
 
@@ -180,7 +230,7 @@ async function main() {
     window: report.window,
     counts: {
       offers: finalOffers.length,
-      corpus: corpusMap.size,
+      corpus: corpusItems.length,
       bySource,
       open: finalOffers.filter((o) => o.deadlineBasis !== 'desconocido' || o.openByPortal).length,
     },
@@ -191,8 +241,9 @@ async function main() {
   await writeJson(join(ROOT, 'public', 'data', 'corpus.json'), {
     generatedAt: startedAt,
     window: report.window,
-    count: corpusMap.size,
-    items: [...corpusMap.values()],
+    count: corpusItems.length,
+    fields: CORPUS_FIELDS,
+    items: corpusItems.map((item) => CORPUS_FIELDS.map((field) => item[field] ?? null)),
   });
   await writeJson(join(DATA, 'sources.json'), {
     generatedAt: startedAt,
@@ -202,7 +253,7 @@ async function main() {
     cache: cache.stats,
   });
 
-  log(`Total: ${finalOffers.length} convocatorias TIC · ${corpusMap.size} en el corpus de verificación`);
+  log(`Total: ${finalOffers.length} convocatorias TIC · ${corpusItems.length} en el corpus de verificación`);
   if (report.errors.length) {
     console.warn('[ingest] avisos:');
     for (const error of report.errors) console.warn(`  - ${error}`);
@@ -228,3 +279,4 @@ main().catch((error) => {
   }
   process.exitCode = 1;
 });
+

@@ -7,6 +7,7 @@ import { scopeFromBoe, parseBoeXml } from '../scripts/lib/boe.mjs';
 import { classifyIT, classifyOffer, isJobOfferNotice, isResultNotice } from '../scripts/lib/classify.mjs';
 import { extractDeadline, extractPlazaNames, extractPlazas, extractAccess } from '../scripts/lib/parse.mjs';
 import { addBusinessDays, normalize, parseCount } from '../scripts/lib/text.mjs';
+import { holidaySet } from '../scripts/lib/holidays.mjs';
 import { archiveFixture, cabildoFixture } from './fixtures/fixtures.mjs';
 
 const bocHtml = readFileSync(join(__dirname, 'fixtures', 'boc-233.html'), 'utf8');
@@ -172,14 +173,14 @@ describe('extracción de datos de la convocatoria', () => {
     expect(result).toMatchObject({ date: '2026-12-05', basis: 'texto' });
   });
 
-  it('calcula el plazo hábil y lo marca como estimado', () => {
+  it('calcula el plazo hábil descontando festivos', () => {
     const result = extractDeadline(
       'El plazo de presentación de solicitudes será de veinte días hábiles contados a partir del día siguiente al de la publicación.',
       '2026-11-18',
     );
-    expect(result.basis).toBe('estimado');
+    expect(result.basis).toBe('calculado');
     expect(result.days).toBe(20);
-    expect(result.date).toBe(addBusinessDays('2026-11-19', 20));
+    expect(result.date).toBe(addBusinessDays('2026-11-19', 20, holidaySet(2026)));
   });
 
   it('rechaza una fecha anterior a la publicación (es de otra resolución)', () => {
@@ -195,3 +196,5 @@ describe('extracción de datos de la convocatoria', () => {
     expect(extractDeadline('Resolución por la que se aprueban las bases.', '2026-11-18').basis).toBe('desconocido');
   });
 });
+
+

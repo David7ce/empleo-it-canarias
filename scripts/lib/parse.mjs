@@ -8,6 +8,7 @@
  * publicado.
  */
 import { addBusinessDays, addDays, isoDate, monthFromName, normalize, parseCount, isoRange } from './text.mjs';
+import { holidaysForPublication } from './holidays.mjs';
 
 export function extractPlazas(...texts) {
   for (const text of texts) {
@@ -130,7 +131,7 @@ export function extractTitulacion(...texts) {
  *
  * @param {string} text
  * @param {string|null} publishedAt ISO YYYY-MM-DD
- * @returns {{date: string|null, basis: 'texto'|'estimado'|'desconocido', quote: string|null, days: number|null}}
+ * @returns {{date: string|null, basis: 'texto'|'calculado'|'estimado'|'desconocido', quote: string|null, days: number|null}}
  */
 export function extractDeadline(text, publishedAt) {
   const flat = String(text || '').replace(/\s+/g, ' ').trim();
@@ -162,11 +163,17 @@ export function extractDeadline(text, publishedAt) {
   }
 
   const start = anchor.fromPublication ? addDays(publishedAt, 1) : publishedAt;
-  const date = anchor.business ? addBusinessDays(start, anchor.days) : addDays(start, anchor.days);
+  const holidays = anchor.business ? holidaysForPublication(start) : null;
+  const date = anchor.business ? addBusinessDays(start, anchor.days, holidays) : addDays(start, anchor.days);
   if (!withinSaneWindow(date, publishedAt)) {
     return { date: null, basis: 'desconocido', quote: sentenceAround(flat, anchor.index), days: anchor.days };
   }
-  return { date, basis: 'estimado', quote: sentenceAround(flat, anchor.index), days: anchor.days };
+  return {
+    date,
+    basis: anchor.business ? (holidays ? 'calculado' : 'estimado') : 'estimado',
+    quote: sentenceAround(flat, anchor.index),
+    days: anchor.days,
+  };
 }
 
 /** El plazo de una convocatoria cae entre la publicación y seis meses después. */

@@ -8,7 +8,8 @@ const payload = JSON.parse(readFileSync(join(root, 'data', 'offers.json'), 'utf8
 const sources = JSON.parse(readFileSync(join(root, 'data', 'sources.json'), 'utf8')) as SourcesPayload;
 const corpus = JSON.parse(readFileSync(join(root, 'public', 'data', 'corpus.json'), 'utf8')) as {
   count: number;
-  items: { id: string; officialId: string; source: string; url: string; title: string }[];
+  fields?: string[];
+  items: Array<Record<string, unknown> | unknown[]>;
 };
 
 describe('datos generados', () => {
@@ -19,14 +20,14 @@ describe('datos generados', () => {
       ids.add(offer.id);
       expect(offer.officialId.length).toBeGreaterThan(5);
       expect(offer.url).toMatch(/^https:\/\//);
-      expect(['boe', 'boc', 'cabildo']).toContain(offer.source);
+      expect(['boe', 'boc', 'cabildo', 'bop']).toContain(offer.source);
       expect(offer.title.length).toBeGreaterThan(10);
     }
   });
 
   it('marca cada plazo con su base y no deja fechas imposibles', () => {
     for (const offer of payload.offers) {
-      expect(['texto', 'estimado', 'desconocido']).toContain(offer.deadlineBasis);
+      expect(['texto', 'calculado', 'estimado', 'desconocido']).toContain(offer.deadlineBasis);
       if (offer.deadline) {
         expect(offer.deadline).toMatch(/^\d{4}-\d{2}-\d{2}$/);
         if (offer.publishedAt) {
@@ -55,21 +56,28 @@ describe('datos generados', () => {
   it('el corpus contiene las convocatorias de la lista y su ventana coincide', () => {
     expect(corpus.items.length).toBe(corpus.count);
     expect(corpus.count).toBe(payload.counts.corpus);
-    const corpusIds = new Set(corpus.items.map((item) => item.id));
+
+    const fields = corpus.fields;
+    const items = fields
+      ? (corpus.items as unknown[][]).map((row) => Object.fromEntries(fields.map((field, index) => [field, row[index]])))
+      : (corpus.items as Array<Record<string, unknown>>);
+    const corpusIds = new Set(items.map((item) => String(item.id)));
     for (const offer of payload.offers) expect(corpusIds.has(offer.id)).toBe(true);
 
-    const boc = corpus.items.filter((item) => item.source === 'boc');
+    const boc = items.filter((item) => item.source === 'boc');
     expect(boc.length).toBeGreaterThan(0);
     // Los enlaces del BOC se sirven desde gobiernodecanarias.org.
-    for (const item of boc) expect(item.url).toMatch(/gobiernodecanarias\.org/);
+    for (const item of boc) expect(String(item.url)).toMatch(/gobiernodecanarias\.org/);
   });
 
   it('describe las tres fuentes y su última ejecución', () => {
-    expect(sources.sources.map((source) => source.id)).toEqual(['boe', 'boc', 'cabildo']);
-    for (const id of ['boe', 'boc', 'cabildo']) {
+    expect(sources.sources.map((source) => source.id)).toEqual(['boe', 'boc', 'cabildo', 'bop']);
+    for (const id of ['boe', 'boc', 'cabildo', 'bop']) {
       expect(sources.report.sources[id]).toBeTruthy();
     }
     expect(sources.manualSources.length).toBeGreaterThan(3);
     expect(sources.generatedAt).toBe(payload.generatedAt);
   });
 });
+
+

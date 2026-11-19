@@ -1,8 +1,9 @@
 import { BOE_SOURCE } from './boe.mjs';
 import { BOC_SOURCE } from './boc.mjs';
 import { CABILDO_SOURCE } from './cabildo.mjs';
+import { BOP_SOURCE } from './bop.mjs';
 
-export const SOURCES = [BOE_SOURCE, BOC_SOURCE, CABILDO_SOURCE];
+export const SOURCES = [BOE_SOURCE, BOC_SOURCE, CABILDO_SOURCE, BOP_SOURCE];
 
 /**
  * Fuentes que la app NO indexa, pero enlaza a propósito: son las que completan
@@ -35,12 +36,6 @@ export const MANUAL_SOURCES = [
     url: 'https://sede.tenerife.es/es/tramites?idTipoServicio=RRHH_LD',
     what: 'Trámites de convocatorias y bases de cada plaza del Cabildo: la única fuente válida para presentarse.',
     whyNotIndexed: 'La sede es una aplicación Angular sin HTML de detalle; se enlaza cada convocatoria a su trámite.',
-  },
-  {
-    label: 'BOP de Santa Cruz de Tenerife',
-    url: 'https://bopsantacruzdetenerife.es/',
-    what: 'Boletín Oficial de la Provincia: anuncios de ayuntamientos y entidades locales de la provincia.',
-    whyNotIndexed: 'Publica en PDF y no ofrece un listado por materia estable; empieza a prepararse un adaptador.',
   },
   {
     label: 'Punto de Acceso General · empleo público',

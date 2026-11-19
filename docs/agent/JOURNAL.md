@@ -2,6 +2,26 @@
 
 Append-only, lo más nuevo primero.
 
+## 2026-11-19 — segunda tanda
+
+- Cuarta fuente: **BOP de Santa Cruz de Tenerife**. Su `sumario.php` da el
+  sumario completo en HTML (ISO-8859-1, sin cabecera de charset) y solo enlace
+  al PDF; se indexa el título, se enlaza al sumario y al PDF, y el plazo queda
+  sin dato. 40 boletines y 251 anuncios de empleo en 90 días.
+- **Plazos con festivos**: 2026 y 2027 verificados en BOE-A-2025-21667,
+  BOE-A-2026-21254, Decreto 61/2025 y Decreto 115/2026. Nueva base `calculado`;
+  si falta el año, degrada a `estimado`. Ojo: el 6/12/2026 no es festivo en
+  Canarias (se trasladó al 30/5).
+- **Cobertura**: ventana por defecto 90 días y corpus con retención de 180 días.
+  Se compactó a filas + `fields`: 2,57 MB → 1,78 MB.
+- **UI**: enlaces profundos `#/oferta/<id>` (con «Copiar enlace»), filtro por
+  titulación, «solo acceso libre», exportación CSV/JSON y calendario `.ics`.
+- **Mantenimiento**: `npm run test:live` (4/4 fuentes) y tarea diaria opcional
+  con `scripts/install-task.ps1` (no instalada desde el agente).
+- Recall del BOC comprobado contra la caché: de 279 documentos con texto, solo
+  uno con plaza TIC queda fuera (una bolsa de enfermería con una plaza de
+  informática, que no pasa el filtro de oferta).
+
 ## 2026-11-19 — creación
 
 - Ubicación decidida: `D:\Workspaces\David7ce-user\David7ce-code\web-app\empleo-it-canarias`,
