@@ -1,0 +1,476 @@
+import { useEffect, useMemo, useState } from 'react';
+import offersRaw from '../data/offers.json';
+import sourcesRaw from '../data/sources.json';
+import type { CorpusItem, Offer, OffersPayload, SourceId, SourcesPayload } from './lib/types';
+import {
+  FAMILY_LABELS,
+  LEVEL_LABELS,
+  SCOPE_LABELS,
+  SOURCE_LABELS,
+  dataFreshness,
+  daysLeft,
+  formatDate,
+  plural,
+  urgencyOf,
+} from './lib/format';
+import { OfferCard } from './components/OfferCard';
+import { OfferDetail } from './components/OfferDetail';
+import { Verifier } from './components/Verifier';
+import { SourcesView } from './components/SourcesView';
+import { ThemeToggle } from './components/ThemeToggle';
+import { IconAlert, IconCalendar, IconExternal, IconList, IconSearch, IconShield, IconUsers } from './components/Icons';
+
+const payload = offersRaw as unknown as OffersPayload;
+const sources = sourcesRaw as unknown as SourcesPayload;
+
+type View = 'ofertas' | 'verificador' | 'fuentes';
+type StatusFilter = 'vigentes' | 'todas' | 'pronto';
+type LevelFilter = 'todas' | 'claras';
+type ScopeFilter = 'canarias' | 'todas';
+type SortMode = 'recientes' | 'plazo' | 'plazas';
+
+const ALL_SOURCES: SourceId[] = ['boe', 'boc', 'cabildo'];
+
+export function App() {
+  const [view, setView] = useState<View>('ofertas');
+  const [query, setQuery] = useState('');
+  const [sourceFilter, setSourceFilter] = useState<Set<SourceId>>(new Set(ALL_SOURCES));
+  const [familyFilter, setFamilyFilter] = useState<Set<string>>(new Set());
+  const [status, setStatus] = useState<StatusFilter>('vigentes');
+  const [level, setLevel] = useState<LevelFilter>('claras');
+  const [scope, setScope] = useState<ScopeFilter>('canarias');
+  const [sort, setSort] = useState<SortMode>('plazo');
+  const [selected, setSelected] = useState<Offer | null>(null);
+
+  const [corpus, setCorpus] = useState<CorpusItem[] | null>(null);
+  const [corpusError, setCorpusError] = useState<string | null>(null);
+  const [corpusLoading, setCorpusLoading] = useState(false);
+
+  const today = useMemo(() => new Date(), []);
+  const freshness = dataFreshness(payload.generatedAt);
+
+  const loadCorpus = () => {
+    if (corpus || corpusLoading) return;
+    setCorpusLoading(true);
+    setCorpusError(null);
+    fetch(`${import.meta.env.BASE_URL}data/corpus.json`)
+      .then((response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json();
+      })
+      .then((data: { items: CorpusItem[] }) => setCorpus(data.items))
+      .catch((error: Error) => setCorpusError(error.message))
+      .finally(() => setCorpusLoading(false));
+  };
+
+  useEffect(() => {
+    if (view === 'verificador') loadCorpus();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [view]);
+
+  // Conjunto base para las cifras: respeta fuente, ámbito y clasificación, que
+  // son los filtros que cambian qué se considera "una convocatoria tuya".
+  const baseSet = useMemo(
+    () =>
+      payload.offers.filter((offer) => {
+        if (!sourceFilter.has(offer.source)) return false;
+        if (scope === 'canarias' && !['canarias', 'local-canarias', 'tenerife'].includes(offer.scope)) return false;
+        if (level === 'claras' && offer.it.level === 'posible') return false;
+        return true;
+      }),
+    [sourceFilter, scope, level],
+  );
+
+  const families = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const offer of baseSet) {
+      for (const family of offer.it.families) counts.set(family, (counts.get(family) ?? 0) + 1);
+    }
+    return [...counts.entries()].sort((a, b) => b[1] - a[1]);
+  }, [baseSet]);
+
+  const stats = useMemo(() => {
+    const open = baseSet.filter((offer) => {
+      const urgency = urgencyOf(offer, today);
+      return urgency === 'abierta' || urgency === 'pronto' || urgency === 'urgente' || urgency === 'abierta-portal';
+    });
+    const soon = baseSet.filter((offer) => {
+      const left = daysLeft(offer, today);
+      return left != null && left >= 0 && left <= 7;
+    });
+    const plazas = baseSet.reduce((sum, offer) => sum + (offer.plazas ?? 0), 0);
+    return { total: baseSet.length, open: open.length, soon: soon.length, plazas };
+  }, [baseSet, today]);
+
+  const filtered = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    const result = baseSet.filter((offer) => {
+      if (familyFilter.size && !offer.it.families.some((family) => familyFilter.has(family))) return false;
+
+      const urgency = urgencyOf(offer, today);
+      if (status === 'vigentes' && urgency === 'cerrada') return false;
+      if (status === 'pronto') {
+        const left = daysLeft(offer, today);
+        if (left == null || left < 0 || left > 7) return false;
+      }
+
+      if (q) {
+        const haystack = `${offer.title} ${offer.organism} ${offer.place ?? ''} ${offer.it.families.join(' ')} ${offer.it.reasons
+          .map((reason) => reason.term)
+          .join(' ')}`.toLowerCase();
+        if (!haystack.includes(q)) return false;
+      }
+      return true;
+    });
+
+    return result.sort((a, b) => {
+      if (sort === 'plazas') return (b.plazas ?? 0) - (a.plazas ?? 0);
+      if (sort === 'recientes') {
+        return String(b.publishedAt ?? b.firstSeenAt).localeCompare(String(a.publishedAt ?? a.firstSeenAt));
+      }
+      const leftA = daysLeft(a, today) ?? 999;
+      const leftB = daysLeft(b, today) ?? 999;
+      if (leftA !== leftB) return leftA - leftB;
+      return String(b.publishedAt ?? b.firstSeenAt).localeCompare(String(a.publishedAt ?? a.firstSeenAt));
+    });
+  }, [baseSet, query, familyFilter, status, sort, today]);
+
+  const hiddenByScope = useMemo(() => {
+    if (scope === 'todas') return 0;
+    return payload.offers.filter(
+      (offer) => !['canarias', 'local-canarias', 'tenerife'].includes(offer.scope) && urgencyOf(offer, today) !== 'cerrada',
+    ).length;
+  }, [scope, today]);
+
+  const hiddenByLevel = useMemo(() => {
+    if (level === 'todas') return 0;
+    return payload.offers.filter((offer) => {
+      if (offer.it.level !== 'posible') return false;
+      if (!sourceFilter.has(offer.source)) return false;
+      if (scope === 'canarias' && !['canarias', 'local-canarias', 'tenerife'].includes(offer.scope)) return false;
+      if (urgencyOf(offer, today) === 'cerrada') return false;
+      return true;
+    }).length;
+  }, [level, sourceFilter, scope, today]);
+
+  const toggleSource = (id: SourceId) => {
+    setSourceFilter((current) => {
+      const next = new Set(current);
+      if (next.has(id)) next.delete(id);
+      else next.add(id);
+      return next.size === 0 ? new Set(ALL_SOURCES) : next;
+    });
+  };
+
+  const toggleFamily = (family: string) => {
+    setFamilyFilter((current) => {
+      const next = new Set(current);
+      if (next.has(family)) next.delete(family);
+      else next.add(family);
+      return next;
+    });
+  };
+
+  const resetFilters = () => {
+    setQuery('');
+    setSourceFilter(new Set(ALL_SOURCES));
+    setFamilyFilter(new Set());
+    setStatus('vigentes');
+    setLevel('claras');
+    setScope('canarias');
+    setSort('plazo');
+  };
+
+  return (
+    <div className="app">
+      <header className="app-header">
+        <div className="brand">
+          <span className="brand-mark" aria-hidden>
+            <svg viewBox="0 0 32 32" width="28" height="28">
+              <rect width="32" height="32" rx="8" fill="currentColor" />
+              <path
+                d="M8 21.5 13 10l3 6.5L19 12l5 9.5"
+                fill="none"
+                stroke="#fff"
+                strokeWidth="2.4"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              />
+            </svg>
+          </span>
+          <div>
+            <h1>Empleo TIC Canarias</h1>
+            <p>Convocatorias verificadas del BOE, el BOC y el Cabildo de Tenerife</p>
+          </div>
+        </div>
+        <div className="header-tools">
+          <span className={`freshness ${freshness.stale ? 'stale' : ''}`} title={`Datos generados el ${formatDate(payload.generatedAt.slice(0, 10))}`}>
+            <span className="dot" /> {freshness.label}
+          </span>
+          <ThemeToggle />
+        </div>
+      </header>
+
+      <nav className="tabs" aria-label="Secciones">
+        <button type="button" className={view === 'ofertas' ? 'active' : ''} onClick={() => setView('ofertas')}>
+          <IconList width={16} height={16} /> Convocatorias
+          <span className="count">{payload.offers.length}</span>
+        </button>
+        <button type="button" className={view === 'verificador' ? 'active' : ''} onClick={() => setView('verificador')}>
+          <IconSearch width={16} height={16} /> Verificador
+        </button>
+        <button type="button" className={view === 'fuentes' ? 'active' : ''} onClick={() => setView('fuentes')}>
+          <IconShield width={16} height={16} /> Fuentes
+        </button>
+      </nav>
+
+      {freshness.stale && (
+        <div className="banner">
+          <IconAlert width={16} height={16} />
+          Los datos tienen {plural(freshness.days, 'día', 'días')}. Ejecuta <code>npm run ingest</code> y vuelve a construir la app
+          para ver las convocatorias de esta semana.
+        </div>
+      )}
+
+      {view === 'ofertas' && (
+        <main className="view">
+          <section className="stats">
+            <div className="stat">
+              <span className="stat-value">{stats.total}</span>
+              <span className="stat-label">convocatorias TIC en el ámbito elegido</span>
+            </div>
+            <div className="stat">
+              <span className="stat-value">{stats.open}</span>
+              <span className="stat-label">con plazo abierto o portal activo</span>
+            </div>
+            <div className="stat stat-accent">
+              <span className="stat-value">{stats.soon}</span>
+              <span className="stat-label">cierran en 7 días o menos</span>
+            </div>
+            <div className="stat">
+              <span className="stat-value">{stats.plazas}</span>
+              <span className="stat-label">plazas cuando el boletín las cita</span>
+            </div>
+          </section>
+
+          <section className="filters" aria-label="Filtros">
+            <div className="search-field">
+              <IconSearch width={17} height={17} />
+              <input
+                type="search"
+                value={query}
+                onChange={(event) => setQuery(event.target.value)}
+                placeholder="Buscar por plaza, organismo o término («sistemas», «ciber», «cabildo»…)"
+                aria-label="Buscar convocatorias"
+              />
+            </div>
+
+            <div className="filter-row">
+              <div className="chip-group" role="group" aria-label="Fuente">
+                {ALL_SOURCES.map((id) => (
+                  <button
+                    key={id}
+                    type="button"
+                    className={`chip src-${id} ${sourceFilter.has(id) ? 'on' : ''}`}
+                    onClick={() => toggleSource(id)}
+                    aria-pressed={sourceFilter.has(id)}
+                  >
+                    {SOURCE_LABELS[id]}
+                  </button>
+                ))}
+              </div>
+
+              <label className="select-field">
+                <span>Ámbito</span>
+                <select value={scope} onChange={(event) => setScope(event.target.value as ScopeFilter)}>
+                  <option value="canarias">Canarias + Tenerife</option>
+                  <option value="todas">Toda España (BOE)</option>
+                </select>
+              </label>
+
+              <label className="select-field">
+                <span>Estado</span>
+                <select value={status} onChange={(event) => setStatus(event.target.value as StatusFilter)}>
+                  <option value="vigentes">Vigentes</option>
+                  <option value="pronto">Cierran esta semana</option>
+                  <option value="todas">Todas</option>
+                </select>
+              </label>
+
+              <label className="select-field">
+                <span>Clasificación</span>
+                <select value={level} onChange={(event) => setLevel(event.target.value as LevelFilter)}>
+                  <option value="todas">Todas</option>
+                  <option value="claras">Claras y probables (recomendado)</option>
+                </select>
+              </label>
+
+              <label className="select-field">
+                <span>Orden</span>
+                <select value={sort} onChange={(event) => setSort(event.target.value as SortMode)}>
+                  <option value="plazo">Por plazo</option>
+                  <option value="recientes">Más recientes</option>
+                  <option value="plazas">Más plazas</option>
+                </select>
+              </label>
+            </div>
+
+            {families.length > 1 && (
+              <div className="filter-row families">
+                <span className="filter-caption">Familia:</span>
+                <div className="chip-group wrap">
+                  {families.map(([family, count]) => (
+                    <button
+                      key={family}
+                      type="button"
+                      className={`chip ${familyFilter.has(family) ? 'on' : ''}`}
+                      onClick={() => toggleFamily(family)}
+                      aria-pressed={familyFilter.has(family)}
+                    >
+                      {FAMILY_LABELS[family] ?? family} <span className="chip-count">{count}</span>
+                    </button>
+                  ))}
+                </div>
+              </div>
+            )}
+          </section>
+
+          <div className="result-bar">
+            <p>
+              {plural(filtered.length, 'convocatoria', 'convocatorias')}
+              {familyFilter.size > 0 && ` en ${familyFilter.size} familia${familyFilter.size === 1 ? '' : 's'}`}
+              {query && ` para «${query}»`}
+            </p>
+            <div className="result-actions">
+              {hiddenByScope > 0 && (
+                <button type="button" className="link-btn" onClick={() => setScope('todas')}>
+                  Ver también {plural(hiddenByScope, 'convocatoria', 'convocatorias')} del Estado
+                </button>
+              )}
+              {hiddenByLevel > 0 && (
+                <button type="button" className="link-btn" onClick={() => setLevel('todas')}>
+                  {plural(hiddenByLevel, 'posible oculta', 'posibles ocultas')}
+                </button>
+              )}
+              <select value={sort} onChange={(event) => setSort(event.target.value as SortMode)} aria-label="Ordenar por">
+                <option value="plazo">Ordenar: por plazo</option>
+                <option value="recientes">Ordenar: más recientes</option>
+                <option value="plazas">Ordenar: más plazas</option>
+              </select>
+              <button type="button" className="link-btn" onClick={resetFilters}>
+                Quitar filtros
+              </button>
+            </div>
+          </div>
+
+          <div className="offer-list">
+            {filtered.map((offer) => (
+              <OfferCard key={offer.id} offer={offer} onOpen={setSelected} today={today} />
+            ))}
+            {filtered.length === 0 && (
+              <div className="empty">
+                <IconCalendar width={28} height={28} />
+                <h3>Ninguna convocatoria con estos filtros</h3>
+                <p>
+                  Prueba a ampliar la ventana de ingesta (<code>npm run ingest -- --days 45</code>), a quitar el filtro de estado o
+                  a buscar solo por familia.
+                </p>
+                <button type="button" className="btn btn-primary" onClick={resetFilters}>
+                  Quitar filtros
+                </button>
+              </div>
+            )}
+          </div>
+
+          <section className="explain">
+            <h2>Cómo leer cada tarjeta</h2>
+            <div className="explain-grid">
+              <div>
+                <IconShield width={20} height={20} />
+                <h3>Publicación oficial</h3>
+                <p>
+                  Cada convocatoria lleva el identificador del boletín (BOE-A-…, BOC-A-…) y enlace al documento. Eso es lo que la
+                  app puede afirmar.
+                </p>
+              </div>
+              <div>
+                <IconUsers width={20} height={20} />
+                <h3>Plazas y acceso</h3>
+                <p>
+                  Se extraen del título o del texto publicado. Si el boletín no lo dice, la tarjeta muestra «no consta» en vez de
+                  rellenarlo.
+                </p>
+              </div>
+              <div>
+                <IconCalendar width={20} height={20} />
+                <h3>Plazo</h3>
+                <p>
+                  La fecha literal manda. Cuando solo se publican «20 días hábiles», se calcula y se marca como estimado: no
+                  descuenta festivos.
+                </p>
+              </div>
+              <div>
+                <IconSearch width={20} height={20} />
+                <h3>Por qué es TIC</h3>
+                <p>
+                  Las etiquetas de familia y los términos entre comillas son la prueba usada. Si no te convencen, abre el documento
+                  y juzga tú.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          <p className="legal">
+            Herramienta personal de consulta, sin relación con las administraciones citadas. Verifica siempre en{' '}
+            <a href="https://www.boe.es" target="_blank" rel="noreferrer noopener">
+              boe.es <IconExternal width={12} height={12} />
+            </a>{' '}
+            y en{' '}
+            <a href="https://www.gobiernodecanarias.org/boc/" target="_blank" rel="noreferrer noopener">
+              el BOC <IconExternal width={12} height={12} />
+            </a>
+            .
+          </p>
+        </main>
+      )}
+
+      {view === 'verificador' && (
+        <main className="view">
+          <Verifier
+            corpus={corpus}
+            loading={corpusLoading}
+            error={corpusError}
+            offers={payload.offers}
+            sources={sources}
+            onRetry={() => {
+              setCorpus(null);
+              setCorpusError(null);
+              loadCorpus();
+            }}
+          />
+        </main>
+      )}
+
+      {view === 'fuentes' && (
+        <main className="view">
+          <SourcesView sources={sources} />
+        </main>
+      )}
+
+      <footer className="app-footer">
+        <span>
+          Datos de {formatDate(payload.window.from)} a {formatDate(payload.window.to)} · {SCOPE_LABELS.canarias} y Estado
+        </span>
+        <span className="footer-levels">
+          {(['confirmado', 'probable', 'posible'] as const).map((value) => (
+            <span key={value} className={`level-chip level-${value}`}>
+              {LEVEL_LABELS[value]}
+            </span>
+          ))}
+        </span>
+      </footer>
+
+      {selected && <OfferDetail offer={selected} onClose={() => setSelected(null)} today={today} />}
+    </div>
+  );
+}

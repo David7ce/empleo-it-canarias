@@ -1,0 +1,461 @@
+{
+  "generatedAt": "2026-11-19T00:51:52.329Z",
+  "window": {
+    "days": 30,
+    "from": "2026-10-21",
+    "to": "2026-11-19"
+  },
+  "counts": {
+    "offers": 8,
+    "corpus": 1324,
+    "bySource": {
+      "cabildo": 4,
+      "boc": 3,
+      "boe": 1
+    },
+    "open": 8
+  },
+  "offers": [
+    {
+      "source": "cabildo",
+      "officialId": "TFE-3248978",
+      "title": "Convocatoria pública para la cobertura por funcionario/a de carrera de una plaza de Técnico/a de Grado Superior de Sistemas de Información (Promoción Interna) (Oferta de Empleo Público 2025)",
+      "organism": "Cabildo Insular de Tenerife",
+      "scope": "tenerife",
+      "place": "Tenerife",
+      "publishedAt": null,
+      "firstSeenAt": "2026-11-19",
+      "bulletin": "Portal de convocatorias del Cabildo",
+      "section": "Convocatorias de empleo público abiertas",
+      "url": "https://sede.tenerife.es/es/tramites/3248978-Convocatoria-publica-para-la-cobertura-por-funcionario-a-de-carrera-de-una-plaza-de-Tecnico-a-de-Grado-Superior-de-Sistemas-de-Informacion--Promocion-Interna--%28Oferta-de-Empleo-Publico-2025%29",
+      "pdfUrl": null,
+      "openByPortal": true,
+      "plazas": 1,
+      "access": "promocion-interna",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "probable",
+        "families": [
+          "gestion-tic",
+          "sistemas"
+        ],
+        "reasons": [
+          {
+            "term": "sistemas de informacion",
+            "family": "gestion-tic",
+            "where": "titulo",
+            "weight": 4
+          },
+          {
+            "term": "sistemas",
+            "family": "sistemas",
+            "where": "titulo",
+            "weight": 2
+          }
+        ],
+        "score": 18,
+        "plazaNames": []
+      },
+      "excerpt": "Convocatoria pública para la cobertura por funcionario/a de carrera de una plaza de Técnico/a de Grado Superior de Sistemas de Información (Promoción Interna) (Oferta de Empleo Público 2025)",
+      "hasFullText": false,
+      "id": "cabildo:TFE-3248978",
+      "deadlineStatus": "abierta-portal",
+      "classifierVersion": 6
+    },
+    {
+      "source": "cabildo",
+      "officialId": "TFE-3256982",
+      "title": "Convocatoria pública para la cobertura por funcionario/a de carrera de una plaza de Técnico/a de Sistemas de Información (Promoción Interna) (Oferta de Empleo Público 2024)",
+      "organism": "Cabildo Insular de Tenerife",
+      "scope": "tenerife",
+      "place": "Tenerife",
+      "publishedAt": null,
+      "firstSeenAt": "2026-11-19",
+      "bulletin": "Portal de convocatorias del Cabildo",
+      "section": "Convocatorias de empleo público abiertas",
+      "url": "https://sede.tenerife.es/es/tramites/3256982-Convocatoria-publica-para-la-cobertura-por-funcionario-a-de-carrera-de-una-plaza-de-Tecnico-a-de-Sistemas-de-Informacion--Promocion-Interna--%28Oferta-de-Empleo-Publico-2024%29",
+      "pdfUrl": null,
+      "openByPortal": true,
+      "plazas": 1,
+      "access": "promocion-interna",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "probable",
+        "families": [
+          "gestion-tic",
+          "sistemas"
+        ],
+        "reasons": [
+          {
+            "term": "sistemas de informacion",
+            "family": "gestion-tic",
+            "where": "titulo",
+            "weight": 4
+          },
+          {
+            "term": "sistemas",
+            "family": "sistemas",
+            "where": "titulo",
+            "weight": 2
+          }
+        ],
+        "score": 18,
+        "plazaNames": []
+      },
+      "excerpt": "Convocatoria pública para la cobertura por funcionario/a de carrera de una plaza de Técnico/a de Sistemas de Información (Promoción Interna) (Oferta de Empleo Público 2024)",
+      "hasFullText": false,
+      "id": "cabildo:TFE-3256982",
+      "deadlineStatus": "abierta-portal",
+      "classifierVersion": 6
+    },
+    {
+      "source": "cabildo",
+      "officialId": "TFE-3258317",
+      "title": "Convocatoria pública para la cobertura por funcionario/a de carrera, de 1 plaza de Ingeniero/a Técnico/a en Telecomunicaciones (Acceso Libre) (Oferta de Empleo Público 2024)",
+      "organism": "Cabildo Insular de Tenerife",
+      "scope": "tenerife",
+      "place": "Tenerife",
+      "publishedAt": null,
+      "firstSeenAt": "2026-11-19",
+      "bulletin": "Portal de convocatorias del Cabildo",
+      "section": "Convocatorias de empleo público abiertas",
+      "url": "https://sede.tenerife.es/es/tramites/3258317-Convocatoria-publica-para-la-cobertura-por-funcionario-a-de-carrera,-de-1-plaza-de-Ingeniero-a-Tecnico-a-en-Telecomunicaciones--Acceso-Libre--%28Oferta-de-Empleo-Publico-2024%29",
+      "pdfUrl": null,
+      "openByPortal": true,
+      "plazas": 1,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "probable",
+        "families": [
+          "redes"
+        ],
+        "reasons": [
+          {
+            "term": "telecomunicaciones",
+            "family": "redes",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Convocatoria pública para la cobertura por funcionario/a de carrera, de 1 plaza de Ingeniero/a Técnico/a en Telecomunicaciones (Acceso Libre) (Oferta de Empleo Público 2024)",
+      "hasFullText": false,
+      "id": "cabildo:TFE-3258317",
+      "deadlineStatus": "abierta-portal",
+      "classifierVersion": 6
+    },
+    {
+      "source": "cabildo",
+      "officialId": "TFE-3247286",
+      "title": "Convocatoria pública para la cobertura por funcionarios/as de carrera, de quince plazas de Técnico/a de Grado Superior de Sistemas de Información (Acceso Libre) (Ofertas de Empleo Público 2024 y 2025)",
+      "organism": "Cabildo Insular de Tenerife",
+      "scope": "tenerife",
+      "place": "Tenerife",
+      "publishedAt": null,
+      "firstSeenAt": "2026-11-19",
+      "bulletin": "Portal de convocatorias del Cabildo",
+      "section": "Convocatorias de empleo público abiertas",
+      "url": "https://sede.tenerife.es/es/tramites/3247286-Convocatoria-publica-para-la-cobertura-por-funcionarios-as-de-carrera,-de-quince-plazas-de-Tecnico-a-de-Grado-Superior-de-Sistemas-de-Informacion--Acceso-Libre--%28Ofertas-de-Empleo-Publico-2024-y-2025%29",
+      "pdfUrl": null,
+      "openByPortal": true,
+      "plazas": 15,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "probable",
+        "families": [
+          "gestion-tic",
+          "sistemas"
+        ],
+        "reasons": [
+          {
+            "term": "sistemas de informacion",
+            "family": "gestion-tic",
+            "where": "titulo",
+            "weight": 4
+          },
+          {
+            "term": "sistemas",
+            "family": "sistemas",
+            "where": "titulo",
+            "weight": 2
+          }
+        ],
+        "score": 18,
+        "plazaNames": []
+      },
+      "excerpt": "Convocatoria pública para la cobertura por funcionarios/as de carrera, de quince plazas de Técnico/a de Grado Superior de Sistemas de Información (Acceso Libre) (Ofertas de Empleo Público 2024 y 2025)",
+      "hasFullText": false,
+      "id": "cabildo:TFE-3247286",
+      "deadlineStatus": "abierta-portal",
+      "classifierVersion": 6
+    },
+    {
+      "source": "boc",
+      "officialId": "BOC-A-2026-233-4038",
+      "title": "RESOLUCIÓN de 6 de noviembre de 2026, por la que se convocan pruebas selectivas para el ingreso, por el turno libre, en la Escala Administrativa, Subgrupo C1, de esta Universidad.",
+      "organism": "Universidad de Las Palmas de Gran Canaria",
+      "scope": "canarias",
+      "place": "Canarias",
+      "publishedAt": "2026-11-19",
+      "bulletin": "BOC núm. 233 · 19/11/2026",
+      "section": "Otras Administraciones Públicas",
+      "url": "https://www.gobiernodecanarias.org/boc/2026/233/4038.html",
+      "pdfUrl": "https://sede.gobiernodecanarias.org/boc/boc-a-2026-233-4038.pdf",
+      "plazas": 40,
+      "access": "concurso-oposicion",
+      "grupo": null,
+      "titulacion": [
+        "Titulación universitaria de grado"
+      ],
+      "deadline": "2026-12-18",
+      "deadlineBasis": "estimado",
+      "deadlineQuote": "El plazo de presentación de instancias será de (20) veinte días hábiles contados desde el día siguiente al de la publicación del anuncio de la convocatoria en el Boletín Oficial del Estado.",
+      "deadlineDays": 20,
+      "it": {
+        "level": "posible",
+        "families": [
+          "datos",
+          "ciberseguridad",
+          "desarrollo",
+          "gestion-tic"
+        ],
+        "reasons": [
+          {
+            "term": "seguridad informatica",
+            "family": "ciberseguridad",
+            "where": "texto",
+            "weight": 5
+          },
+          {
+            "term": "software",
+            "family": "desarrollo",
+            "where": "texto",
+            "weight": 4
+          },
+          {
+            "term": "bases de datos",
+            "family": "datos",
+            "where": "texto",
+            "weight": 4
+          },
+          {
+            "term": "administracion electronica",
+            "family": "gestion-tic",
+            "where": "texto",
+            "weight": 4
+          },
+          {
+            "term": "gestion de datos",
+            "family": "datos",
+            "where": "texto",
+            "weight": 3
+          }
+        ],
+        "score": 19,
+        "plazaNames": []
+      },
+      "excerpt": "de las personas aspirantes. Para poder participar en el proceso selectivo por el turno libre, las personas aspirantes deberán reunir los requisitos generales de acceso a la función pública y, en particular, los siguientes: 1. Nacionalidad: a) Tener la nacionalidad española. b) Ser nacional de cualquier otro Estado miembro de la Unión Europea.…",
+      "hasFullText": true,
+      "id": "boc:BOC-A-2026-233-4038",
+      "deadlineStatus": "abierta",
+      "classifierVersion": 6
+    },
+    {
+      "source": "boe",
+      "officialId": "BOE-A-2026-23809",
+      "title": "Resolución de 6 de noviembre de 2026, de la Universidad de Zaragoza, por la que se publica la convocatoria de proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala de Técnicos Medios de Informática.",
+      "organism": "Universidades",
+      "scope": "estado",
+      "place": "Universidades",
+      "publishedAt": "2026-11-13",
+      "bulletin": "BOE núm. 283 — 13 de noviembre de 2026",
+      "section": "II.B Oposiciones y concursos",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-23809",
+      "pdfUrl": "https://www.boe.es/boe/dias/2026/11/13/pdfs/BOE-A-2026-23809.pdf",
+      "plazas": 8,
+      "access": "promocion-interna",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": "2026-12-04",
+      "deadlineBasis": "estimado",
+      "deadlineQuote": "El plazo de presentación de solicitudes será de veinte días naturales a contar desde el siguiente al de la publicación de esta resolución en el «Boletín Oficial del Estado».",
+      "deadlineDays": 20,
+      "it": {
+        "level": "probable",
+        "families": [
+          "gestion-tic"
+        ],
+        "reasons": [
+          {
+            "term": "informatica",
+            "family": "gestion-tic",
+            "where": "titulo",
+            "weight": 4
+          }
+        ],
+        "score": 12,
+        "plazaNames": []
+      },
+      "excerpt": "En el «Boletín Oficial de Aragón» número 214, de 5 de noviembre de 2026, se ha publicado la convocatoria de ocho plazas para el ingreso por el turno de acceso libre y siete plazas por el turno de promoción interna, en la Escala de Técnicos Medios de Informática de la Universidad de Zaragoza, mediante el sistema de oposición y concurso-oposición. (OPO-15/2026).…",
+      "hasFullText": true,
+      "id": "boe:BOE-A-2026-23809",
+      "deadlineStatus": "abierta",
+      "classifierVersion": 6
+    },
+    {
+      "source": "boc",
+      "officialId": "BOC-A-2026-217-3723",
+      "title": "Secretaría General Técnica.- Resolución de 16 de octubre de 2026, por la que se convoca, por el procedimiento de libre designación, la provisión del puesto de trabajo n.º 13367510, denominado Jefatura de Servicio de Sistemas Económico-Financieros, adscrito a la Intervención General de esta Consejería.",
+      "organism": "Consejería de Hacienda y Relaciones con la Unión Europea",
+      "scope": "canarias",
+      "place": "Canarias",
+      "publishedAt": "2026-10-29",
+      "bulletin": "BOC núm. 217 · 29/10/2026",
+      "section": "II. Autoridades y personal · Oposiciones y concursos",
+      "url": "https://www.gobiernodecanarias.org/boc/2026/217/3723.html",
+      "pdfUrl": "https://sede.gobiernodecanarias.org/boc/boc-a-2026-217-3723.pdf",
+      "plazas": null,
+      "access": "libre-designacion",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": "2026-11-19",
+      "deadlineBasis": "estimado",
+      "deadlineQuote": "Segunda.- De conformidad con lo dispuesto en el artículo 78.3 de la Ley 2/1987, de 30 de marzo, de la Función Pública Canaria, los puestos de trabajo de libre designación se proveerán mediante convocatoria pública anunciada en el Boletín Oficial de Canarias, indicando la denominación, nivel, localización, así como los requisitos mínimos exigibles a las personas funcionarias que aspiren a desempeñarlos, concediéndose",
+      "deadlineDays": 15,
+      "it": {
+        "level": "posible",
+        "families": [
+          "sistemas",
+          "gestion-tic",
+          "redes",
+          "ciberseguridad"
+        ],
+        "reasons": [
+          {
+            "term": "sistemas",
+            "family": "sistemas",
+            "where": "titulo",
+            "weight": 2
+          },
+          {
+            "term": "telecomunicaciones",
+            "family": "redes",
+            "where": "texto",
+            "weight": 5
+          },
+          {
+            "term": "seguridad de la informacion",
+            "family": "ciberseguridad",
+            "where": "texto",
+            "weight": 4
+          },
+          {
+            "term": "tecnologias de la informacion",
+            "family": "gestion-tic",
+            "where": "texto",
+            "weight": 4
+          },
+          {
+            "term": "administracion electronica",
+            "family": "gestion-tic",
+            "where": "texto",
+            "weight": 4
+          }
+        ],
+        "score": 21,
+        "plazaNames": []
+      },
+      "excerpt": "exigidos para el desempeño del puesto. Segunda.- De conformidad con lo dispuesto en el artículo 78.3 de la Ley 2/1987, de 30 de marzo, de la Función Pública Canaria, los puestos de trabajo de libre designación se proveerán mediante convocatoria pública anunciada en el Boletín Oficial de Canarias, indicando la denominación, nivel, localización, así como los requisitos mínimos exigibles a las personas funcionarias que…",
+      "hasFullText": true,
+      "id": "boc:BOC-A-2026-217-3723",
+      "deadlineStatus": "abierta",
+      "classifierVersion": 6
+    },
+    {
+      "source": "boc",
+      "officialId": "BOC-A-2026-217-3724",
+      "title": "Secretaría General Técnica.- Resolución de 16 de octubre de 2026, por la que se convoca, por el procedimiento de libre designación, la provisión del puesto de trabajo n.º 13373310, denominado Jefatura de Servicio de Proyectos Económico-Financieros, adscrito a la Intervención General de esta Consejería.",
+      "organism": "Consejería de Hacienda y Relaciones con la Unión Europea",
+      "scope": "canarias",
+      "place": "Canarias",
+      "publishedAt": "2026-10-29",
+      "bulletin": "BOC núm. 217 · 29/10/2026",
+      "section": "II. Autoridades y personal · Oposiciones y concursos",
+      "url": "https://www.gobiernodecanarias.org/boc/2026/217/3724.html",
+      "pdfUrl": "https://sede.gobiernodecanarias.org/boc/boc-a-2026-217-3724.pdf",
+      "plazas": null,
+      "access": "libre-designacion",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": "2026-11-19",
+      "deadlineBasis": "estimado",
+      "deadlineQuote": "Segunda.- De conformidad con lo dispuesto en el artículo 78.3 de la Ley 2/1987, de 30 de marzo, de la Función Pública Canaria, los puestos de trabajo de libre designación se proveerán mediante convocatoria pública anunciada en el Boletín Oficial de Canarias, indicando la denominación, nivel, localización, así como los requisitos mínimos exigibles a las personas funcionarias que aspiren a desempeñarlos, concediéndose",
+      "deadlineDays": 15,
+      "it": {
+        "level": "posible",
+        "families": [
+          "gestion-tic",
+          "redes",
+          "ciberseguridad"
+        ],
+        "reasons": [
+          {
+            "term": "telecomunicaciones",
+            "family": "redes",
+            "where": "texto",
+            "weight": 5
+          },
+          {
+            "term": "seguridad de la informacion",
+            "family": "ciberseguridad",
+            "where": "texto",
+            "weight": 4
+          },
+          {
+            "term": "tecnologias de la informacion",
+            "family": "gestion-tic",
+            "where": "texto",
+            "weight": 4
+          },
+          {
+            "term": "administracion electronica",
+            "family": "gestion-tic",
+            "where": "texto",
+            "weight": 4
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "exigidos para el desempeño del puesto. Segunda.- De conformidad con lo dispuesto en el artículo 78.3 de la Ley 2/1987, de 30 de marzo, de la Función Pública Canaria, los puestos de trabajo de libre designación se proveerán mediante convocatoria pública anunciada en el Boletín Oficial de Canarias, indicando la denominación, nivel, localización, así como los requisitos mínimos exigibles a las personas funcionarias que…",
+      "hasFullText": true,
+      "id": "boc:BOC-A-2026-217-3724",
+      "deadlineStatus": "abierta",
+      "classifierVersion": 6
+    }
+  ]
+}
