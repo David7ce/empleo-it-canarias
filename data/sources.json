@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-19T02:09:55.277Z",
+  "generatedAt": "2026-11-19T18:48:28.123Z",
   "sources": [
     {
       "id": "boe",
@@ -21,7 +21,7 @@
       "scope": "Gobierno de Canarias, cabildos, ayuntamientos y universidades públicas canarias",
       "what": "Anuncios de la sección II (autoridades y personal): oposiciones, concursos y procesos selectivos de la administración canaria y local.",
       "method": "HTML oficial del boletín (archivo anual + sumario diario)",
-      "caveat": "El plazo se estima a partir de los días hábiles que cita la resolución; no descuenta festivos."
+      "caveat": "El plazo se calcula descontando fines de semana y los festivos de Canarias y Tenerife; los festivos locales del municipio no se descuentan."
     },
     {
       "id": "cabildo",
@@ -79,7 +79,7 @@
     }
   ],
   "report": {
-    "generatedAt": "2026-11-19T02:09:55.277Z",
+    "generatedAt": "2026-11-19T18:48:28.123Z",
     "window": {
       "days": 90,
       "from": "2026-08-22",
@@ -88,18 +88,18 @@
     "sources": {
       "boe": {
         "ok": true,
-        "ms": 9560,
-        "days": 76,
-        "daysWithoutBulletin": 14,
-        "items": 2279,
-        "itCandidates": 4,
-        "textFetched": 11,
+        "ms": 15522,
+        "days": 77,
+        "daysWithoutBulletin": 13,
+        "items": 2311,
+        "itCandidates": 5,
+        "textFetched": 12,
         "errors": [],
-        "offers": 4
+        "offers": 5
       },
       "boc": {
         "ok": true,
-        "ms": 967,
+        "ms": 1975,
         "bulletins": 65,
         "items": 1015,
         "itCandidates": 4,
@@ -110,7 +110,7 @@
       },
       "cabildo": {
         "ok": true,
-        "ms": 16,
+        "ms": 495,
         "items": 32,
         "itCandidates": 4,
         "errors": [],
@@ -118,7 +118,7 @@
       },
       "bop": {
         "ok": true,
-        "ms": 246,
+        "ms": 275,
         "days": 40,
         "daysWithoutBulletin": 50,
         "items": 1438,
@@ -130,7 +130,7 @@
     "errors": []
   },
   "cache": {
-    "hits": 391,
-    "misses": 76
+    "hits": 392,
+    "misses": 77
   }
 }

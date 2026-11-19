@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-11-19T02:09:55.277Z",
+  "generatedAt": "2026-11-19T18:48:28.123Z",
   "window": {
     "days": 90,
     "from": "2026-08-22",
     "to": "2026-11-19"
   },
   "counts": {
-    "offers": 16,
-    "corpus": 3577,
+    "offers": 17,
+    "corpus": 3609,
     "bySource": {
       "cabildo": 4,
+      "boe": 5,
       "boc": 4,
-      "boe": 4,
       "bop": 4
     },
-    "open": 11
+    "open": 12
   },
   "offers": [
     {
@@ -212,6 +212,90 @@
       "hasFullText": false,
       "id": "cabildo:TFE-3247286",
       "deadlineStatus": "abierta-portal",
+      "classifierVersion": 6
+    },
+    {
+      "source": "boe",
+      "officialId": "BOE-A-2026-24218",
+      "title": "Resolución de 11 de noviembre de 2026, del Instituto Nacional de Gestión Sanitaria, por la que se convoca proceso selectivo por concurso-oposición, por el sistema general de acceso libre, para acceso a la condición de personal estatutario fijo en plazas de la categoría de Técnico/a Titulado/a Medio en Informática.",
+      "organism": "Ministerio de Sanidad",
+      "scope": "estado",
+      "place": "Ministerio de Sanidad",
+      "publishedAt": "2026-11-19",
+      "bulletin": "BOE núm. 288 — 19 de noviembre de 2026",
+      "section": "II.B Oposiciones y concursos",
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24218",
+      "pdfUrl": "https://www.boe.es/boe/dias/2026/11/19/pdfs/BOE-A-2026-24218.pdf",
+      "plazas": null,
+      "access": "promocion-interna",
+      "grupo": null,
+      "titulacion": [
+        "Titulación universitaria de grado"
+      ],
+      "deadline": "2026-12-21",
+      "deadlineBasis": "calculado",
+      "deadlineQuote": "Plazo de presentación 4.6 Las personas interesadas dispondrán de un plazo de presentación de solicitudes de veinte días hábiles contados a partir del día siguiente al de la fecha de publicación de esta convocatoria en el «Boletín Oficial del Estado», excluyéndose del cómputo los sábados, domingos y días declarados festivos.",
+      "deadlineDays": 20,
+      "it": {
+        "level": "probable",
+        "families": [
+          "gestion-tic",
+          "desarrollo",
+          "sistemas",
+          "ciberseguridad",
+          "datos",
+          "redes"
+        ],
+        "reasons": [
+          {
+            "term": "informatica",
+            "family": "gestion-tic",
+            "where": "titulo",
+            "weight": 4
+          },
+          {
+            "term": "desarrollo de software",
+            "family": "desarrollo",
+            "where": "texto",
+            "weight": 5
+          },
+          {
+            "term": "desarrollo web",
+            "family": "desarrollo",
+            "where": "texto",
+            "weight": 5
+          },
+          {
+            "term": "sistemas informaticos",
+            "family": "sistemas",
+            "where": "texto",
+            "weight": 5
+          },
+          {
+            "term": "administracion de sistemas",
+            "family": "sistemas",
+            "where": "texto",
+            "weight": 5
+          },
+          {
+            "term": "redes de comunicaciones",
+            "family": "redes",
+            "where": "texto",
+            "weight": 5
+          }
+        ],
+        "score": 47,
+        "plazaNames": [
+          "Técnico/a Titulado/a Medio en Informática de las Instituciones Sanitarias del Instituto Nac",
+          "Técnico/a Titulado/a Medio en Informática",
+          "referencia",
+          "procedencia"
+        ]
+      },
+      "excerpt": "de las personas aspirantes 3.1 Las personas candidatas deberán poseer en el día de finalización del plazo de presentación de solicitudes y mantener hasta el momento de la toma de posesión como personal estatutario fijo los requisitos exigidos.…",
+      "hasFullText": true,
+      "id": "boe:BOE-A-2026-24218",
+      "deadlineStatus": "abierta",
       "classifierVersion": 6
     },
     {

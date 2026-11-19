@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-19T02:09:55.277Z",
+  "generatedAt": "2026-11-19T18:48:28.123Z",
   "window": {
     "days": 90,
     "from": "2026-08-22",
     "to": "2026-11-19"
   },
-  "count": 3577,
+  "count": 3609,
   "fields": [
     "id",
     "source",
@@ -22806,6 +22806,326 @@
       "2026-11-18",
       null,
       "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24178"
+    ],
+    [
+      "boe:BOE-A-2026-24212",
+      "boe",
+      "BOE-A-2026-24212",
+      "Orden PJC/1237/2026, de 12 de noviembre, por la que se aprueba la relación provisional de personas admitidas y excluidas, y se nombra el Tribunal calificador del proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo Especial de Técnicos Especialistas del Instituto Nacional de Toxicología y Ciencias Forenses, convocado por Orden PJC/1535/2025, de 12 de diciembre.",
+      "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24212"
+    ],
+    [
+      "boe:BOE-A-2026-24213",
+      "boe",
+      "BOE-A-2026-24213",
+      "Resolución de 11 de noviembre de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
+      "Ministerio de Hacienda",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24213"
+    ],
+    [
+      "boe:BOE-A-2026-24214",
+      "boe",
+      "BOE-A-2026-24214",
+      "Resolución de 11 de noviembre de 2026, de la Subsecretaría, por la que se convoca concurso general para la provisión de puestos de trabajo.",
+      "Ministerio de Hacienda",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24214"
+    ],
+    [
+      "boe:BOE-A-2026-24215",
+      "boe",
+      "BOE-A-2026-24215",
+      "Resolución de 12 de noviembre de 2026, de la Subsecretaría, por la que se corrigen errores en la de 19 de octubre de 2026, por la que se convoca concurso para la provisión de puestos de trabajo en el Organismo Estatal Inspección de Trabajo y Seguridad Social.",
+      "Ministerio de Trabajo y Economía Social",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24215"
+    ],
+    [
+      "boe:BOE-A-2026-24216",
+      "boe",
+      "BOE-A-2026-24216",
+      "Orden TES/1238/2026, de 6 de noviembre, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
+      "Ministerio de Trabajo y Economía Social",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24216"
+    ],
+    [
+      "boe:BOE-A-2026-24217",
+      "boe",
+      "BOE-A-2026-24217",
+      "Resolución de 11 de noviembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo de Ingenieros Técnicos en Especialidades Agrícolas.",
+      "Ministerio de Agricultura, Pesca y Alimentación",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24217"
+    ],
+    [
+      "boe:BOE-A-2026-24218",
+      "boe",
+      "BOE-A-2026-24218",
+      "Resolución de 11 de noviembre de 2026, del Instituto Nacional de Gestión Sanitaria, por la que se convoca proceso selectivo por concurso-oposición, por el sistema general de acceso libre, para acceso a la condición de personal estatutario fijo en plazas de la categoría de Técnico/a Titulado/a Medio en Informática.",
+      "Ministerio de Sanidad",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24218"
+    ],
+    [
+      "boe:BOE-A-2026-24219",
+      "boe",
+      "BOE-A-2026-24219",
+      "Resolución de 11 de noviembre de 2026, del Ayuntamiento de València (Valencia/València), referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
+      "Administración Local",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24219"
+    ],
+    [
+      "boe:BOE-A-2026-24220",
+      "boe",
+      "BOE-A-2026-24220",
+      "Resolución de 12 de noviembre de 2026, del Ayuntamiento de Alcorcón (Madrid), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+      "Administración Local",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24220"
+    ],
+    [
+      "boe:BOE-A-2026-24221",
+      "boe",
+      "BOE-A-2026-24221",
+      "Resolución de 28 de octubre de 2026, del Ayuntamiento de Ejea de los Caballeros (Zaragoza), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24221"
+    ],
+    [
+      "boe:BOE-A-2026-24222",
+      "boe",
+      "BOE-A-2026-24222",
+      "Resolución de 10 de noviembre de 2026, del Ayuntamiento de Cervo (Lugo), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24222"
+    ],
+    [
+      "boe:BOE-A-2026-24223",
+      "boe",
+      "BOE-A-2026-24223",
+      "Resolución de 11 de noviembre de 2026, del Ayuntamiento de Burgos, referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24223"
+    ],
+    [
+      "boe:BOE-A-2026-24224",
+      "boe",
+      "BOE-A-2026-24224",
+      "Resolución de 12 de noviembre de 2026, del Ayuntamiento de Borriana/Burriana (Castellón/Castelló), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24224"
+    ],
+    [
+      "boe:BOE-A-2026-24225",
+      "boe",
+      "BOE-A-2026-24225",
+      "Resolución de 12 de noviembre de 2026, de la Diputación Provincial de Ciudad Real, referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24225"
+    ],
+    [
+      "boe:BOE-A-2026-24226",
+      "boe",
+      "BOE-A-2026-24226",
+      "Resolución de 12 de noviembre de 2026, del Ayuntamiento de Aljaraque (Huelva), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24226"
+    ],
+    [
+      "boe:BOE-A-2026-24227",
+      "boe",
+      "BOE-A-2026-24227",
+      "Resolución de 12 de noviembre de 2026, del Ayuntamiento de Castellanos de Moriscos (Salamanca), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24227"
+    ],
+    [
+      "boe:BOE-A-2026-24228",
+      "boe",
+      "BOE-A-2026-24228",
+      "Resolución de 12 de noviembre de 2026, del Ayuntamiento de Ribeira (A Coruña), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24228"
+    ],
+    [
+      "boe:BOE-A-2026-24229",
+      "boe",
+      "BOE-A-2026-24229",
+      "Resolución de 12 de noviembre de 2026, del Ayuntamiento de Portillo de Toledo (Toledo), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24229"
+    ],
+    [
+      "boe:BOE-A-2026-24230",
+      "boe",
+      "BOE-A-2026-24230",
+      "Resolución de 12 de noviembre de 2026, del Ayuntamiento de Reus (Tarragona), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24230"
+    ],
+    [
+      "boe:BOE-A-2026-24231",
+      "boe",
+      "BOE-A-2026-24231",
+      "Resolución de 12 de noviembre de 2026, del Ayuntamiento de Tarragona, referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24231"
+    ],
+    [
+      "boe:BOE-A-2026-24232",
+      "boe",
+      "BOE-A-2026-24232",
+      "Resolución de 12 de noviembre de 2026, del Ayuntamiento de Ejea de los Caballeros (Zaragoza), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24232"
+    ],
+    [
+      "boe:BOE-A-2026-24233",
+      "boe",
+      "BOE-A-2026-24233",
+      "Resolución de 12 de noviembre de 2026, del Ayuntamiento de Consell (Illes Balears), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24233"
+    ],
+    [
+      "boe:BOE-A-2026-24234",
+      "boe",
+      "BOE-A-2026-24234",
+      "Resolución de 13 de noviembre de 2026, del Ayuntamiento de Alcázar (Ciudad Real), Patronato Municipal de Cultura, referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24234"
+    ],
+    [
+      "boe:BOE-A-2026-24235",
+      "boe",
+      "BOE-A-2026-24235",
+      "Resolución de 13 de noviembre de 2026, del Ayuntamiento de Gójar (Granada), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24235"
+    ],
+    [
+      "boe:BOE-A-2026-24236",
+      "boe",
+      "BOE-A-2026-24236",
+      "Resolución de 13 de noviembre de 2026, del Ayuntamiento de Daganzo de Arriba (Madrid), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24236"
+    ],
+    [
+      "boe:BOE-A-2026-24237",
+      "boe",
+      "BOE-A-2026-24237",
+      "Resolución de 13 de noviembre de 2026, del Ayuntamiento de San Clemente (Cuenca), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24237"
+    ],
+    [
+      "boe:BOE-A-2026-24238",
+      "boe",
+      "BOE-A-2026-24238",
+      "Resolución de 13 de noviembre de 2026, del Consejo Comarcal del Vallés Oriental (Barcelona), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24238"
+    ],
+    [
+      "boe:BOE-A-2026-24239",
+      "boe",
+      "BOE-A-2026-24239",
+      "Resolución de 12 de noviembre de 2026, de la Universidad de Alcalá, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "Universidades",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24239"
+    ],
+    [
+      "boe:BOE-A-2026-24240",
+      "boe",
+      "BOE-A-2026-24240",
+      "Resolución de 12 de noviembre de 2026, de la Universidad de Málaga, por la que se convoca concurso de acceso a plaza de cuerpos docentes universitarios.",
+      "Universidades",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24240"
+    ],
+    [
+      "boe:BOE-A-2026-24241",
+      "boe",
+      "BOE-A-2026-24241",
+      "Resolución de 13 de noviembre de 2026, de la Universidad de Almería, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "Universidades",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24241"
+    ],
+    [
+      "boe:BOE-A-2026-24242",
+      "boe",
+      "BOE-A-2026-24242",
+      "Resolución de 13 de noviembre de 2026, de la Universidad de Sevilla, por la que se modifica la composición de la Comisión evaluadora del concurso de acceso a plazas vinculadas de cuerpos docentes universitarios, convocado por Resolución de 22 de julio de 2026.",
+      "Universidades",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24242"
+    ],
+    [
+      "boe:BOE-A-2026-24243",
+      "boe",
+      "BOE-A-2026-24243",
+      "Resolución de 2 de noviembre de 2026, de la Universitat de València, por la que se convocan pruebas selectivas de acceso, por el sistema general de acceso libre, a la Escala Técnica Superior de Investigación.",
+      "Universidades",
+      "2026-11-19",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24243"
     ],
     [
       "boc:BOC-A-2026-169-3041",
