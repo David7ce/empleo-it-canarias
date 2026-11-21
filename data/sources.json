@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-19T18:48:28.123Z",
+  "generatedAt": "2026-11-21T21:48:19.340Z",
   "sources": [
     {
       "id": "boe",
@@ -79,19 +79,19 @@
     }
   ],
   "report": {
-    "generatedAt": "2026-11-19T18:48:28.123Z",
+    "generatedAt": "2026-11-21T21:48:19.340Z",
     "window": {
       "days": 90,
-      "from": "2026-08-22",
-      "to": "2026-11-19"
+      "from": "2026-08-24",
+      "to": "2026-11-21"
     },
     "sources": {
       "boe": {
         "ok": true,
-        "ms": 15522,
-        "days": 77,
-        "daysWithoutBulletin": 13,
-        "items": 2311,
+        "ms": 8603,
+        "days": 78,
+        "daysWithoutBulletin": 12,
+        "items": 2362,
         "itCandidates": 5,
         "textFetched": 12,
         "errors": [],
@@ -99,7 +99,7 @@
       },
       "boc": {
         "ok": true,
-        "ms": 1975,
+        "ms": 1154,
         "bulletins": 65,
         "items": 1015,
         "itCandidates": 4,
@@ -110,7 +110,7 @@
       },
       "cabildo": {
         "ok": true,
-        "ms": 495,
+        "ms": 24,
         "items": 32,
         "itCandidates": 4,
         "errors": [],
@@ -118,11 +118,11 @@
       },
       "bop": {
         "ok": true,
-        "ms": 275,
-        "days": 40,
-        "daysWithoutBulletin": 50,
-        "items": 1438,
-        "employmentItems": 251,
+        "ms": 697,
+        "days": 41,
+        "daysWithoutBulletin": 49,
+        "items": 1473,
+        "employmentItems": 257,
         "offers": 4,
         "errors": []
       }
@@ -130,7 +130,7 @@
     "errors": []
   },
   "cache": {
-    "hits": 392,
-    "misses": 77
+    "hits": 390,
+    "misses": 80
   }
 }

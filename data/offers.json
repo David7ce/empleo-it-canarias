@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-19T18:48:28.123Z",
+  "generatedAt": "2026-11-21T21:48:19.340Z",
   "window": {
     "days": 90,
-    "from": "2026-08-22",
-    "to": "2026-11-19"
+    "from": "2026-08-24",
+    "to": "2026-11-21"
   },
   "counts": {
     "offers": 17,
-    "corpus": 3609,
+    "corpus": 3669,
     "bySource": {
       "cabildo": 4,
       "boe": 5,
@@ -519,7 +519,7 @@
       "excerpt": "exigidos para el desempeño del puesto. Segunda.- De conformidad con lo dispuesto en el artículo 78.3 de la Ley 2/1987, de 30 de marzo, de la Función Pública Canaria, los puestos de trabajo de libre designación se proveerán mediante convocatoria pública anunciada en el Boletín Oficial de Canarias, indicando la denominación, nivel, localización, así como los requisitos mínimos exigibles a las personas funcionarias que…",
       "hasFullText": true,
       "id": "boc:BOC-A-2026-217-3723",
-      "deadlineStatus": "abierta",
+      "deadlineStatus": "cerrada",
       "classifierVersion": 6
     },
     {
@@ -581,7 +581,7 @@
       "excerpt": "exigidos para el desempeño del puesto. Segunda.- De conformidad con lo dispuesto en el artículo 78.3 de la Ley 2/1987, de 30 de marzo, de la Función Pública Canaria, los puestos de trabajo de libre designación se proveerán mediante convocatoria pública anunciada en el Boletín Oficial de Canarias, indicando la denominación, nivel, localización, así como los requisitos mínimos exigibles a las personas funcionarias que…",
       "hasFullText": true,
       "id": "boc:BOC-A-2026-217-3724",
-      "deadlineStatus": "abierta",
+      "deadlineStatus": "cerrada",
       "classifierVersion": 6
     },
     {
