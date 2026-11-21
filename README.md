@@ -60,8 +60,12 @@ npm run task:install  # tarea diaria de Windows que ejecuta npm run refresh
 ```
 
 `npm run task:install` registra una tarea en el usuario actual (sin
-administrador) que corre `npm run refresh` cada día a las 08:00 y deja el
-registro en `logs/refresh.log`. Se quita con `npm run task:remove`.
+administrador) que corre `npm run refresh` cada día a las 08:00 y, además, al
+iniciar sesión (5 minutos después, para que haya red), y deja el registro en
+`logs/refresh.log`. El disparador de inicio de sesión cubre los días en que el
+equipo está apagado a las 08:00. Opciones del script: `-Hour`/`-Minute`,
+`-LogonDelayMinutes` y `-NoLogon` (solo el diario). Se quita con
+`npm run task:remove`.
 
 Opciones de ingesta:
 

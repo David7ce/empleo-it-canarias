@@ -1,6 +1,6 @@
 # Handoff — empleo-it-canarias
 
-Actualizado: 2026-11-19.
+Actualizado: 2026-11-21.
 
 ## Estado
 
@@ -27,8 +27,12 @@ publicaciones** en el corpus de verificación y **16 convocatorias TIC** (4 BOE,
   está verificado, cae a `estimado`.
 - **Verificador**: identificador (BOE/BOC/TFE), título y señales de riesgo.
 - **Exportación**: CSV (`;` + BOM), JSON y calendario `.ics` con los plazos.
-- **Refresco**: `scripts/install-task.ps1` registra una tarea diaria; **no** se
-  ha instalado desde el agente.
+- **Refresco**: tarea `EmpleoITCanarias-Refresh` instalada, con dos disparadores:
+  diario a las 08:00 y al iniciar sesión (+5 min). El de inicio de sesión se añadió
+  el 2026-11-21 porque la tarea nunca había corrido sola: el equipo estaba apagado
+  a las 08:00 y la recuperación de `StartWhenAvailable` no se disparó al arrancar.
+  Lanzada desde el Programador de tareas el 2026-11-21 a las 21:48: resultado 0 y
+  `logs/refresh.log` al día.
 
 ## Decisiones que no conviene deshacer sin pensarlo
 
@@ -45,8 +49,10 @@ publicaciones** en el corpus de verificación y **16 convocatorias TIC** (4 BOE,
 
 ## Pendiente
 
-- [ ] Publicar en GitHub bajo `David7ce` (repo local; sin remoto).
-- [ ] Instalar la tarea diaria: `npm run task:install` (decisión de la persona).
+- [ ] Comprobar en `logs/refresh.log` que el siguiente inicio de sesión (o las 08:00 del
+      2026-11-22) deja una entrada `===` nueva sin que nadie lance la tarea.
+- Ojo: `npm test` falla en Git Bash (`reading 'config'` al cargar las suites); desde
+      PowerShell pasa 49/49. Es del entorno, no del código.
 - [ ] Extraer texto del PDF del BOP para tener plazo de la administración local.
 - [ ] Valorar `cabildoemplea.es` (ofertas privadas de Tenerife); su `wp-json`
       respondió 404 y hay que ver qué stack usa.

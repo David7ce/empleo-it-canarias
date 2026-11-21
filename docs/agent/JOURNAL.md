@@ -2,6 +2,19 @@
 
 Append-only, lo más nuevo primero.
 
+## 2026-11-21 — disparador al iniciar sesión
+
+- La tarea diaria no había corrido nunca sola desde su instalación el 19: el
+  equipo estaba apagado a las 08:00 y `StartWhenAvailable` no la recuperó al
+  arrancar. Lanzada desde el Programador de tareas funciona (resultado 0).
+- `install-task.ps1` registra ahora también un disparador `AtLogOn` del usuario
+  actual con 5 min de retraso (`-LogonDelayMinutes`, `-NoLogon`). Reinstalada:
+  `Daily 08:00` + `Logon WINSYS\d7 PT5M`, sin administrador. `MultipleInstances
+  IgnoreNew` evita solapes.
+- El script se guarda en UTF-8 **con BOM**: sin él, Windows PowerShell 5.1 lo leía
+  como ANSI y los mensajes salían con tildes rotas.
+- Datos: refresco del 2026-11-21 (17 convocatorias TIC, 3.669 publicaciones).
+
 ## 2026-11-19 — segunda tanda
 
 - Cuarta fuente: **BOP de Santa Cruz de Tenerife**. Su `sumario.php` da el
