@@ -1,6 +1,6 @@
-# Handoff — empleo-it-canarias
+# Handoff - empleo-it-canarias
 
-Actualizado: 2026-11-21.
+Actualizado: 2026-11-22.
 
 ## Estado
 
@@ -9,8 +9,8 @@ App funcionando de punta a punta, con cuatro fuentes. `npm test` (49 pruebas),
 Chromium: lista, filtros, ficha con enlace propio, verificador, fuentes, claro y
 oscuro.
 
-Datos publicados: ventana **22 ago – 19 nov 2026** (90 días), **3.577
-publicaciones** en el corpus de verificación y **16 convocatorias TIC** (4 BOE,
+Datos publicados: ventana **24 ago - 21 nov 2026** (90 días), **3.669
+publicaciones** en el corpus de verificación y **17 convocatorias TIC** (5 BOE,
 4 BOC, 4 Cabildo, 4 BOP). El corpus retiene **180 días**.
 
 ## Qué está comprobado
@@ -32,7 +32,9 @@ publicaciones** en el corpus de verificación y **16 convocatorias TIC** (4 BOE,
   el 2026-11-21 porque la tarea nunca había corrido sola: el equipo estaba apagado
   a las 08:00 y la recuperación de `StartWhenAvailable` no se disparó al arrancar.
   Lanzada desde el Programador de tareas el 2026-11-21 a las 21:48: resultado 0 y
-  `logs/refresh.log` al día.
+  `logs/refresh.log` al día. El 2026-11-21 a las 22:53:10 la tarea volvió a correr
+  sola (resultado 0, entrada `===` nueva en el log); la reingesta salió idéntica a
+  la de las 21:48 (17 convocatorias, 3.669 publicaciones, sin altas ni bajas).
 
 ## Decisiones que no conviene deshacer sin pensarlo
 
@@ -49,8 +51,9 @@ publicaciones** en el corpus de verificación y **16 convocatorias TIC** (4 BOE,
 
 ## Pendiente
 
-- [ ] Comprobar en `logs/refresh.log` que el siguiente inicio de sesión (o las 08:00 del
-      2026-11-22) deja una entrada `===` nueva sin que nadie lance la tarea.
+- [ ] Comprobar que la ejecución de las 22:53 del 2026-11-21 (resultado 0, entrada
+      nueva en el log) salió del disparador de inicio de sesión y no de una
+      ejecución manual; si se confirma, borrar esta línea.
 - Ojo: `npm test` falla en Git Bash (`reading 'config'` al cargar las suites); desde
       PowerShell pasa 49/49. Es del entorno, no del código.
 - [ ] Extraer texto del PDF del BOP para tener plazo de la administración local.
