@@ -47,7 +47,7 @@ function inScope(value: Scope, filter: ScopeFilter) {
 }
 type SortMode = 'recientes' | 'plazo' | 'plazas';
 
-const ALL_SOURCES: SourceId[] = ['boe', 'boc', 'cabildo', 'bop'];
+const ALL_SOURCES: SourceId[] = ['boe', 'boc', 'cabildo', 'bop', 'emplea', 'remotive', 'wwr', 'manual'];
 
 export function App() {
   const [view, setView] = useState<View>('ofertas');
@@ -302,7 +302,7 @@ export function App() {
           <section className="stats">
             <div className="stat">
               <span className="stat-value">{stats.total}</span>
-              <span className="stat-label">convocatorias TIC en el ámbito elegido</span>
+              <span className="stat-label">ofertas TIC en el ámbito elegido</span>
             </div>
             <div className="stat">
               <span className="stat-value">{stats.open}</span>
