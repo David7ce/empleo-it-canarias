@@ -4,14 +4,19 @@ Actualizado: 2026-11-23.
 
 ## Estado
 
-App funcionando de punta a punta, con **ocho fuentes** (cuatro de empleo público,
-el portal privado de Tenerife, dos de empleo remoto y las ofertas a mano).
-`npx vitest run` (62 pruebas), `npm run build` y `node scripts/ingest.mjs` pasan.
+App funcionando de punta a punta, con **nueve fuentes** (cuatro de empleo público,
+dos portales privados de Tenerife, dos de empleo remoto y las ofertas a mano).
+`npx vitest run` (65 pruebas), `npm run build` y `node scripts/ingest.mjs` pasan.
 
-Datos publicados: ventana **25 ago - 23 nov 2026** (90 días), **3.891
-publicaciones** en el corpus de verificación y **44 ofertas TIC** (5 BOE, 4 BOC, 4
-Cabildo, 4 BOP, 1 Cabildo Emplea, 5 Remotive, 21 WWR). El corpus retiene **180
-días**.
+Datos publicados: ventana **25 ago - 23 nov 2026** (90 días), **4.200
+publicaciones** en el corpus de verificación y **353 ofertas TIC** (5 BOE, 4 BOC, 4
+Cabildo, 4 BOP, 1 Cabildo Emplea, **309 Tecnoempleo**, 5 Remotive, 21 WWR). El
+corpus retiene **180 días**.
+
+**El ámbito por defecto es «Canarias + Tenerife + remoto»**, no «solo Tenerife»:
+con Tecnoempleo dentro ya hay cientos de ofertas de la isla, y esconder el remoto
+dejaría fuera puestos que se pueden desempeñar desde aquí. «Solo Tenerife» sigue a
+un clic.
 
 ## Empleo privado y remoto (2026-11-23)
 
@@ -28,10 +33,14 @@ desde Canarias, mirando primero Tenerife.
 - **Ofertas a mano** (`scripts/add-offer.mjs` + `data/manual/offers.json`): para
   lo que solo está en InfoJobs, LinkedIn, un PDF o un correo. Se guarda
   versionado, se clasifica y aparece como una fuente más.
-- **Tecnoempleo** sería la fuente TIC natural de Tenerife, pero el 23/11 devolvía
-  503 con página de mantenimiento. Queda documentado en `docs/fuentes.md`.
-- **Filtro de ámbito** con Tenerife por defecto (`SCOPE_SETS` en `src/App.tsx`);
-  «Canarias» añade el archipiélago y el remoto; «toda España» añade el BOE.
+- **Tecnoempleo** (`scripts/lib/tecnoempleo.mjs`) es la fuente que resuelve el
+  hueco: 309 ofertas TIC de la provincia de Santa Cruz de Tenerife, muchas
+  remotas. El 23/11 por la mañana el portal estaba en mantenimiento (503); por la
+  tarde volvió y se pudo adaptar. La tarjeta ya trae empresa, fecha, modalidad,
+  extracto y etiquetas, así que **no se piden las 309 fichas**: once páginas de
+  listado y nada más.
+- **Filtro de ámbito** (`SCOPE_SETS` en `src/App.tsx`): por defecto Canarias +
+  Tenerife + remoto; «Solo Tenerife» y «toda España (BOE)» siguen disponibles.
 
 ## Qué está comprobado
 
@@ -85,14 +94,12 @@ desde Canarias, mirando primero Tenerife.
 
 ## Pendiente
 
-- [ ] **Tecnoempleo** (`pr=272` = Santa Cruz de Tenerife): el 2026-11-23 estaba en
-      mantenimiento (503). Reintentar y, si sigue con HTML, escribir su adaptador.
-- [ ] Valorar un agregador con API de pago o clave (Adzuna, Jooble) si el volumen
-      privado de Tenerife sigue siendo insuficiente: hoy 1 de 144.
-- [ ] El filtro de ámbito por defecto es Tenerife: revisar si al dueño le sirve o
-      prefiere Canarias+remoto por defecto.
+- [ ] Valorar un agregador con API de clave (Adzuna, Jooble) para ampliar el
+      privado fuera de Tenerife.
+- [ ] Las fichas de Tecnoempleo no se descargan: el plazo y los requisitos están
+      en el anuncio. Si se quiere enriquecer, pedir solo las de una familia.
 - Ojo: `npm test` falla en Git Bash (`reading 'config'` al cargar las suites); desde
-      PowerShell pasa 62/62. Es del entorno, no del código.
+      PowerShell pasa 65/65. Es del entorno, no del código.
 - [ ] Extraer texto del PDF del BOP para tener plazo de la administración local.
 - [ ] Revisar recall de convocatorias con la plaza solo en anexo (el BOE estatal
       a veces no la nombra en el título).

@@ -43,14 +43,16 @@ Datos generados el **23 de noviembre de 2026** para la ventana
 | Cabildo de Tenerife | 32 | 4 |
 | BOP Santa Cruz de Tenerife | 255 (de empleo) | 4 |
 | Cabildo Emplea (privado, Tenerife) | 144 | 1 |
+| Tecnoempleo (privado, TIC, S.C. de Tenerife) | 309 | 309 |
 | Remotive (remoto) | 15 | 5 |
 | We Work Remotely (remoto) | 25 | 21 |
 | Añadidas a mano | 0 | 0 |
-| **Total** | **3.891 en el corpus** | **44** |
+| **Total** | **4.200 en el corpus** | **353** |
 
-El portal privado de Tenerife es sobre todo hostelería, comercio y transporte: de
-144 ofertas solo una es TIC. Las fuentes remotas son las que hoy aportan volumen
-al sector.
+Tecnoempleo es la fuente que de verdad cubre el sector en la isla: 309 ofertas TIC
+para la provincia de Santa Cruz de Tenerife, muchas de ellas remotas. El tablón
+generalista del Cabildo, en cambio, es hostelería, comercio y transporte: de 144
+ofertas solo una es del sector.
 
 Los números cambian con cada ingesta; `data/sources.json` guarda los de la
 última y la propia app los muestra en la pestaña **Fuentes**.
@@ -164,9 +166,9 @@ Reglas principales (`scripts/lib/classify.mjs`):
 ## Qué no hace (y por qué)
 
 - **No entra en portales que lo prohíben.** InfoJobs y LinkedIn no publican
-  listado ni API para esto, y rastrearlos va contra sus condiciones; Tecnoempleo,
-  que sí sería la fuente natural para TIC en Tenerife, estaba en mantenimiento el
-  23 de noviembre. Para esas ofertas está `add-offer.mjs`.
+  listado ni API para esto, y rastrearlos va contra sus condiciones. Para esas
+  ofertas está `add-offer.mjs`. Tecnoempleo sí se indexa: su listado es HTML
+  público y su paginación es explícita.
 - **No inventa cobertura.** Remotive y We Work Remotely no son empleo publicado en
   Canarias: son puestos remotos cuyo ámbito declarado permite trabajar desde aquí.
   La ficha muestra ese ámbito tal cual.
@@ -195,6 +197,7 @@ Reglas principales (`scripts/lib/classify.mjs`):
 | Cabildo de Tenerife | Convocatorias de empleo público abiertas | Portal `tenerife.es/convocatorias-de-empleo-publico` (listado + enlace a la sede) |
 | BOP de Santa Cruz de Tenerife | Anuncios de empleo de la administración local | Sumario diario `bopsantacruzdetenerife.es/bopsc2/sumario.php` (ISO-8859-1) + PDF del boletín |
 | Cabildo Emplea | Ofertas de empresa en Tenerife (y alguna administración) | Listado paginado `cabildoemplea.es/categoria/ofertas-de-empleo?pag=N` + ficha de cada anuncio |
+| Tecnoempleo | Empleo TIC de la provincia de Santa Cruz de Tenerife | Listado paginado `tecnoempleo.com/ofertas-trabajo/sta.-cruz-de-tenerife?pagina=N` (la tarjeta trae empresa, fecha, modalidad y extracto) |
 | Remotive | Empleo remoto TIC | API pública `remotive.com/api/remote-jobs` (JSON, sin clave), filtrada por categoría y ámbito |
 | We Work Remotely | Empleo remoto de programación | RSS `weworkremotely.com/categories/remote-programming-jobs.rss`, filtrado por `<region>` |
 | A mano | Lo que añade el dueño | `data/manual/offers.json`, escrito por `scripts/add-offer.mjs` |
@@ -221,6 +224,7 @@ scripts/
   lib/cabildo.mjs       adaptador Cabildo de Tenerife
   lib/bop.mjs           adaptador BOP de Santa Cruz de Tenerife
   lib/emplea.mjs        adaptador Cabildo Emplea (privado, Tenerife)
+  lib/tecnoempleo.mjs   adaptador Tecnoempleo (TIC privado, S.C. de Tenerife)
   lib/remotive.mjs      adaptador de la API de Remotive (remoto)
   lib/wwr.mjs           adaptador del RSS de We Work Remotely (remoto)
   lib/manual.mjs        ofertas añadidas a mano

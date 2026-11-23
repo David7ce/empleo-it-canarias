@@ -2,6 +2,27 @@
 
 Append-only, lo más nuevo primero.
 
+## 2026-11-23 (tarde) — Tecnoempleo: 309 ofertas TIC de Tenerife
+
+- Por la mañana el portal estaba en mantenimiento (503); por la tarde volvió con
+  315 ofertas para `pr=272`. Se adaptó `scripts/lib/tecnoempleo.mjs`: listado
+  paginado `?pagina=N` (11 páginas, 30 por página), y **no se piden las 309
+  fichas** porque la tarjeta ya trae título, empresa, fecha, modalidad, extracto y
+  etiquetas.
+- La oferta pasa de 44 a **353 TIC**: Tecnoempleo aporta 309 y es la fuente que
+  de verdad cubre el sector en la isla.
+- **Fallo de la ingesta parcial, corregido**: `--sources manual` borraba las
+  ofertas de los tablones porque `keepPrevious` las descartaba como «cerradas» sin
+  haberlas consultado. Ahora una fuente que no se ejecuta no pierde nada
+  (`keepPrevious(offer, today, refreshed)`). Probado: ingesta completa 353 y
+  después parcial 353.
+- **Ámbito por defecto**: pasa a «Canarias + Tenerife + remoto». Con Tecnoempleo
+  dentro, solo Tenerife ya enseña cientos de ofertas, pero ocultar el remoto
+  dejaba fuera puestos que se pueden hacer desde la isla. «Solo Tenerife» sigue a
+  un clic.
+- 65 pruebas (3 nuevas de Tecnoempleo con fixture real), build verde, interfaz
+  revisada en navegador.
+
 ## 2026-11-23 — empleo privado de Tenerife, remoto y ofertas a mano
 
 - Pedido del dueño: cualquier empleo, público o privado, presencial o remoto,

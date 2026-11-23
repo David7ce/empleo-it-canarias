@@ -159,16 +159,25 @@ GET https://weworkremotely.com/categories/remote-programming-jobs.rss
 - El feed de EU Remote Jobs (`euremotejobs.com/feed`) es el **blog**, no ofertas:
   no se usa.
 
-## Tecnoempleo - pendiente
+## Tecnoempleo (TIC privado, Santa Cruz de Tenerife) - comprobado el 2026-11-23
 
 ```
-GET https://www.tecnoempleo.com/ofertas-trabajo/?te=&pr=272   (pr=272 = S.C. de Tenerife)
+GET https://www.tecnoempleo.com/ofertas-trabajo/sta.-cruz-de-tenerife?pagina=N
 ```
 
-- Sería la fuente TIC natural para Tenerife (390 ofertas en el enlace guardado),
-  pero el 2026-11-23 devolvía **503 con página de mantenimiento**, no un bloqueo.
-  Reintentar cuando vuelva y, si el HTML se mantiene, escribir el adaptador con su
-  fixture y sus pruebas.
+- Portal exclusivo de informática y telecomunicaciones; pr=272 es la provincia de
+  Santa Cruz de Tenerife. **315 ofertas** el 23/11, 30 por página.
+- **Ojo con el mantenimiento**: el 23/11 por la mañana devolvía 503 con una
+  página de mantenimiento (no es un bloqueo). Por la tarde volvió; si un día falla,
+  no tocar el adaptador hasta comprobar que no es eso.
+- Paginación ?pagina=N (y <link rel="next">). La ruta canónica es
+  /ofertas-trabajo/sta.-cruz-de-tenerife.
+- Cada oferta va en un bloque precedido de `<a name="rf-<hash>">`. Dentro:
+  `h3 > a[title]` (título y URL), `<a title="Ofertas de Empleo X">` (empresa),
+  `<b>100% remoto</b> - dd/mm/aaaa` (modalidad y fecha) y
+  `span.hidden-md-down` (extracto + etiquetas `badge bg-gray-500`).
+- **No hace falta pedir las fichas**: con eso se indexa la oferta entera salvo
+  requisitos y plazo, que quedan en el anuncio enlazado.
 
 ## Portales que no se rastrean
 
