@@ -5,6 +5,7 @@ import { BOP_SOURCE } from './bop.mjs';
 import { EMPLEA_SOURCE } from './emplea.mjs';
 import { REMOTIVE_SOURCE } from './remotive.mjs';
 import { WWR_SOURCE } from './wwr.mjs';
+import { TECNOEMPLEO_SOURCE } from './tecnoempleo.mjs';
 import { MANUAL_SOURCE } from './manual.mjs';
 
 export const SOURCES = [
@@ -13,6 +14,7 @@ export const SOURCES = [
   CABILDO_SOURCE,
   BOP_SOURCE,
   EMPLEA_SOURCE,
+  TECNOEMPLEO_SOURCE,
   REMOTIVE_SOURCE,
   WWR_SOURCE,
   MANUAL_SOURCE,

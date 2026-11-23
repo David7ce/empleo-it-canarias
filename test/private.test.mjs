@@ -13,9 +13,45 @@ import {
 } from '../scripts/lib/emplea.mjs';
 import { REMOTIVE_CATEGORIES, collectRemotive, isReachableFromSpain } from '../scripts/lib/remotive.mjs';
 import { collectWwr, familyFromCategory, parseWwr, splitCompany } from '../scripts/lib/wwr.mjs';
+import {
+  familyFromText,
+  isoFromSpanishDate,
+  parseTecnoempleoPage,
+  workModeFromBadge,
+} from '../scripts/lib/tecnoempleo.mjs';
 import { normalizeManualOffer } from '../scripts/lib/manual.mjs';
 
 const fixture = (name) => readFileSync(join(__dirname, 'fixtures', name), 'utf8');
+
+describe('Tecnoempleo', () => {
+  it('lee las tarjetas con empresa, fecha, modalidad y extracto', () => {
+    const items = parseTecnoempleoPage(fixture('tecnoempleo-list.html'));
+    expect(items).toHaveLength(3);
+    const first = items[0];
+    expect(first.url).toMatch(/^https:\/\/www\.tecnoempleo\.com\/.+\/rf-[a-f0-9]+$/);
+    expect(first.title.length).toBeGreaterThan(5);
+    expect(first.company).toBeTruthy();
+    expect(first.publishedAt).toMatch(/^\d{4}-\d{2}-\d{2}$/);
+    expect(first.text.length).toBeGreaterThan(40);
+    expect(new Set(items.map((item) => item.id)).size).toBe(3);
+  });
+
+  it('traduce la fecha y la modalidad sin inventar', () => {
+    expect(isoFromSpanishDate('23/11/2026')).toBe('2026-11-23');
+    expect(isoFromSpanishDate('sin fecha')).toBeNull();
+    expect(workModeFromBadge('100% remoto')).toBe('remoto');
+    expect(workModeFromBadge('Híbrido')).toBe('hibrido');
+    expect(workModeFromBadge('Presencial')).toBe('presencial');
+    expect(workModeFromBadge('Jornada completa')).toBeNull();
+  });
+
+  it('deduce la familia del sector a partir de la categoría y las etiquetas', () => {
+    expect(familyFromText('Big Data Databricks AWS')).toBe('datos');
+    expect(familyFromText('Ciberseguridad SOC')).toBe('ciberseguridad');
+    expect(familyFromText('DevOps cloud')).toBe('sistemas');
+    expect(familyFromText('React TypeScript')).toBe('desarrollo');
+  });
+});
 
 describe('Cabildo Emplea', () => {
   it('lee los anuncios del listado, sin duplicar el que se repite en la cabecera', () => {

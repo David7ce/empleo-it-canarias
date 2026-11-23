@@ -31,9 +31,10 @@ type LevelFilter = 'todas' | 'claras';
 type ScopeFilter = 'tenerife' | 'canarias' | 'todas';
 
 /**
- * Qué entra en cada ámbito. `tenerife` es el que el dueño quiere ver primero:
- * lo que se puede hacer en la isla. `canarias` añade el resto del archipiélago
- * y el remoto que se puede desempeñar desde aquí, que no tiene isla.
+ * Qué entra en cada ámbito. El defecto es «canarias»: con Tecnoempleo dentro,
+ * solo Tenerife ya enseña cientos de ofertas, pero esconder el remoto dejaría
+ * fuera puestos que se pueden desempeñar desde la isla. `tenerife` queda a un
+ * clic para quien quiera solo lo presencial/local.
  */
 const SCOPE_SETS: Record<ScopeFilter, Scope[] | null> = {
   tenerife: ['tenerife'],
@@ -47,7 +48,7 @@ function inScope(value: Scope, filter: ScopeFilter) {
 }
 type SortMode = 'recientes' | 'plazo' | 'plazas';
 
-const ALL_SOURCES: SourceId[] = ['boe', 'boc', 'cabildo', 'bop', 'emplea', 'remotive', 'wwr', 'manual'];
+const ALL_SOURCES: SourceId[] = ['boe', 'boc', 'cabildo', 'bop', 'emplea', 'tecnoempleo', 'remotive', 'wwr', 'manual'];
 
 export function App() {
   const [view, setView] = useState<View>('ofertas');
@@ -56,7 +57,7 @@ export function App() {
   const [familyFilter, setFamilyFilter] = useState<Set<string>>(new Set());
   const [status, setStatus] = useState<StatusFilter>('vigentes');
   const [level, setLevel] = useState<LevelFilter>('claras');
-  const [scope, setScope] = useState<ScopeFilter>('tenerife');
+  const [scope, setScope] = useState<ScopeFilter>('canarias');
   const [sort, setSort] = useState<SortMode>('plazo');
   const [titulacion, setTitulacion] = useState('');
   const [onlyFree, setOnlyFree] = useState(false);

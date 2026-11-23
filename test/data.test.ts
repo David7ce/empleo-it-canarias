@@ -20,7 +20,7 @@ describe('datos generados', () => {
       ids.add(offer.id);
       expect(offer.officialId.length).toBeGreaterThan(5);
       expect(offer.url).toMatch(/^https:\/\//);
-      expect(['boe', 'boc', 'cabildo', 'bop', 'emplea', 'remotive', 'wwr', 'manual']).toContain(offer.source);
+      expect(['boe', 'boc', 'cabildo', 'bop', 'emplea', 'tecnoempleo', 'remotive', 'wwr', 'manual']).toContain(offer.source);
       expect(offer.title.length).toBeGreaterThan(10);
     }
   });
@@ -71,7 +71,7 @@ describe('datos generados', () => {
   });
 
   it('describe las fuentes declaradas y su última ejecución', () => {
-    const expected = ['boe', 'boc', 'cabildo', 'bop', 'emplea', 'remotive', 'wwr', 'manual'];
+    const expected = ['boe', 'boc', 'cabildo', 'bop', 'emplea', 'tecnoempleo', 'remotive', 'wwr', 'manual'];
     expect(sources.sources.map((source) => source.id)).toEqual(expected);
     // Las que no dependen de red pueden faltar en una ejecución parcial, pero
     // las de boletín siempre se reportan.

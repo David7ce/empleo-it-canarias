@@ -28,6 +28,8 @@
   --src-wwr-soft: #e6eefa;
   --src-remotive: #0b6b8a;
   --src-remotive-soft: #e3f2f8;
+  --src-tecnoempleo: #b4530a;
+  --src-tecnoempleo-soft: #fdeee2;
   --src-manual: #7b4b96;
   --src-manual-soft: #efe6f7;
 
@@ -73,6 +75,8 @@
   --src-wwr-soft: #1a2537;
   --src-remotive: #7ec8e3;
   --src-remotive-soft: #122a33;
+  --src-tecnoempleo: #f0a76a;
+  --src-tecnoempleo-soft: #32200f;
   --src-manual: #c79ae0;
   --src-manual-soft: #2b2135;
 
@@ -114,7 +118,9 @@
   --src-wwr-soft: #1a2537;
   --src-remotive: #7ec8e3;
     --src-remotive-soft: #122a33;
-    --src-manual: #c79ae0;
+    --src-tecnoempleo: #f0a76a;
+  --src-tecnoempleo-soft: #32200f;
+  --src-manual: #c79ae0;
     --src-manual-soft: #2b2135;
     --ok: #6fd08f;
     --ok-soft: #17301f;
@@ -593,7 +599,7 @@ button {
   color: var(--src-boc);
 }
 
-.chip.src-emplea.on, .chip.src-remotive.on, .chip.src-manual.on {
+.chip.src-emplea.on {
   background: var(--src-emplea-soft);
   color: var(--src-emplea);
   border-color: var(--src-emplea);
@@ -605,6 +611,12 @@ button {
   border-color: var(--src-remotive);
 }
 
+.chip.src-tecnoempleo.on {
+  background: var(--src-tecnoempleo-soft);
+  color: var(--src-tecnoempleo);
+  border-color: var(--src-tecnoempleo);
+}
+
 .chip.src-manual.on {
   background: var(--src-manual-soft);
   color: var(--src-manual);
@@ -613,11 +625,13 @@ button {
 
 .offer-card.src-emplea { border-left-color: var(--src-emplea); }
 .offer-card.src-remotive { border-left-color: var(--src-remotive); }
+.offer-card.src-tecnoempleo { border-left-color: var(--src-tecnoempleo); }
 .offer-card.src-manual { border-left-color: var(--src-manual); }
 
 .source-pill.src-emplea { background: var(--src-emplea-soft); color: var(--src-emplea); }
 .source-pill.src-wwr { background: var(--src-wwr-soft); color: var(--src-wwr); }
 .source-pill.src-remotive { background: var(--src-remotive-soft); color: var(--src-remotive); }
+.source-pill.src-tecnoempleo { background: var(--src-tecnoempleo-soft); color: var(--src-tecnoempleo); }
 .source-pill.src-manual { background: var(--src-manual-soft); color: var(--src-manual); }
 
 .source-card.src-emplea { border-top-color: var(--src-emplea); }

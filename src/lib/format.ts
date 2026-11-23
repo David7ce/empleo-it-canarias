@@ -8,6 +8,7 @@ export const SOURCE_LABELS: Record<SourceId, string> = {
   emplea: 'Cabildo Emplea',
   remotive: 'Remoto',
   wwr: 'WWR',
+  tecnoempleo: 'Tecnoempleo',
   manual: 'A mano',
 };
 
@@ -19,6 +20,7 @@ export const SOURCE_COLORS: Record<SourceId, string> = {
   emplea: 'var(--src-emplea)',
   remotive: 'var(--src-remotive)',
   wwr: 'var(--src-wwr)',
+  tecnoempleo: 'var(--src-tecnoempleo)',
   manual: 'var(--src-manual)',
 };
 

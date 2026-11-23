@@ -27,6 +27,7 @@ import { collectBop } from './lib/bop.mjs';
 import { collectEmplea } from './lib/emplea.mjs';
 import { collectRemotive } from './lib/remotive.mjs';
 import { collectWwr } from './lib/wwr.mjs';
+import { collectTecnoempleo } from './lib/tecnoempleo.mjs';
 import { collectManual } from './lib/manual.mjs';
 import { MANUAL_SOURCES, SOURCES } from './lib/sources.mjs';
 
@@ -34,7 +35,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data');
 
 function parseArgs(argv) {
-  const args = { days: 90, sources: 'boe,boc,cabildo,bop,emplea,remotive,wwr,manual', refresh: false, cache: true, maxText: 80, today: null };
+  const args = { days: 90, sources: 'boe,boc,cabildo,bop,emplea,tecnoempleo,remotive,wwr,manual', refresh: false, cache: true, maxText: 80, today: null };
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
     if (arg === '--days') args.days = Number(argv[++i]);
@@ -74,21 +75,35 @@ function decodeCorpusPayload(payload) {
   return rows.map((row) => Object.fromEntries(fields.map((field, index) => [field, row[index] ?? null])));
 }
 
-/** Conserva convocatorias antiguas solo mientras sigan siendo útiles. */
-function keepPrevious(offer, todayIso) {
+/**
+ * Conserva convocatorias antiguas solo mientras sigan siendo útiles.
+ *
+ * `refreshed` dice si la fuente se ha ejecutado en esta pasada. Si no se ha
+ * ejecutado (`--sources boe`), no hay prueba de que sus ofertas se hayan
+ * cerrado: se conservan con un margen amplio en vez de desaparecer, que es lo
+ * que pasaba antes y vaciaba la lista al ingerir una sola fuente.
+ */
+function keepPrevious(offer, todayIso, refreshed = true) {
   if (!offer || !offer.id) return false;
   // Un cambio en el clasificador invalida lo ingestado antes: se vuelve a
   // descargar y a clasificar en vez de arrastrar resultados obsoletos.
   if (offer.classifierVersion !== CLASSIFIER_VERSION) return false;
+
+  const reference = offer.publishedAt ?? offer.firstSeenAt;
+  const age = reference
+    ? (Date.parse(`${todayIso}T00:00:00Z`) - Date.parse(`${reference}T00:00:00Z`)) / 86400000
+    : null;
+
+  if (!refreshed) return true; // la fuente no se ejecutó: no hay prueba de cierre
+
   if (offer.source === 'cabildo') return false; // el portal es la lista viva
-  // Cabildo Emplea es un tablón: si la oferta ya no está, está cerrada.
-  if (offer.source === 'emplea') return false;
+  // Cabildo Emplea y Tecnoempleo son tablones: si la oferta ya no está, cerró.
+  if (offer.source === 'emplea' || offer.source === 'tecnoempleo') return false;
   if (offer.deadline) {
     const diff = (Date.parse(`${todayIso}T00:00:00Z`) - Date.parse(`${offer.deadline}T00:00:00Z`)) / 86400000;
     return diff <= 7;
   }
-  if (!offer.publishedAt) return false;
-  const age = (Date.parse(`${todayIso}T00:00:00Z`) - Date.parse(`${offer.publishedAt}T00:00:00Z`)) / 86400000;
+  if (age == null) return false;
   return age <= 45;
 }
 
@@ -190,6 +205,19 @@ async function main() {
     }
   }
 
+  if (enabled.has('tecnoempleo')) {
+    const t0 = Date.now();
+    try {
+      const res = await collectTecnoempleo({ cache, log });
+      offers.push(...res.offers);
+      corpus.push(...res.corpus);
+      report.sources.tecnoempleo = { ok: true, ms: Date.now() - t0, ...res.stats, offers: res.offers.length };
+    } catch (error) {
+      report.sources.tecnoempleo = { ok: false, error: error.message, ms: Date.now() - t0 };
+      report.errors.push(`Tecnoempleo: ${error.message}`);
+    }
+  }
+
   if (enabled.has('wwr')) {
     const t0 = Date.now();
     try {
@@ -220,7 +248,7 @@ async function main() {
   const previous = await readJson(join(DATA, 'offers.json'), { offers: [] });
   const merged = new Map();
   for (const offer of previous.offers ?? []) {
-    if (keepPrevious(offer, todayIso)) merged.set(offer.id, offer);
+    if (keepPrevious(offer, todayIso, enabled.has(offer.source))) merged.set(offer.id, offer);
   }
   for (const offer of offers) {
     const id = `${offer.source}:${offer.officialId}`;

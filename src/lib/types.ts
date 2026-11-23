@@ -1,4 +1,4 @@
-export type SourceId = 'boe' | 'boc' | 'cabildo' | 'bop' | 'emplea' | 'remotive' | 'wwr' | 'manual';
+export type SourceId = 'boe' | 'boc' | 'cabildo' | 'bop' | 'emplea' | 'remotive' | 'wwr' | 'tecnoempleo' | 'manual';
 
 export type Scope = 'estado' | 'canarias' | 'tenerife' | 'local-canarias' | 'remoto' | 'otra';
 
