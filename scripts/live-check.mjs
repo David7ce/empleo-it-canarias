@@ -13,6 +13,9 @@ import { get } from './lib/http.mjs';
 import { parseBopSummary } from './lib/bop.mjs';
 import { parseArchive, parseBulletin } from './lib/boc.mjs';
 import { parseCabildoPage } from './lib/cabildo.mjs';
+import { parseEmpleaDetail, parseEmpleaList } from './lib/emplea.mjs';
+import { REMOTIVE_CATEGORIES } from './lib/remotive.mjs';
+import { parseWwr } from './lib/wwr.mjs';
 import { addDays } from './lib/text.mjs';
 
 const args = process.argv.slice(2);
@@ -99,6 +102,36 @@ await check('BOP sumario', async () => {
     }
   }
   throw new Error(lastError);
+});
+
+// Cabildo Emplea: listado privado paginado + una ficha con sus campos.
+await check('Cabildo Emplea listado y ficha', async () => {
+  const { body } = await get('https://cabildoemplea.es/categoria/ofertas-de-empleo');
+  const items = parseEmpleaList(body);
+  if (items.length < 5) throw new Error(`solo ${items.length} anuncios en el listado`);
+  const { body: detail } = await get(items[0].url);
+  const parsed = parseEmpleaDetail(detail);
+  if (!parsed.title || !parsed.relative) throw new Error('ficha sin título o sin fecha');
+  return `${items.length} anuncios, primero «${parsed.title}» (${parsed.relative})`;
+});
+
+// Remotive: API JSON con ofertas TIC.
+await check('Remotive API', async () => {
+  const { body } = await get('https://remotive.com/api/remote-jobs', { accept: 'application/json' });
+  const jobs = JSON.parse(body)?.jobs ?? [];
+  if (!jobs.length) throw new Error('sin ofertas');
+  const tic = jobs.filter((job) => REMOTIVE_CATEGORIES[job.category]);
+  return `${jobs.length} ofertas, ${tic.length} TIC`;
+});
+
+// We Work Remotely: RSS de programación con región por item.
+await check('WWR RSS', async () => {
+  const { body } = await get('https://weworkremotely.com/categories/remote-programming-jobs.rss', {
+    accept: 'application/rss+xml, application/xml',
+  });
+  const items = parseWwr(body);
+  if (items.length < 5) throw new Error(`solo ${items.length} items`);
+  return `${items.length} ofertas remotas`;
 });
 
 const failed = results.filter((result) => !result.ok);

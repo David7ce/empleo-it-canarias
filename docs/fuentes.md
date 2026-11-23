@@ -120,3 +120,63 @@ No hay un formato común. Pasos:
 4. Añadir su fixture y sus pruebas en `test/`.
 5. Si no publica plazo, dejarlo a `null` con `openByPortal: true` y enlazar al
    trámite: no inventar una fecha.
+
+## Cabildo Emplea (privado, Tenerife) - comprobado el 2026-11-23
+
+```
+GET https://cabildoemplea.es/categoria/ofertas-de-empleo?pag=N
+GET https://cabildoemplea.es/anuncio/<id>/<slug>
+```
+
+- Symfony server-rendered, sin API. **La paginación es ?pag=N**: ?page=N se
+  ignora y devuelve la primera página (1..12, unas 144 ofertas).
+- Listado: cada tarjeta es `<div class="anuncio">` con `<a href="/anuncio/ID/slug">`,
+  `<div class="titulo">` y `<div class="bottom">`. Los ids vienen repetidos en
+  la cabecera: se deduplica por id.
+- Ficha: `h1.title`, `h1.type` («Empresas»), `div.datos` con el formato
+  `Ofertas de empleo - hace 9 horas - Guía de Isora - N veces visto`, la empresa
+  en `div.info-empresa .nombre` y el texto en `div.description`.
+- La fecha es **relativa** («hace 9 horas», «hace 3 días», «ayer»): se convierte a
+  ISO contra la fecha de ejecución y no se inventa si no se entiende.
+- No publica plazo ni modalidad. La modalidad se lee del texto solo si la nombra.
+- De 144 ofertas, 1 TIC el 23/11: el portal es sobre todo hostelería, comercio y
+  transporte.
+
+## Remotive y We Work Remotely (remoto)
+
+```
+GET https://remotive.com/api/remote-jobs          (JSON, sin clave)
+GET https://weworkremotely.com/categories/remote-programming-jobs.rss
+```
+
+- **Remotive devuelve etiquetas, no slugs**: `category` es `"Software Development"`,
+  `"Data and Analytics"`, `"Information Technology"`… Un mapa por slug no
+  encuentra nada y la fuente se queda vacía.
+- `candidate_required_location` puede listar varias regiones: `"LATAM, Europe,
+  USA, Canada"` **sí** sirve. Se busca primero una señal positiva (Europa,
+  España, mundial) y solo se descarta si no la hay y sí una región ajena.
+- WWR trae `<region>` por item y el título como `Empresa: Puesto`.
+- El feed de EU Remote Jobs (`euremotejobs.com/feed`) es el **blog**, no ofertas:
+  no se usa.
+
+## Tecnoempleo - pendiente
+
+```
+GET https://www.tecnoempleo.com/ofertas-trabajo/?te=&pr=272   (pr=272 = S.C. de Tenerife)
+```
+
+- Sería la fuente TIC natural para Tenerife (390 ofertas en el enlace guardado),
+  pero el 2026-11-23 devolvía **503 con página de mantenimiento**, no un bloqueo.
+  Reintentar cuando vuelva y, si el HTML se mantiene, escribir el adaptador con su
+  fixture y sus pruebas.
+
+## Portales que no se rastrean
+
+| Portal | Motivo |
+| --- | --- |
+| InfoJobs | Sin API ni RSS públicos; rastrearlo va contra sus condiciones. |
+| LinkedIn | Sin API de búsqueda para terceros; sus condiciones lo prohíben. |
+| Bolsas internas y ETT | Requieren sesión o no publican listado estable. |
+
+Para esos casos, la vía es `node scripts/add-offer.mjs`: la oferta queda en
+`data/manual/offers.json` con su enlace y se muestra como una fuente más.

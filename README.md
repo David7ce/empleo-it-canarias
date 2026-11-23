@@ -1,18 +1,26 @@
 # Empleo TIC Canarias
 
 Verificador de convocatorias de empleo del sector de informática y afines en
-Canarias, construido sobre lo que publican el **BOE**, el **BOC** (Gobierno de
-Canarias), el **Cabildo de Tenerife** y el **BOP de Santa Cruz de Tenerife**.
+Canarias. Reúne lo que publican el **BOE**, el **BOC** (Gobierno de Canarias), el
+**Cabildo de Tenerife** y el **BOP de Santa Cruz de Tenerife**, el empleo privado
+que publica **Cabildo Emplea** (FIFEDE, Tenerife), las ofertas **remotas** de
+Remotive y We Work Remotely que admiten trabajar desde aquí, y las que **añadas a
+mano**.
 
-La app hace dos cosas:
+La app hace tres cosas:
 
-1. **Lista** las convocatorias TIC indexadas, con su publicación oficial, plazo
+1. **Lista** las ofertas TIC indexadas, con su publicación de origen, plazo
    (cuando se puede deducir del texto) y el motivo por el que se consideran del
-   sector.
+   sector. Por defecto enseña solo Tenerife; el selector cambia a Canarias o a
+   toda España.
 2. **Verifica** un anuncio que te llega por cualquier vía: pegas el texto, el
-   enlace o el identificador y lo compara con lo publicado en los boletines,
-   además de señalar correos personales, pagos, urgencias y enlaces acortados.
-   El corpus conserva 180 días, no solo la ventana de la última ingesta.
+   enlace o el identificador y lo compara con lo publicado en los boletines y en
+   el tablón, además de señalar correos personales, pagos, urgencias y enlaces
+   acortados. El corpus conserva 180 días, no solo la ventana de la última
+   ingesta.
+3. **Acepta** cualquier oferta que encuentres en otro sitio con
+   `node scripts/add-offer.mjs`: se guarda en el repositorio y pasa a ser una más
+   de la lista, sin depender de que su portal publique un listado legible.
 
 La lista se puede exportar a CSV o JSON y las fechas de cierre a un calendario
 `.ics`; cada ficha tiene enlace propio (`#/oferta/<id>`) para guardarla o
@@ -25,16 +33,24 @@ viajan dentro de la propia app.
 
 ## Estado
 
-Datos generados el **19 de noviembre de 2026** para la ventana
-**22 ago – 19 nov 2026** (90 días):
+Datos generados el **23 de noviembre de 2026** para la ventana
+**25 ago – 23 nov 2026** (90 días):
 
-| Fuente | Publicaciones leídas | Convocatorias TIC |
+| Fuente | Publicaciones leídas | Ofertas TIC |
 | --- | ---: | ---: |
-| BOE (sección II.B) | 2.279 | 4 |
-| BOC (autoridades y personal) | 1.015 | 4 |
+| BOE (sección II.B) | 2.341 | 5 |
+| BOC (autoridades y personal) | 1.004 | 4 |
 | Cabildo de Tenerife | 32 | 4 |
-| BOP Santa Cruz de Tenerife | 1.438 (251 de empleo) | 4 |
-| **Total** | **3.577 en el corpus** | **16** |
+| BOP Santa Cruz de Tenerife | 255 (de empleo) | 4 |
+| Cabildo Emplea (privado, Tenerife) | 144 | 1 |
+| Remotive (remoto) | 15 | 5 |
+| We Work Remotely (remoto) | 25 | 21 |
+| Añadidas a mano | 0 | 0 |
+| **Total** | **3.891 en el corpus** | **44** |
+
+El portal privado de Tenerife es sobre todo hostelería, comercio y transporte: de
+144 ofertas solo una es TIC. Las fuentes remotas son las que hoy aportan volumen
+al sector.
 
 Los números cambian con cada ingesta; `data/sources.json` guarda los de la
 última y la propia app los muestra en la pestaña **Fuentes**.
@@ -71,10 +87,19 @@ Opciones de ingesta:
 
 ```bash
 npm run ingest -- --days 30            # ventana más corta (más rápido)
-npm run ingest -- --sources boe,boc    # solo esas fuentes (boe,boc,cabildo,bop)
+npm run ingest -- --sources boe,boc    # solo esas (boe,boc,cabildo,bop,emplea,remotive,wwr,manual)
 npm run ingest -- --refresh            # ignora la caché y vuelve a descargar
 npm run ingest -- --today 2026-11-19   # fecha de referencia (reproducible)
+
+# Añadir una oferta que solo existe en un portal cerrado, un PDF o un correo:
+node scripts/add-offer.mjs --title "Técnico/a de sistemas" --url https://… \
+  --company "ACME" --place "Santa Cruz de Tenerife" --mode presencial \
+  --text "La descripción que quieras pegar"
 ```
+
+`add-offer.mjs` escribe en `data/manual/offers.json` (versionado, sin red) y dice
+si la oferta se clasifica como TIC; después hay que ingerir y construir para
+verla. Si no se clasifica, se guarda igual: puede que falte pegar la descripción.
 
 `npm run ingest` escribe:
 
@@ -138,8 +163,17 @@ Reglas principales (`scripts/lib/classify.mjs`):
 
 ## Qué no hace (y por qué)
 
-- **No cubre empleo privado** (InfoJobs, portales de empresa, ETT) ni bolsas
-  internas: no hay publicación oficial estable que verificar.
+- **No entra en portales que lo prohíben.** InfoJobs y LinkedIn no publican
+  listado ni API para esto, y rastrearlos va contra sus condiciones; Tecnoempleo,
+  que sí sería la fuente natural para TIC en Tenerife, estaba en mantenimiento el
+  23 de noviembre. Para esas ofertas está `add-offer.mjs`.
+- **No inventa cobertura.** Remotive y We Work Remotely no son empleo publicado en
+  Canarias: son puestos remotos cuyo ámbito declarado permite trabajar desde aquí.
+  La ficha muestra ese ámbito tal cual.
+- **El portal privado no publica plazo ni modalidad.** Cabildo Emplea da empresa,
+  lugar y una fecha relativa («hace 3 días»); la modalidad solo se rellena si el
+  anuncio la nombra, y nunca se deduce. El plazo del portal público del Cabildo y
+  del BOP también queda «sin dato»: se enlaza y se dice.
 - **No lee PDFs**: ni las bases completas del BOC/BOE ni el boletín del BOP. El
   BOP publica cada anuncio solo como texto en el sumario y PDF completo; se
   indexa el título y se enlaza al boletín, así que su plazo queda «sin dato».
@@ -160,6 +194,10 @@ Reglas principales (`scripts/lib/classify.mjs`):
 | BOC | Sección II (autoridades y personal) y anuncios de empleo | Archivo anual `gobiernodecanarias.org/boc/archivo/AAAA` + sumario de cada boletín + versión HTML de cada disposición |
 | Cabildo de Tenerife | Convocatorias de empleo público abiertas | Portal `tenerife.es/convocatorias-de-empleo-publico` (listado + enlace a la sede) |
 | BOP de Santa Cruz de Tenerife | Anuncios de empleo de la administración local | Sumario diario `bopsantacruzdetenerife.es/bopsc2/sumario.php` (ISO-8859-1) + PDF del boletín |
+| Cabildo Emplea | Ofertas de empresa en Tenerife (y alguna administración) | Listado paginado `cabildoemplea.es/categoria/ofertas-de-empleo?pag=N` + ficha de cada anuncio |
+| Remotive | Empleo remoto TIC | API pública `remotive.com/api/remote-jobs` (JSON, sin clave), filtrada por categoría y ámbito |
+| We Work Remotely | Empleo remoto de programación | RSS `weworkremotely.com/categories/remote-programming-jobs.rss`, filtrado por `<region>` |
+| A mano | Lo que añade el dueño | `data/manual/offers.json`, escrito por `scripts/add-offer.mjs` |
 
 Las fuentes que se consultan a mano (Función Pública del Gobierno de Canarias,
 Oferta de Empleo Público, SCE, sede del Cabildo y buscador del Estado) están en
@@ -182,6 +220,11 @@ scripts/
   lib/boc.mjs           adaptador BOC
   lib/cabildo.mjs       adaptador Cabildo de Tenerife
   lib/bop.mjs           adaptador BOP de Santa Cruz de Tenerife
+  lib/emplea.mjs        adaptador Cabildo Emplea (privado, Tenerife)
+  lib/remotive.mjs      adaptador de la API de Remotive (remoto)
+  lib/wwr.mjs           adaptador del RSS de We Work Remotely (remoto)
+  lib/manual.mjs        ofertas añadidas a mano
+  add-offer.mjs         añade una oferta a mano y dice si es TIC
   lib/sources.mjs       registro de fuentes y enlaces manuales
   lib/http.mjs          GET con reintentos, charset y caché en disco
 src/

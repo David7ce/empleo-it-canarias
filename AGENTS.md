@@ -5,21 +5,24 @@ Punto de entrada para cualquier agente que toque este repositorio. Lee también
 
 ## Qué es
 
-App web (React + Vite + TypeScript) que indexa convocatorias de empleo TIC
-publicadas en el BOE, el BOC y el Cabildo de Tenerife, y verifica anuncios
-pegados contra ese corpus. Sin backend: los datos se generan con
-`scripts/ingest.mjs` y se empaquetan/sirven como estáticos.
+App web (React + Vite + TypeScript) que reúne ofertas de empleo del sector TIC en
+Canarias: convocatorias públicas del BOE, el BOC, el Cabildo de Tenerife y el BOP;
+empleo privado del tablón de Cabildo Emplea; ofertas remotas de Remotive y We Work
+Remotely; y las que se añaden a mano. También verifica anuncios pegados contra ese
+corpus. Sin backend: los datos se generan con `scripts/ingest.mjs` y se
+empaquetan/sirven como estáticos.
 
 ## Órdenes
 
 ```bash
 npm install
 npm run ingest     # red; escribe data/ y public/data/corpus.json (90 días)
-npm test           # 49 pruebas; no usa red
-npm run test:live  # red; comprueba las cuatro fuentes reales
+npm test           # 62 pruebas; no usa red
+npm run test:live  # red; comprueba las fuentes reales
 npm run build      # tsc + vite -> dist/
 npm run preview    # sirve dist/ (necesario para el verificador)
 npm run task:install  # tarea diaria de Windows (npm run refresh)
+node scripts/add-offer.mjs --title "…" --url "https://…"   # oferta a mano
 ```
 
 ## Reglas del repositorio
@@ -37,6 +40,11 @@ npm run task:install  # tarea diaria de Windows (npm run refresh)
   señales y límites; no afirma que un anuncio sea falso.
 - **Cambios de clasificación suben `CLASSIFIER_VERSION`** en
   `scripts/lib/classify.mjs` para invalidar lo ingestado con el criterio viejo.
+- **`data/manual/offers.json` es del dueño, no generado**: se versiona y la
+  ingesta solo lo lee. No lo sobrescribas ni lo reordenes.
+- **Nada de rastrear portales que lo prohíben** (InfoJobs, LinkedIn): si falta una
+  fuente, la respuesta es `scripts/add-offer.mjs` o una API con condiciones
+  claras, no un scraper con UA falsificado.
 - **Los tests no usan red.** Los adaptadores se prueban con fixtures de HTML
   real en `test/fixtures/`. Si cambias un adaptador, actualiza su fixture.
 - **Respeto a las fuentes**: User-Agent identificable, reintentos, caché en
@@ -49,9 +57,12 @@ npm run task:install  # tarea diaria de Windows (npm run refresh)
 | --- | --- |
 | ¿Es una oferta o un resultado/subvención? | `scripts/lib/classify.mjs` (`isJobOfferNotice`, `isResultNotice`) |
 | ¿Es del sector TIC? | `scripts/lib/classify.mjs` (`classifyIT`, `classifyOffer`) |
+| ¿Es privado o público, presencial o remoto? | `scripts/lib/emplea.mjs` (`kindFromType`, `detectWorkMode`) |
 | Plazas, acceso, plazo, nombre de la plaza | `scripts/lib/parse.mjs` |
 | Festivos y días hábiles | `scripts/lib/holidays.mjs` |
 | Estructura del BOE / BOC / Cabildo / BOP | `scripts/lib/boe.mjs`, `boc.mjs`, `cabildo.mjs`, `bop.mjs` |
+| Empleo privado (Tenerife) y remoto | `scripts/lib/emplea.mjs`, `remotive.mjs`, `wwr.mjs` |
+| Ofertas añadidas a mano | `scripts/lib/manual.mjs` + `scripts/add-offer.mjs` |
 | Verificación de un anuncio pegado | `src/lib/verify.ts` |
 | Exportación CSV/JSON/ICS | `src/lib/export.ts` |
 | Corpus compacto (filas) | `scripts/ingest.mjs` + `src/lib/corpus.ts` |

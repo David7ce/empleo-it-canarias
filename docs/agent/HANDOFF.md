@@ -1,17 +1,37 @@
 # Handoff - empleo-it-canarias
 
-Actualizado: 2026-11-22.
+Actualizado: 2026-11-23.
 
 ## Estado
 
-App funcionando de punta a punta, con cuatro fuentes. `npm test` (49 pruebas),
-`npm run test:live` (4/4 fuentes) y `npm run build` pasan. Interfaz revisada en
-Chromium: lista, filtros, ficha con enlace propio, verificador, fuentes, claro y
-oscuro.
+App funcionando de punta a punta, con **ocho fuentes** (cuatro de empleo público,
+el portal privado de Tenerife, dos de empleo remoto y las ofertas a mano).
+`npx vitest run` (62 pruebas), `npm run build` y `node scripts/ingest.mjs` pasan.
 
-Datos publicados: ventana **24 ago - 21 nov 2026** (90 días), **3.669
-publicaciones** en el corpus de verificación y **17 convocatorias TIC** (5 BOE,
-4 BOC, 4 Cabildo, 4 BOP). El corpus retiene **180 días**.
+Datos publicados: ventana **25 ago - 23 nov 2026** (90 días), **3.891
+publicaciones** en el corpus de verificación y **44 ofertas TIC** (5 BOE, 4 BOC, 4
+Cabildo, 4 BOP, 1 Cabildo Emplea, 5 Remotive, 21 WWR). El corpus retiene **180
+días**.
+
+## Empleo privado y remoto (2026-11-23)
+
+Lo que pedía el dueño: cualquier empleo, público o privado, presencial o remoto,
+desde Canarias, mirando primero Tenerife.
+
+- **Cabildo Emplea** (`scripts/lib/emplea.mjs`): tablón de FIFEDE/Cabildo de
+  Tenerife, 144 ofertas, paginación real `?pag=N` (no `page=N`). Aporta el empleo
+  privado de la isla, pero **solo 1 de 144 es TIC**: es hostelería, comercio y
+  transporte. Se indexa igual porque el día que haya una plaza TIC aparece sola.
+- **Remotive** (API) y **We Work Remotely** (RSS): empleo remoto TIC que admite
+  trabajar desde España o Europa. Son 26 de las 44 ofertas: hoy es la vía real de
+  volumen para el sector.
+- **Ofertas a mano** (`scripts/add-offer.mjs` + `data/manual/offers.json`): para
+  lo que solo está en InfoJobs, LinkedIn, un PDF o un correo. Se guarda
+  versionado, se clasifica y aparece como una fuente más.
+- **Tecnoempleo** sería la fuente TIC natural de Tenerife, pero el 23/11 devolvía
+  503 con página de mantenimiento. Queda documentado en `docs/fuentes.md`.
+- **Filtro de ámbito** con Tenerife por defecto (`SCOPE_SETS` en `src/App.tsx`);
+  «Canarias» añade el archipiélago y el remoto; «toda España» añade el BOE.
 
 ## Qué está comprobado
 
@@ -38,6 +58,20 @@ publicaciones** en el corpus de verificación y **17 convocatorias TIC** (5 BOE,
 
 ## Decisiones que no conviene deshacer sin pensarlo
 
+- **Nada de portales que lo prohíben.** InfoJobs y LinkedIn no tienen API ni feed
+  para esto; rastrearlos es contra sus condiciones y además se rompe solo. Para
+  esos casos existe la vía manual, que es honesta y no depende de nadie.
+- **El remoto no se disfraza de local.** Una oferta de Remotive o WWR va con
+  `scope: 'remoto'` y su ámbito tal cual; no se presenta como empleo de Canarias.
+  Del mismo modo, Cabildo Emplea va con `kind: 'privada'` y su empresa como
+  organismo.
+- **La modalidad solo se afirma si el anuncio la nombra** (`detectWorkMode`). Si
+  no, `null` y la ficha no lo inventa.
+- **La fecha relativa se calcula contra la ejecución** («hace 3 días»); no hay
+  fecha absoluta en el portal privado y no se fabrica una.
+- **Las ofertas a mano son datos del dueño, no generados**: `data/manual/offers.json`
+  se versiona y no lo sobrescribe la ingesta.
+
 - **Sin backend**. El corpus se sirve estático (1,8 MB, filas con `fields`) y se
   carga solo al abrir el verificador. Si se convierte en API se pierde el
   «abrir y ya».
@@ -51,14 +85,15 @@ publicaciones** en el corpus de verificación y **17 convocatorias TIC** (5 BOE,
 
 ## Pendiente
 
-- [ ] Comprobar que la ejecución de las 22:53 del 2026-11-21 (resultado 0, entrada
-      nueva en el log) salió del disparador de inicio de sesión y no de una
-      ejecución manual; si se confirma, borrar esta línea.
+- [ ] **Tecnoempleo** (`pr=272` = Santa Cruz de Tenerife): el 2026-11-23 estaba en
+      mantenimiento (503). Reintentar y, si sigue con HTML, escribir su adaptador.
+- [ ] Valorar un agregador con API de pago o clave (Adzuna, Jooble) si el volumen
+      privado de Tenerife sigue siendo insuficiente: hoy 1 de 144.
+- [ ] El filtro de ámbito por defecto es Tenerife: revisar si al dueño le sirve o
+      prefiere Canarias+remoto por defecto.
 - Ojo: `npm test` falla en Git Bash (`reading 'config'` al cargar las suites); desde
-      PowerShell pasa 49/49. Es del entorno, no del código.
+      PowerShell pasa 62/62. Es del entorno, no del código.
 - [ ] Extraer texto del PDF del BOP para tener plazo de la administración local.
-- [ ] Valorar `cabildoemplea.es` (ofertas privadas de Tenerife); su `wp-json`
-      respondió 404 y hay que ver qué stack usa.
 - [ ] Revisar recall de convocatorias con la plaza solo en anexo (el BOE estatal
       a veces no la nombra en el título).
 

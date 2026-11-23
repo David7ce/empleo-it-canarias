@@ -2,6 +2,31 @@
 
 Append-only, lo más nuevo primero.
 
+## 2026-11-23 — empleo privado de Tenerife, remoto y ofertas a mano
+
+- Pedido del dueño: cualquier empleo, público o privado, presencial o remoto,
+  desde Canarias, primero solo Tenerife, sector TIC.
+- **Cabildo Emplea** (`emplea.mjs`): el portal de FIFEDE/Cabildo de Tenerife es
+  Symfony server-rendered con paginación real `?pag=N` (`?page=N` se ignora y
+  repite la primera). 144 ofertas en 12 páginas; ficha con empresa, lugar y fecha
+  relativa. **Solo 1 de 144 es TIC**: el tablón es hostelería, comercio, transporte
+  y banca. Se indexa igual, con su límite escrito.
+- **Remotive** y **We Work Remotely**: 5 y 21 ofertas TIC remotas. Dos fallos
+  propios corregidos al mirar los datos: Remotive devuelve **etiquetas**
+  («Software Development»), no slugs, así que el mapa por slug no encontraba nada;
+  y el filtro de ámbito rechazaba `"LATAM, Europe, USA, Canada"` por nombrar USA,
+  cuando sí incluye Europa.
+- **Ofertas a mano** (`add-offer.mjs` + `data/manual/offers.json`): la vía para
+  InfoJobs, LinkedIn, un PDF o un correo, sin rastrear portales que lo prohíben.
+- **Tecnoempleo** (del CSV del dueño, `pr=272` = Santa Cruz de Tenerife) devuelve
+  503 con página de mantenimiento: no se puede adaptar hoy, queda documentado.
+- **Filtro de ámbito**: Tenerife por defecto, Canarias añade archipiélago y remoto,
+  y toda España añade el BOE. Badges de «Privado» y «Remoto» en cada tarjeta.
+- **Clasificador**: `Técnico/a de sistemas` no se reconocía porque el catálogo usa
+  «tecnico de sistemas» y el título trae el sufijo `/a`; se quita antes de
+  normalizar. `CLASSIFIER_VERSION` a 7.
+- 62 pruebas (13 nuevas con fixtures reales), `npm run test:live` 7/7, build verde.
+
 ## 2026-11-21 — disparador al iniciar sesión
 
 - La tarea diaria no había corrido nunca sola desde su instalación el 19: el
