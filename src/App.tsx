@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import offersRaw from '../data/offers.json';
 import sourcesRaw from '../data/sources.json';
-import type { CorpusItem, Offer, OffersPayload, SourceId, SourcesPayload } from './lib/types';
+import type { CorpusItem, Offer, OffersPayload, Scope, SourceId, SourcesPayload } from './lib/types';
 import { downloadFile, exportFilename, toCsv, toIcs, toJson } from './lib/export';
 import { decodeCorpus, type CorpusPayload } from './lib/corpus';
 import {
@@ -28,7 +28,23 @@ const sources = sourcesRaw as unknown as SourcesPayload;
 type View = 'ofertas' | 'verificador' | 'fuentes';
 type StatusFilter = 'vigentes' | 'todas' | 'pronto';
 type LevelFilter = 'todas' | 'claras';
-type ScopeFilter = 'canarias' | 'todas';
+type ScopeFilter = 'tenerife' | 'canarias' | 'todas';
+
+/**
+ * Qué entra en cada ámbito. `tenerife` es el que el dueño quiere ver primero:
+ * lo que se puede hacer en la isla. `canarias` añade el resto del archipiélago
+ * y el remoto que se puede desempeñar desde aquí, que no tiene isla.
+ */
+const SCOPE_SETS: Record<ScopeFilter, Scope[] | null> = {
+  tenerife: ['tenerife'],
+  canarias: ['canarias', 'local-canarias', 'tenerife', 'remoto'],
+  todas: null,
+};
+
+function inScope(value: Scope, filter: ScopeFilter) {
+  const allowed = SCOPE_SETS[filter];
+  return !allowed || allowed.includes(value);
+}
 type SortMode = 'recientes' | 'plazo' | 'plazas';
 
 const ALL_SOURCES: SourceId[] = ['boe', 'boc', 'cabildo', 'bop'];
@@ -40,7 +56,7 @@ export function App() {
   const [familyFilter, setFamilyFilter] = useState<Set<string>>(new Set());
   const [status, setStatus] = useState<StatusFilter>('vigentes');
   const [level, setLevel] = useState<LevelFilter>('claras');
-  const [scope, setScope] = useState<ScopeFilter>('canarias');
+  const [scope, setScope] = useState<ScopeFilter>('tenerife');
   const [sort, setSort] = useState<SortMode>('plazo');
   const [titulacion, setTitulacion] = useState('');
   const [onlyFree, setOnlyFree] = useState(false);
@@ -110,7 +126,7 @@ export function App() {
     () =>
       payload.offers.filter((offer) => {
         if (!sourceFilter.has(offer.source)) return false;
-        if (scope === 'canarias' && !['canarias', 'local-canarias', 'tenerife'].includes(offer.scope)) return false;
+        if (scope !== 'todas' && !inScope(offer.scope, scope)) return false;
         if (level === 'claras' && offer.it.level === 'posible') return false;
         if (onlyFree && offer.access !== 'libre') return false;
         if (titulacion && !offer.titulacion.includes(titulacion)) return false;
@@ -185,7 +201,7 @@ export function App() {
   const hiddenByScope = useMemo(() => {
     if (scope === 'todas') return 0;
     return payload.offers.filter(
-      (offer) => !['canarias', 'local-canarias', 'tenerife'].includes(offer.scope) && urgencyOf(offer, today) !== 'cerrada',
+      (offer) => !inScope(offer.scope, scope) && urgencyOf(offer, today) !== 'cerrada',
     ).length;
   }, [scope, today]);
 
@@ -194,7 +210,7 @@ export function App() {
     return payload.offers.filter((offer) => {
       if (offer.it.level !== 'posible') return false;
       if (!sourceFilter.has(offer.source)) return false;
-      if (scope === 'canarias' && !['canarias', 'local-canarias', 'tenerife'].includes(offer.scope)) return false;
+      if (scope !== 'todas' && !inScope(offer.scope, scope)) return false;
       if (urgencyOf(offer, today) === 'cerrada') return false;
       return true;
     }).length;
@@ -249,7 +265,7 @@ export function App() {
           </span>
           <div>
             <h1>Empleo TIC Canarias</h1>
-            <p>Convocatorias verificadas del BOE, el BOC, el Cabildo y el BOP de Tenerife</p>
+            <p>Convocatorias públicas del BOE, BOC, Cabildo y BOP · empleo privado de Tenerife y remoto</p>
           </div>
         </div>
         <div className="header-tools">
@@ -262,7 +278,7 @@ export function App() {
 
       <nav className="tabs" aria-label="Secciones">
         <button type="button" className={view === 'ofertas' ? 'active' : ''} onClick={() => setView('ofertas')}>
-          <IconList width={16} height={16} /> Convocatorias
+          <IconList width={16} height={16} /> Ofertas
           <span className="count">{payload.offers.length}</span>
         </button>
         <button type="button" className={view === 'verificador' ? 'active' : ''} onClick={() => setView('verificador')}>
@@ -332,8 +348,9 @@ export function App() {
               <label className="select-field">
                 <span>Ámbito</span>
                 <select value={scope} onChange={(event) => setScope(event.target.value as ScopeFilter)}>
-                  <option value="canarias">Canarias + Tenerife</option>
-                  <option value="todas">Toda España (BOE)</option>
+                  <option value="tenerife">Solo Tenerife</option>
+                  <option value="canarias">Canarias + Tenerife + remoto</option>
+                  <option value="todas">Toda España (BOE) y remoto</option>
                 </select>
               </label>
 
@@ -407,8 +424,8 @@ export function App() {
             </p>
             <div className="result-actions">
               {hiddenByScope > 0 && (
-                <button type="button" className="link-btn" onClick={() => setScope('todas')}>
-                  Ver también {plural(hiddenByScope, 'convocatoria', 'convocatorias')} del Estado
+                <button type="button" className="link-btn" onClick={() => setScope(scope === 'tenerife' ? 'canarias' : 'todas')}>
+                  Ver también {plural(hiddenByScope, 'oferta', 'ofertas')} fuera de {scope === 'tenerife' ? 'Tenerife' : 'Canarias'}
                 </button>
               )}
               {hiddenByLevel > 0 && (

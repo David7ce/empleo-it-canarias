@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-21T22:53:17.480Z",
+  "generatedAt": "2026-11-23T20:41:59.693Z",
   "sources": [
     {
       "id": "boe",
@@ -44,6 +44,50 @@
       "what": "Anuncios de la administración local de la provincia: convocatorias de plazas, procesos selectivos y bolsas de empleo de ayuntamientos y organismos.",
       "method": "HTML del sumario diario (ISO-8859-1) + PDF del boletín",
       "caveat": "El sumario da el título del anuncio, no su texto: no se puede leer el plazo. Cada fila enlaza al sumario y al PDF oficiales del boletín, donde están las bases."
+    },
+    {
+      "id": "emplea",
+      "label": "Cabildo Emplea",
+      "longLabel": "Cabildo Emplea (FIFEDE, Cabildo de Tenerife)",
+      "url": "https://cabildoemplea.es/categoria/ofertas-de-empleo",
+      "api": "https://cabildoemplea.es/categoria/ofertas-de-empleo",
+      "scope": "Tenerife · empleo privado",
+      "what": "Ofertas de empleo de empresas de Tenerife publicadas en el portal de intermediación del Cabildo.",
+      "method": "HTML del listado paginado (?pag=N) y de cada anuncio",
+      "caveat": "El portal no publica plazo ni modalidad: la fecha es la relativa que muestra («hace 3 días») y el plazo, si existe, aparece en el anuncio o se pregunta a la empresa. No se deduce nada que el anuncio no diga."
+    },
+    {
+      "id": "remotive",
+      "label": "Remotive (remoto)",
+      "longLabel": "Remotive · ofertas remotas del sector TIC",
+      "url": "https://remotive.com/remote-jobs",
+      "api": "https://remotive.com/api/remote-jobs",
+      "scope": "Remoto · se puede hacer desde Canarias",
+      "what": "Ofertas remotas de desarrollo, datos, sistemas y QA publicadas en Remotive.",
+      "method": "API pública JSON (sin clave), filtrada por categoría y ámbito geográfico",
+      "caveat": "No es empleo publicado en Canarias: es empleo remoto que admite trabajar desde aquí según el ámbito que declara el anuncio. La modalidad y el salario son los que publica cada empresa; el plazo de solicitud cambia sin aviso en el anuncio original."
+    },
+    {
+      "id": "wwr",
+      "label": "WWR (remoto)",
+      "longLabel": "We Work Remotely · programación en remoto",
+      "url": "https://weworkremotely.com/remote-jobs",
+      "api": "https://weworkremotely.com/categories/remote-programming-jobs.rss",
+      "scope": "Remoto · se puede hacer desde Canarias",
+      "what": "Ofertas remotas de programación publicadas en We Work Remotely.",
+      "method": "Feed RSS público, filtrado por región",
+      "caveat": "Igual que Remotive: es empleo remoto que admite trabajar desde aquí según la región que declara el anuncio, no empleo publicado en Canarias. La fecha es la del feed."
+    },
+    {
+      "id": "manual",
+      "label": "Añadidas a mano",
+      "longLabel": "Ofertas añadidas a mano por el dueño",
+      "url": "data/manual/offers.json",
+      "api": "data/manual/offers.json",
+      "scope": "Lo que hayas pegado: cada una declara su lugar",
+      "what": "Ofertas privadas o públicas que no publican un listado legible y se añaden pegando el enlace.",
+      "method": "Archivo local versionado; sin red y sin sesión",
+      "caveat": "La fecha es la del día en que se añadió, no la de publicación, salvo que la indiques en el texto. La oferta desaparece cuando la borras del archivo: nadie comprueba que siga abierta."
     }
   ],
   "manualSources": [
@@ -79,38 +123,38 @@
     }
   ],
   "report": {
-    "generatedAt": "2026-11-21T22:53:17.480Z",
+    "generatedAt": "2026-11-23T20:41:59.693Z",
     "window": {
       "days": 90,
-      "from": "2026-08-24",
-      "to": "2026-11-21"
+      "from": "2026-08-26",
+      "to": "2026-11-23"
     },
     "sources": {
       "boe": {
         "ok": true,
-        "ms": 7144,
-        "days": 78,
-        "daysWithoutBulletin": 12,
-        "items": 2362,
+        "ms": 13339,
+        "days": 77,
+        "daysWithoutBulletin": 13,
+        "items": 2341,
         "itCandidates": 5,
-        "textFetched": 12,
+        "textFetched": 11,
         "errors": [],
         "offers": 5
       },
       "boc": {
         "ok": true,
-        "ms": 1267,
-        "bulletins": 65,
-        "items": 1015,
+        "ms": 1297,
+        "bulletins": 64,
+        "items": 1004,
         "itCandidates": 4,
         "textFetched": 223,
         "errors": [],
-        "daysWithoutBulletin": 25,
+        "daysWithoutBulletin": 26,
         "offers": 4
       },
       "cabildo": {
         "ok": true,
-        "ms": 18,
+        "ms": 19,
         "items": 32,
         "itCandidates": 4,
         "errors": [],
@@ -118,19 +162,53 @@
       },
       "bop": {
         "ok": true,
-        "ms": 352,
+        "ms": 340,
         "days": 41,
         "daysWithoutBulletin": 49,
-        "items": 1473,
-        "employmentItems": 257,
+        "items": 1469,
+        "employmentItems": 255,
         "offers": 4,
         "errors": []
+      },
+      "emplea": {
+        "ok": true,
+        "ms": 2120,
+        "items": 144,
+        "pages": 13,
+        "details": 144,
+        "itCandidates": 1,
+        "errors": [],
+        "offers": 1
+      },
+      "remotive": {
+        "ok": true,
+        "ms": 14,
+        "items": 15,
+        "kept": 5,
+        "errors": [],
+        "offers": 5
+      },
+      "wwr": {
+        "ok": true,
+        "ms": 302,
+        "items": 25,
+        "kept": 21,
+        "errors": [],
+        "offers": 21
+      },
+      "manual": {
+        "ok": true,
+        "ms": 1,
+        "items": 0,
+        "itCandidates": 0,
+        "errors": [],
+        "offers": 0
       }
     },
     "errors": []
   },
   "cache": {
-    "hits": 392,
+    "hits": 548,
     "misses": 78
   }
 }

@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-11-21T22:53:17.480Z",
+  "generatedAt": "2026-11-23T20:41:59.693Z",
   "window": {
     "days": 90,
-    "from": "2026-08-24",
-    "to": "2026-11-21"
+    "from": "2026-08-26",
+    "to": "2026-11-23"
   },
-  "count": 3669,
+  "count": 3891,
   "fields": [
     "id",
     "source",
@@ -17,536 +17,6 @@
     "url"
   ],
   "items": [
-    [
-      "boe:BOE-A-2026-18076",
-      "boe",
-      "BOE-A-2026-18076",
-      "Resolución de 14 de agosto de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación, en el Instituto de la Cinematografía y de las Artes Audiovisuales.",
-      "Ministerio de Cultura",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18076"
-    ],
-    [
-      "boe:BOE-A-2026-18077",
-      "boe",
-      "BOE-A-2026-18077",
-      "Resolución de 14 de agosto de 2026, de la Agencia Española de Protección de Datos, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
-      "Agencia Española de Protección de Datos",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18077"
-    ],
-    [
-      "boe:BOE-A-2026-18078",
-      "boe",
-      "BOE-A-2026-18078",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Badajoz, referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18078"
-    ],
-    [
-      "boe:BOE-A-2026-18079",
-      "boe",
-      "BOE-A-2026-18079",
-      "Resolución de 28 de julio de 2026, del Ayuntamiento de Cardedeu (Barcelona), referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18079"
-    ],
-    [
-      "boe:BOE-A-2026-18080",
-      "boe",
-      "BOE-A-2026-18080",
-      "Resolución de 11 de agosto de 2026, del Ayuntamiento de La Sénia (Tarragona), referente a la convocatoria para proveer una plaza.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18080"
-    ],
-    [
-      "boe:BOE-A-2026-18081",
-      "boe",
-      "BOE-A-2026-18081",
-      "Resolución de 13 de agosto de 2026, del Ayuntamiento de Noreña (Asturias), referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18081"
-    ],
-    [
-      "boe:BOE-A-2026-18082",
-      "boe",
-      "BOE-A-2026-18082",
-      "Resolución de 14 de agosto de 2026, del Ayuntamiento de Nambroca (Toledo), referente a la convocatoria para proveer una plaza.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18082"
-    ],
-    [
-      "boe:BOE-A-2026-18083",
-      "boe",
-      "BOE-A-2026-18083",
-      "Resolución de 14 de agosto de 2026, del Ayuntamiento de Muro (Illes Balears), referente a la convocatoria para proveer una plaza.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18083"
-    ],
-    [
-      "boe:BOE-A-2026-18084",
-      "boe",
-      "BOE-A-2026-18084",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Monistrol de Montserrat (Barcelona), referente a la convocatoria para proveer una plaza.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18084"
-    ],
-    [
-      "boe:BOE-A-2026-18085",
-      "boe",
-      "BOE-A-2026-18085",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Segovia, referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18085"
-    ],
-    [
-      "boe:BOE-A-2026-18086",
-      "boe",
-      "BOE-A-2026-18086",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Mérida (Badajoz), referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18086"
-    ],
-    [
-      "boe:BOE-A-2026-18087",
-      "boe",
-      "BOE-A-2026-18087",
-      "Resolución de 17 de agosto de 2026, de la Diputación Provincial de Badajoz, Organismo Autónomo para la Protección de la Legalidad Urbanística, Restaura, referente a la convocatoria para proveer una plaza.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18087"
-    ],
-    [
-      "boe:BOE-A-2026-18088",
-      "boe",
-      "BOE-A-2026-18088",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de La Campana (Sevilla), referente a la convocatoria para proveer una plaza.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18088"
-    ],
-    [
-      "boe:BOE-A-2026-18089",
-      "boe",
-      "BOE-A-2026-18089",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Sorvilán (Granada), referente a la convocatoria para proveer una plaza.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18089"
-    ],
-    [
-      "boe:BOE-A-2026-18090",
-      "boe",
-      "BOE-A-2026-18090",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Tomelloso (Ciudad Real), referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18090"
-    ],
-    [
-      "boe:BOE-A-2026-18091",
-      "boe",
-      "BOE-A-2026-18091",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Albatera (Alicante/Alacant), referente a la convocatoria para proveer una plaza.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18091"
-    ],
-    [
-      "boe:BOE-A-2026-18092",
-      "boe",
-      "BOE-A-2026-18092",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de El Puerto de Santa María (Cádiz), referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18092"
-    ],
-    [
-      "boe:BOE-A-2026-18093",
-      "boe",
-      "BOE-A-2026-18093",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Cuenca, referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18093"
-    ],
-    [
-      "boe:BOE-A-2026-18094",
-      "boe",
-      "BOE-A-2026-18094",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Albatera (Alicante/Alacant), referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18094"
-    ],
-    [
-      "boe:BOE-A-2026-18095",
-      "boe",
-      "BOE-A-2026-18095",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Teruel, referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18095"
-    ],
-    [
-      "boe:BOE-A-2026-18096",
-      "boe",
-      "BOE-A-2026-18096",
-      "Resolución de 17 de agosto de 2026, de la Diputación Provincial de Palencia, referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18096"
-    ],
-    [
-      "boe:BOE-A-2026-18097",
-      "boe",
-      "BOE-A-2026-18097",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Sant Feliu de Llobregat (Barcelona), referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18097"
-    ],
-    [
-      "boe:BOE-A-2026-18098",
-      "boe",
-      "BOE-A-2026-18098",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Sant Feliu de Llobregat (Barcelona), referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18098"
-    ],
-    [
-      "boe:BOE-A-2026-18099",
-      "boe",
-      "BOE-A-2026-18099",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Sant Feliu de Llobregat (Barcelona), referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18099"
-    ],
-    [
-      "boe:BOE-A-2026-18100",
-      "boe",
-      "BOE-A-2026-18100",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Balmaseda (Bizkaia), referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18100"
-    ],
-    [
-      "boe:BOE-A-2026-18101",
-      "boe",
-      "BOE-A-2026-18101",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de San Juan del Puerto (Huelva), referente a la convocatoria para proveer una plaza.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18101"
-    ],
-    [
-      "boe:BOE-A-2026-18102",
-      "boe",
-      "BOE-A-2026-18102",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Cáceres, referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18102"
-    ],
-    [
-      "boe:BOE-A-2026-18103",
-      "boe",
-      "BOE-A-2026-18103",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Aguilar de la Frontera (Córdoba), referente a la convocatoria para proveer una plaza.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18103"
-    ],
-    [
-      "boe:BOE-A-2026-18104",
-      "boe",
-      "BOE-A-2026-18104",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Abanto y Ciérvana-Abanto Zierbena (Bizkaia), referente a la convocatoria para proveer una plaza.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18104"
-    ],
-    [
-      "boe:BOE-A-2026-18105",
-      "boe",
-      "BOE-A-2026-18105",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Cox (Alicante/Alacant), referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18105"
-    ],
-    [
-      "boe:BOE-A-2026-18106",
-      "boe",
-      "BOE-A-2026-18106",
-      "Resolución de 19 de agosto de 2026, de la Universidad de Zaragoza, por la que se publica la rectificación del proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala de Gestión.",
-      "Universidades",
-      "2026-08-24",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18106"
-    ],
-    [
-      "boe:BOE-A-2026-18113",
-      "boe",
-      "BOE-A-2026-18113",
-      "Resolución de 14 de agosto de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo en la Dirección General de la Policía.",
-      "Ministerio del Interior",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18113"
-    ],
-    [
-      "boe:BOE-A-2026-18114",
-      "boe",
-      "BOE-A-2026-18114",
-      "Resolución de 21 de agosto de 2026, de la Dirección General de Personal, de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, por la que se publica la convocatoria del procedimiento selectivo excepcional de estabilización, por el sistema de concurso, para el ingreso en los Cuerpos de Catedráticos de Música y Artes Escénicas y de Profesores de Música y Artes Escénicas, y se convoca plaza de la especialidad de Escena Lírica.",
-      "Comunidad Autónoma de Canarias",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18114"
-    ],
-    [
-      "boe:BOE-A-2026-18115",
-      "boe",
-      "BOE-A-2026-18115",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Majadahonda (Madrid), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
-      "Administración Local",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18115"
-    ],
-    [
-      "boe:BOE-A-2026-18116",
-      "boe",
-      "BOE-A-2026-18116",
-      "Resolución de 18 de agosto de 2026, del Consorcio de Prevención y Extinción de Incendios en la Provincia de Badajoz, de la Diputación de Badajoz (Badajoz), referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
-      "Administración Local",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18116"
-    ],
-    [
-      "boe:BOE-A-2026-18117",
-      "boe",
-      "BOE-A-2026-18117",
-      "Resolución de 27 de julio de 2026, del Ayuntamiento de Móstoles (Madrid), referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18117"
-    ],
-    [
-      "boe:BOE-A-2026-18118",
-      "boe",
-      "BOE-A-2026-18118",
-      "Resolución de 14 de agosto de 2026, del Ayuntamiento de Llíria (Valencia/València), referente a la convocatoria para proveer una plaza.",
-      "Administración Local",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18118"
-    ],
-    [
-      "boe:BOE-A-2026-18119",
-      "boe",
-      "BOE-A-2026-18119",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Pallejà (Barcelona), referente a la convocatoria para proveer una plaza.",
-      "Administración Local",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18119"
-    ],
-    [
-      "boe:BOE-A-2026-18120",
-      "boe",
-      "BOE-A-2026-18120",
-      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Sant Joan les Fonts (Girona), referente a la convocatoria para proveer una plaza.",
-      "Administración Local",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18120"
-    ],
-    [
-      "boe:BOE-A-2026-18121",
-      "boe",
-      "BOE-A-2026-18121",
-      "Resolución de 18 de agosto de 2026, del Ayuntamiento de Talayuelas (Cuenca), referente a la convocatoria para proveer una plaza.",
-      "Administración Local",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18121"
-    ],
-    [
-      "boe:BOE-A-2026-18122",
-      "boe",
-      "BOE-A-2026-18122",
-      "Resolución de 18 de agosto de 2026, del Ayuntamiento de L'Eliana (Valencia/València), referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18122"
-    ],
-    [
-      "boe:BOE-A-2026-18123",
-      "boe",
-      "BOE-A-2026-18123",
-      "Resolución de 18 de agosto de 2026, del Ayuntamiento de El Espinar (Segovia), referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18123"
-    ],
-    [
-      "boe:BOE-A-2026-18124",
-      "boe",
-      "BOE-A-2026-18124",
-      "Resolución de 18 de agosto de 2026, del Ayuntamiento de Xàbia/Jávea (Alicante/Alacant), referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18124"
-    ],
-    [
-      "boe:BOE-A-2026-18125",
-      "boe",
-      "BOE-A-2026-18125",
-      "Resolución de 18 de agosto de 2026, del Ayuntamiento de El Pla de Santa Maria (Tarragona), referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18125"
-    ],
-    [
-      "boe:BOE-A-2026-18126",
-      "boe",
-      "BOE-A-2026-18126",
-      "Resolución de 18 de agosto de 2026, del Ayuntamiento de Molvízar (Granada), referente a la convocatoria para proveer una plaza.",
-      "Administración Local",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18126"
-    ],
-    [
-      "boe:BOE-A-2026-18127",
-      "boe",
-      "BOE-A-2026-18127",
-      "Resolución de 18 de agosto de 2026, del Ayuntamiento de Manacor (Illes Balears), referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18127"
-    ],
-    [
-      "boe:BOE-A-2026-18128",
-      "boe",
-      "BOE-A-2026-18128",
-      "Resolución de 18 de agosto de 2026, de la Diputación Provincial de Granada, referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18128"
-    ],
-    [
-      "boe:BOE-A-2026-18129",
-      "boe",
-      "BOE-A-2026-18129",
-      "Resolución de 18 de agosto de 2026, de la Mancomunidad Ría de Arousa Zona Norte (A Coruña), referente a la convocatoria para proveer una plaza.",
-      "Administración Local",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18129"
-    ],
-    [
-      "boe:BOE-A-2026-18130",
-      "boe",
-      "BOE-A-2026-18130",
-      "Resolución de 18 de agosto de 2026, del Ayuntamiento de Fuente de Cantos (Badajoz), referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18130"
-    ],
-    [
-      "boe:BOE-A-2026-18131",
-      "boe",
-      "BOE-A-2026-18131",
-      "Resolución de 18 de agosto de 2026, del Ayuntamiento de Colmenarejo (Madrid), referente a la convocatoria para proveer varias plazas.",
-      "Administración Local",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18131"
-    ],
-    [
-      "boe:BOE-A-2026-18132",
-      "boe",
-      "BOE-A-2026-18132",
-      "Resolución de 30 de julio de 2026, de la Universidad Complutense de Madrid, por la que se convoca concurso de acceso a plaza de cuerpos docentes universitarios.",
-      "Universidades",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18132"
-    ],
-    [
-      "boe:BOE-A-2026-18133",
-      "boe",
-      "BOE-A-2026-18133",
-      "Resolución de 30 de julio de 2026, de la Universidad Complutense de Madrid, por la que se convoca concurso de acceso a plaza de cuerpos docentes universitarios.",
-      "Universidades",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18133"
-    ],
-    [
-      "boe:BOE-A-2026-18134",
-      "boe",
-      "BOE-A-2026-18134",
-      "Resolución de 30 de julio de 2026, de la Universidad Complutense de Madrid, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
-      "Universidades",
-      "2026-08-25",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18134"
-    ],
     [
       "boe:BOE-A-2026-18218",
       "boe",
@@ -23638,274 +23108,324 @@
       "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24475"
     ],
     [
-      "boc:BOC-A-2026-169-3041",
-      "boc",
-      "BOC-A-2026-169-3041",
-      "Servicio Canario de la Salud.- Resolución de 7 de julio de 2026, del Director, de nombramiento como personal estatutario fijo en plazas básicas vacantes de la categoría de Grupo Auxiliar Administrativo de la Función Administrativa, Grupo C/C2 Gestión y Servicios, del proceso selectivo excepcional de estabilización del empleo temporal de larga duración (concurso de méritos).",
-      "Consejería de Sanidad",
-      "2026-08-24",
+      "boe:BOE-A-2026-24529",
+      "boe",
+      "BOE-A-2026-24529",
+      "Resolución 430/38457/2026, de 13 de noviembre, de la Dirección General de Personal, por la que se convoca vacante en los órganos judiciales de la jurisdicción militar.",
+      "Ministerio de Defensa",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/169/3041.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24529"
     ],
     [
-      "boc:BOC-A-2026-169-3042",
-      "boc",
-      "BOC-A-2026-169-3042",
-      "ORDEN de 11 de agosto de 2026, por la que se dispone el cese y nombramiento de vocales titulares y suplentes del Consejo de Estudiantes de la Educación Superior de Canarias.",
-      "Consejería de Universidades, Ciencia e Innovación y Cultura",
-      "2026-08-24",
+      "boe:BOE-A-2026-24530",
+      "boe",
+      "BOE-A-2026-24530",
+      "Resolución de 18 de noviembre de 2026, de la Presidencia de la Agencia Estatal de Administración Tributaria, por la que se convoca proceso selectivo para el ingreso, por promoción interna, como personal laboral fijo en el grupo profesional I1, sujeto al V Convenio Colectivo del personal laboral de la Agencia Estatal de Administración Tributaria.",
+      "Ministerio de Hacienda",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/169/3042.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24530"
     ],
     [
-      "boc:BOC-A-2026-169-3043",
-      "boc",
-      "BOC-A-2026-169-3043",
-      "RESOLUCIÓN de 12 de agosto de 2026, del Presidente, por la que se hace público el Acuerdo del Pleno de 10 de agosto de 2026, que modifica puntualmente las bases de la convocatoria del concurso-oposición para la constitución de una lista de empleo específica para el nombramiento de personal funcionario interino del Cuerpo de Técnicos, Escala de Técnicos de Auditoría (Grupo A, Subgrupo A1), y que establece las normas de gestión de dicha lista y del desempeño del trabajo por los funcionarios interinos provenientes de la misma.",
-      "Audiencia de Cuentas de Canarias",
-      "2026-08-24",
+      "boe:BOE-A-2026-24531",
+      "boe",
+      "BOE-A-2026-24531",
+      "Resolución de 12 de noviembre de 2026, de la Subsecretaría, por la que se aprueba la relación definitiva de personas admitidas y excluidas del proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, como personal laboral fijo, en los grupos profesionales M2, M1 y E2, sujetos al IV Convenio colectivo único para el personal laboral de la Administración General del Estado, convocado por Resolución de 3 de julio de 2026.",
+      "Ministerio de Trabajo y Economía Social",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/169/3043.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24531"
     ],
     [
-      "boc:BOC-A-2026-169-3044",
-      "boc",
-      "BOC-A-2026-169-3044",
-      "Viceconsejería de Economía e Internacionalización.- Resolución de 3 de agosto de 2026, por la que se designa a la Universidad Europea de Canarias como entidad formadora en el marco de las convocatorias del Programa de Becas en Negocios Internacionales, cofinanciado por el Fondo Social Europeo Plus (FSE+) Canarias 2021-2027.",
-      "Consejería de Economía, Industria, Comercio y Autónomos",
-      "2026-08-24",
+      "boe:BOE-A-2026-24532",
+      "boe",
+      "BOE-A-2026-24532",
+      "Resolución de 13 de noviembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
+      "Ministerio de Trabajo y Economía Social",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/169/3044.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24532"
     ],
     [
-      "boc:BOC-A-2026-169-3045",
-      "boc",
-      "BOC-A-2026-169-3045",
-      "Secretaría General Técnica.- Resolución de 11 de agosto de 2026, por la que se ordena la publicación del Convenio de Cooperación entre la Consejería de Educación, Formación Profesional, Actividad Física y Deportes y la entidad colaboradora CPEI Little Star para la gestión de las subvenciones en régimen de concurrencia no competitiva destinadas al fomento de la escolarización temprana en las escuelas de educación infantil de titularidad municipal y los centros privados de educación infantil autorizados para impartir el primer ciclo de Educación Infantil de la Comunidad Autónoma de Canarias.",
-      "Consejería de Educación, Formación Profesional, Actividad Física y Deportes",
-      "2026-08-24",
+      "boe:BOE-A-2026-24533",
+      "boe",
+      "BOE-A-2026-24533",
+      "Resolución de 16 de noviembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
+      "Ministerio de Industria y Turismo",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/169/3045.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24533"
     ],
     [
-      "boc:BOC-A-2026-169-3046",
-      "boc",
-      "BOC-A-2026-169-3046",
-      "Secretaría General Técnica.- Resolución de 11 de agosto de 2026, por la que se ordena la publicación del Convenio de Cooperación entre la Consejería de Educación, Formación Profesional, Actividad Física y Deportes y la entidad colaboradora CPEI Mafalda para la gestión de las subvenciones en régimen de concurrencia no competitiva destinadas al fomento de la escolarización temprana en las escuelas de educación infantil de titularidad municipal y los centros privados de educación infantil autorizados para impartir el primer ciclo de Educación Infantil de la Comunidad Autónoma de Canarias.",
-      "Consejería de Educación, Formación Profesional, Actividad Física y Deportes",
-      "2026-08-24",
+      "boe:BOE-A-2026-24534",
+      "boe",
+      "BOE-A-2026-24534",
+      "Resolución de 13 de noviembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
+      "Ministerio de Agricultura, Pesca y Alimentación",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/169/3046.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24534"
     ],
     [
-      "boc:BOC-A-2026-169-3047",
-      "boc",
-      "BOC-A-2026-169-3047",
-      "Secretaría General Técnica.- Resolución de 11 de agosto de 2026, por la que se ordena la publicación del Convenio de Cooperación entre la Consejería de Educación, Formación Profesional, Actividad Física y Deportes y la entidad colaboradora CPEIPS Los Ángeles para la gestión de las subvenciones en régimen de concurrencia no competitiva destinadas al fomento de la escolarización temprana en las escuelas de educación infantil de titularidad municipal y los centros privados de educación infantil autorizados para impartir el primer ciclo de Educación Infantil de la Comunidad Autónoma de Canarias.",
-      "Consejería de Educación, Formación Profesional, Actividad Física y Deportes",
-      "2026-08-24",
+      "boe:BOE-A-2026-24535",
+      "boe",
+      "BOE-A-2026-24535",
+      "Resolución de 17 de noviembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala Auxiliar de Archivos, Bibliotecas y Museos de Organismos Autónomos del Ministerio de Cultura, y para el cambio de régimen jurídico del personal laboral fijo incluido en el anexo II del IV Convenio Único para el personal laboral de la Administración General del Estado.",
+      "Ministerio de Cultura",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/169/3047.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24535"
     ],
     [
-      "boc:BOC-A-2026-169-3048",
-      "boc",
-      "BOC-A-2026-169-3048",
-      "Secretaría General Técnica.- Resolución de 11 de agosto de 2026, por la que se dispone la publicación del Convenio entre la Administración General del Estado, a través del Ministerio de Agricultura, Pesca y Alimentación, y la Comunidad Autónoma de Canarias, a través del Instituto Canario de Estadística, en materia de estadística, año 2026.",
-      "Consejería de Hacienda y Relaciones con la Unión Europea",
-      "2026-08-24",
+      "boe:BOE-A-2026-24536",
+      "boe",
+      "BOE-A-2026-24536",
+      "Resolución de 13 de noviembre de 2026, de la Presidencia de la Agencia Estatal Consejo Superior de Investigaciones Científicas, M.P., por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
+      "Ministerio de Ciencia, Innovación y Universidades",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/169/3048.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24536"
     ],
     [
-      "boc:BOC-A-2026-169-3049",
-      "boc",
-      "BOC-A-2026-169-3049",
-      "Dirección General de la Función Pública.- Resolución de 11 de agosto de 2026, por la que, a propuesta del Ayuntamiento de Ingenio, provincia de Las Palmas, se clasifica el puesto de trabajo denominado Vicesecretaría, existente en su plantilla, en clase tercera, como puesto reservado a la Escala de funcionarios de Administración Local con habilitación de carácter nacional, Subescala de Secretaria-Intervención, con la naturaleza de puesto de colaboración inmediata y auxilio a las funciones del/la titular de la Secretaría, y se establece como forma de provisión la de concurso.",
-      "Consejería de Presidencia, Administraciones Públicas, Justicia y Seguridad",
-      "2026-08-24",
+      "boe:BOE-A-2026-24537",
+      "boe",
+      "BOE-A-2026-24537",
+      "Resolución de 16 de noviembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
+      "Ministerio para la Transformación Digital y de la Función Pública",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/169/3049.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24537"
     ],
     [
-      "boc:BOC-A-2026-169-3050",
-      "boc",
-      "BOC-A-2026-169-3050",
-      "Servicio Canario de la Salud. Dirección Gerencia del Complejo Hospitalario Universitario de Canarias.- Resolución de 10 de agosto de 2026, por la que se aprueba la relación provisional de solicitudes de carrera profesional, nivel 5, del Personal Sanitario de Formación Profesional de conformidad con el procedimiento ordinario excepcional previsto en la Instrucción n.º 8/2025, del Director del Servicio Canario de la Salud.",
-      "Consejería de Sanidad",
-      "2026-08-24",
+      "boe:BOE-A-2026-24538",
+      "boe",
+      "BOE-A-2026-24538",
+      "Resolución de 5 de noviembre de 2026, de la Dirección de Gestión de Personal, del Departamento de Educación, por la que se publica la convocatoria del procedimiento selectivo para el ingreso en el Cuerpo de Maestras y Maestros de la Comunidad Autónoma del País Vasco.",
+      "Comunidad Autónoma del País Vasco",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/169/3050.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24538"
     ],
     [
-      "boc:BOC-A-2026-169-3051",
-      "boc",
-      "BOC-A-2026-169-3051",
-      "Viceconsejería de Acción Exterior.- Extracto de la Resolución de 10 de agosto de 2026, por la que se incrementa el crédito destinado y se amplia el plazo de presentación de solicitudes a la convocatoria del procedimiento de concesión de subvenciones destinadas a financiar proyectos de educación para la ciudadanía global y transformación social hacia la cooperación.",
-      "Presidencia del Gobierno",
-      "2026-08-24",
+      "boe:BOE-A-2026-24539",
+      "boe",
+      "BOE-A-2026-24539",
+      "Resolución de 5 de noviembre de 2026, de la Dirección de Gestión de Personal, del Departamento de Educación, por la que se publica la convocatoria del proceso excepcional de estabilización de empleo temporal de larga duración para turno de reserva por discapacidad en los Cuerpos de Profesores y Profesoras de Enseñanza Secundaria y de Maestras y Maestros de la Comunidad Autónoma del País Vasco.",
+      "Comunidad Autónoma del País Vasco",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/169/3051.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24539"
     ],
     [
-      "boc:BOC-A-2026-169-3052",
-      "boc",
-      "BOC-A-2026-169-3052",
-      "Dirección General de Pesca.- Anuncio de 3 de agosto de 2026, por el que se someten a información pública el proyecto y el estudio de impacto ambiental, presentados por la entidad Gran Canaria Bass Company, S.L., para el otorgamiento de una concesión acuícola a situar en la zona de interés acuícola ZIA-GC-9, en el ámbito geográfico marino A.G.M.-GC-9, para la U.R.D.S.-1 y la U.R.E.S.-2, en la isla de Gran Canaria.",
-      "Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria",
-      "2026-08-24",
+      "boe:BOE-A-2026-24540",
+      "boe",
+      "BOE-A-2026-24540",
+      "Resolución 568/2026, de 7 de octubre, de la Dirección Gerencia de la Red de Salud Mental de Gipuzkoa, por la que se convoca concurso para la provisión de puesto de trabajo de Jefe/a de Unidad de Salud Mental del Centro de Salud Mental de Arrasate.",
+      "Comunidad Autónoma del País Vasco",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/169/3052.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24540"
     ],
     [
-      "boc:BOC-A-2026-169-3053",
-      "boc",
-      "BOC-A-2026-169-3053",
-      "Dirección General de Infraestructura Viaria.- Anuncio de 13 de agosto de 2026, relativo a la citación para el levantamiento de actas de ocupación de los bienes y derechos afectados por la ejecución del proyecto de construcción “Carretera Puerto del Rosario-Morro Jable. Tramo: Aeropuerto-Cruce de Pozo Negro”, Fuerteventura.",
-      "Consejería de Obras Públicas, Vivienda y Movilidad",
-      "2026-08-24",
+      "boe:BOE-A-2026-24541",
+      "boe",
+      "BOE-A-2026-24541",
+      "Resolución de 12 de noviembre de 2026, de la Diputación Provincial de Zaragoza, referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/169/3053.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24541"
     ],
     [
-      "boc:BOC-A-2026-169-3054",
-      "boc",
-      "BOC-A-2026-169-3054",
-      "Consejo Insular de Aguas de Lanzarote.- Anuncio de 4 de agosto de 2026, por el que se somete a información pública la solicitud de autorización administrativa para la captación de agua, desalación de agua de mar y vertido del rechazo de salmuera, asociada a la planta desaladora de agua de mar, para autoconsumo, en las instalaciones del Hotel Seaside Los Jameos Playa, ubicado en Puerto del Carmen, en el término municipal de Tías.- Expte. 478/2026.",
-      "Cabildo Insular de Lanzarote y La Graciosa",
-      "2026-08-24",
+      "boe:BOE-A-2026-24542",
+      "boe",
+      "BOE-A-2026-24542",
+      "Resolución de 12 de noviembre de 2026, del Ayuntamiento de Hinojos (Huelva), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/169/3054.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24542"
     ],
     [
-      "boc:BOC-A-2026-169-3055",
-      "boc",
-      "BOC-A-2026-169-3055",
-      "ANUNCIO de 10 de agosto de 2026, por el que se somete a información pública la aprobación inicial del Plan Parcial para la Ordenación del Sector 7-Parque Colón.- Expte. 1629/2023.",
-      "Ayuntamiento de El Sauzal (Tenerife)",
-      "2026-08-24",
+      "boe:BOE-A-2026-24543",
+      "boe",
+      "BOE-A-2026-24543",
+      "Resolución de 16 de noviembre de 2026, del Ayuntamiento de Buenache de Alarcón (Cuenca), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/169/3055.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24543"
     ],
     [
-      "boc:BOC-A-2026-169-3056",
-      "boc",
-      "BOC-A-2026-169-3056",
-      "ANUNCIO de 6 de mayo de 2026, relativo a la convocatoria del proceso selectivo para la provisión, por el turno de promoción interna, de una plaza de Administrativo/a, perteneciente a la Escala de Administración General, Subescala Administrativa, Grupo C, Subgrupo C1.",
-      "Ayuntamiento de Los Llanos de Aridane (La Palma)",
-      "2026-08-24",
+      "boe:BOE-A-2026-24544",
+      "boe",
+      "BOE-A-2026-24544",
+      "Resolución de 16 de noviembre de 2026, de la Mancomunitat de Municipis de la Safor (Valencia/València), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/169/3056.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24544"
     ],
     [
-      "boc:BOC-A-2026-169-3057",
-      "boc",
-      "BOC-A-2026-169-3057",
-      "ANUNCIO de 6 de mayo de 2026, relativo a la convocatoria del proceso selectivo para la provisión, mediante el sistema de oposición libre, de una plaza de Administrativo/a, perteneciente a la Escala de Administración General, Subescala Administrativa, Grupo C, Subgrupo C1, y configuración de lista de reserva.",
-      "Ayuntamiento de Los Llanos de Aridane (La Palma)",
-      "2026-08-24",
+      "boe:BOE-A-2026-24545",
+      "boe",
+      "BOE-A-2026-24545",
+      "Resolución de 16 de noviembre de 2026, del Ayuntamiento de Almoradí (Alicante/Alacant), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/169/3057.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24545"
     ],
     [
-      "boc:BOC-A-2026-169-3058",
-      "boc",
-      "BOC-A-2026-169-3058",
-      "ANUNCIO de 31 de julio de 2026, relativo a la Oferta de Empleo Público de este Ayuntamiento correspondiente a la anualidad 2026.",
-      "Ayuntamiento de Teror (Gran Canaria)",
-      "2026-08-24",
+      "boe:BOE-A-2026-24546",
+      "boe",
+      "BOE-A-2026-24546",
+      "Resolución de 17 de noviembre de 2026, del Ayuntamiento de Villa del Río (Córdoba), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/169/3058.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24546"
     ],
     [
-      "boc:BOC-A-2026-170-3059",
-      "boc",
-      "BOC-A-2026-170-3059",
-      "ORDEN de 10 de agosto de 2026, por la que se resuelve la convocatoria para la provisión, por el procedimiento de libre designación, del puesto de trabajo n.º 27125, denominado Puesto Singularizado, adscrito a la Intervención General, efectuada por Resolución de 12 de mayo de 2026, de la Secretaría General Técnica de esta Consejería.",
-      "Consejería de Hacienda y Relaciones con la Unión Europea",
-      "2026-08-25",
+      "boe:BOE-A-2026-24547",
+      "boe",
+      "BOE-A-2026-24547",
+      "Resolución de 17 de noviembre de 2026, del Ayuntamiento de Alhendín (Granada), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/170/3059.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24547"
     ],
     [
-      "boc:BOC-A-2026-170-3060",
-      "boc",
-      "BOC-A-2026-170-3060",
-      "Dirección General de la Función Pública.- Resolución de 12 de agosto de 2026, por la que se nombra personal funcionario de carrera a las personas aspirantes seleccionadas en las pruebas selectivas para ingresar, por el sistema general de acceso libre, en el Cuerpo Superior Facultativo, Escala de Titulaciones Sanitarias, Especialidad de Farmacia Asistencial (Grupo A, Subgrupo A1), de la Administración Pública de la Comunidad Autónoma de Canarias, convocadas por Resolución de 29 de noviembre de 2023, y se les adjudica puesto de trabajo.",
-      "Consejería de Presidencia, Administraciones Públicas, Justicia y Seguridad",
-      "2026-08-25",
+      "boe:BOE-A-2026-24548",
+      "boe",
+      "BOE-A-2026-24548",
+      "Resolución de 17 de noviembre de 2026, del Ayuntamiento de La Nucia (Alicante/Alacant), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/170/3060.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24548"
     ],
     [
-      "boc:BOC-A-2026-170-3061",
-      "boc",
-      "BOC-A-2026-170-3061",
-      "Secretaría General Técnica.- Resolución de 7 de agosto de 2026, por la que se ordena la publicación del Convenio Específico al Convenio Marco de Cooperación para el desarrollo de actuaciones conjuntas en materia de juventud, suscrito el 17 de diciembre de 2024, entre la Consejería de Bienestar Social, Igualdad, Juventud, Infancia y Familias, la Universidad de La Laguna y la Fundación General de la Universidad de La Laguna para la realización del proyecto “Territorios Libres de Violencia: Construcción Comunitaria de Espacios Violeta”.",
-      "Consejería de Bienestar Social, Igualdad, Juventud, Infancia y Familias",
-      "2026-08-25",
+      "boe:BOE-A-2026-24549",
+      "boe",
+      "BOE-A-2026-24549",
+      "Resolución de 17 de noviembre de 2026, del Ayuntamiento de Puigcerdà (Girona), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/170/3061.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24549"
     ],
     [
-      "boc:BOC-A-2026-170-3062",
-      "boc",
-      "BOC-A-2026-170-3062",
-      "Secretaría General Técnica.- Resolución de 7 de agosto de 2026, por la que se ordena la publicación del Convenio Específico al Convenio Marco de Cooperación para el desarrollo de actuaciones conjuntas en materia de juventud, suscrito el 17 de diciembre de 2024, entre la Consejería de Bienestar Social, Igualdad, Juventud, Infancia y Familias, la Universidad de La Laguna y la Fundación General de la Universidad de La Laguna para la realización del proyecto “Brújula: herramientas para una planificación de políticas y actuaciones de prevención de la violencia contra las mujeres en los espacios universitarios”.",
-      "Consejería de Bienestar Social, Igualdad, Juventud, Infancia y Familias",
-      "2026-08-25",
+      "boe:BOE-A-2026-24550",
+      "boe",
+      "BOE-A-2026-24550",
+      "Resolución de 17 de noviembre de 2026, de la Diputación Provincial de Córdoba, referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/170/3062.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24550"
     ],
     [
-      "boc:BOC-A-2026-170-3063",
-      "boc",
-      "BOC-A-2026-170-3063",
-      "Dirección General de Dependencia.- Resolución de 11 de agosto de 2026, por la que se aprueba la Carta de Servicios de esta Dirección General.",
-      "Consejería de Bienestar Social, Igualdad, Juventud, Infancia y Familias",
-      "2026-08-25",
+      "boe:BOE-A-2026-24551",
+      "boe",
+      "BOE-A-2026-24551",
+      "Resolución de 17 de noviembre de 2026, del Ayuntamiento de La Nucia (Alicante/Alacant), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/170/3063.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24551"
     ],
     [
-      "boc:BOC-A-2026-170-3064",
-      "boc",
-      "BOC-A-2026-170-3064",
-      "Instituto Canario de Igualdad.- Resolución de 13 de agosto de 2026, de la Directora, por la que se requiere la subsanación de solicitudes presentadas a la convocatoria de subvenciones, en régimen de concurrencia competitiva, destinadas a fomentar el asociacionismo y promover la participación social de las mujeres en Canarias para el año 2026.",
-      "Consejería de Bienestar Social, Igualdad, Juventud, Infancia y Familias",
-      "2026-08-25",
+      "boe:BOE-A-2026-24552",
+      "boe",
+      "BOE-A-2026-24552",
+      "Resolución de 17 de noviembre de 2026, del Ayuntamiento de Villanueva del Arzobispo (Jaén), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/170/3064.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24552"
     ],
     [
-      "boc:BOC-A-2026-170-3065",
-      "boc",
-      "BOC-A-2026-170-3065",
-      "Secretaría General Técnica.- Anuncio por el que se hace pública la Resolución de 12 de agosto de 2026, que hace pública la relación de subvenciones concedidas por este Departamento, sin promover la concurrencia, durante el segundo trimestre de 2026.",
-      "Consejería de Educación, Formación Profesional, Actividad Física y Deportes",
-      "2026-08-25",
+      "boe:BOE-A-2026-24553",
+      "boe",
+      "BOE-A-2026-24553",
+      "Resolución de 18 de noviembre de 2026, del Ayuntamiento de Alaior (Illes Balears), de corrección de errores de la de 11 de junio de 2026, referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/170/3065.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24553"
     ],
     [
-      "boc:BOC-A-2026-170-3066",
-      "boc",
-      "BOC-A-2026-170-3066",
-      "ANUNCIO de 12 de agosto de 2026, relativo a la modificación parcial de las bases específicas de la convocatoria pública para la provisión definitiva, por el turno de acceso libre, de cuatro plazas de Limpiador/a, grupo profesional AP, del personal laboral de este Ayuntamiento.",
-      "Ayuntamiento de Arucas (Gran Canaria)",
-      "2026-08-25",
+      "boe:BOE-A-2026-24554",
+      "boe",
+      "BOE-A-2026-24554",
+      "Resolución de 10 de noviembre de 2026, de la Universidad Nacional de Educación a Distancia, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "Universidades",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/170/3066.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24554"
     ],
     [
-      "boc:BOC-A-2026-170-3067",
-      "boc",
-      "BOC-A-2026-170-3067",
-      "ANUNCIO de 13 de agosto de 2026, relativo a la aprobación de las bases específicas que han de regir la convocatoria para la provisión, por turno libre, de una plaza de Técnico/a de Administración Especial, Subescala Técnica, Grupo A, Subgrupo A2, Agente de Empleo y Desarrollo Local, y constitución de lista de reserva.",
-      "Ayuntamiento de San Juan de la Rambla (Tenerife)",
-      "2026-08-25",
+      "boe:BOE-A-2026-24555",
+      "boe",
+      "BOE-A-2026-24555",
+      "Resolución de 17 de noviembre de 2026, de la Universidad de Santiago de Compostela, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "Universidades",
+      "2026-11-23",
       null,
-      "https://www.gobiernodecanarias.org/boc/2026/170/3067.html"
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24555"
+    ],
+    [
+      "boe:BOE-A-2026-24556",
+      "boe",
+      "BOE-A-2026-24556",
+      "Resolución de 17 de noviembre de 2026, de la Universidad de Santiago de Compostela, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "Universidades",
+      "2026-11-23",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24556"
+    ],
+    [
+      "boe:BOE-A-2026-24557",
+      "boe",
+      "BOE-A-2026-24557",
+      "Resolución de 17 de noviembre de 2026, de la Universidad de Málaga, por la que se corrigen errores en la de 10 de noviembre de 2026, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "Universidades",
+      "2026-11-23",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24557"
+    ],
+    [
+      "boe:BOE-A-2026-24558",
+      "boe",
+      "BOE-A-2026-24558",
+      "Resolución de 17 de noviembre de 2026, de la Universidad de Málaga, por la que se corrigen errores en la de 11 de noviembre de 2026, por la que se convoca concurso de acceso a plaza de cuerpos docentes universitarios.",
+      "Universidades",
+      "2026-11-23",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24558"
+    ],
+    [
+      "boe:BOE-A-2026-24559",
+      "boe",
+      "BOE-A-2026-24559",
+      "Resolución de 10 de noviembre de 2026, de la Universidad Nacional de Educación a Distancia, por la que se convocan pruebas selectivas para la provisión, por el sistema general de acceso libre, de plazas de personal laboral, Grupo IV, Nivel B.",
+      "Universidades",
+      "2026-11-23",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24559"
+    ],
+    [
+      "boe:BOE-A-2026-24560",
+      "boe",
+      "BOE-A-2026-24560",
+      "Resolución de 16 de noviembre de 2026, de la Universidad de Cantabria, por la que se convoca proceso selectivo para la provisión, por el sistema general de acceso libre, de plazas de personal laboral de la Escala A.",
+      "Universidades",
+      "2026-11-23",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-24560"
     ],
     [
       "boc:BOC-A-2026-171-3068",
@@ -33788,6 +33308,166 @@
       "https://www.gobiernodecanarias.org/boc/2026/233/4055.html"
     ],
     [
+      "boc:BOC-A-2026-234-4056",
+      "boc",
+      "BOC-A-2026-234-4056",
+      "Dirección General de Estudios, Formación e Investigación en Seguridad Pública.- Resolución de 16 de noviembre de 2026, por la que se nombra personal funcionario de carrera a la persona que ha superado las pruebas selectivas para el acceso, por promoción interna, al Cuerpo General de la Policía Canaria, Escala Básica, Empleo Oficial u Oficiala, de la Administración Pública de la Comunidad Autónoma de Canarias, convocadas mediante Resolución de 14 de abril de 2021, de la extinta Dirección General de Seguridad y Emergencias, en ejecución de sentencia judicial.",
+      "Consejería de Presidencia, Administraciones Públicas, Justicia y Seguridad",
+      "2026-11-20",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/234/4056.html"
+    ],
+    [
+      "boc:BOC-A-2026-234-4057",
+      "boc",
+      "BOC-A-2026-234-4057",
+      "RESOLUCIÓN de 9 de noviembre de 2026, por la que se nombran, en virtud de concurso, Profesoras Titulares de Universidad.",
+      "Universidad de La Laguna",
+      "2026-11-20",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/234/4057.html"
+    ],
+    [
+      "boc:BOC-A-2026-234-4058",
+      "boc",
+      "BOC-A-2026-234-4058",
+      "RESOLUCIÓN de 9 de noviembre de 2026, por la que se nombra, en virtud de concurso, Profesor Titular de Universidad.",
+      "Universidad de La Laguna",
+      "2026-11-20",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/234/4058.html"
+    ],
+    [
+      "boc:BOC-A-2026-234-4059",
+      "boc",
+      "BOC-A-2026-234-4059",
+      "RESOLUCIÓN de 11 de noviembre de 2026, por la que se nombra, en virtud de concurso, Profesor Titular de Universidad.",
+      "Universidad de La Laguna",
+      "2026-11-20",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/234/4059.html"
+    ],
+    [
+      "boc:BOC-A-2026-234-4060",
+      "boc",
+      "BOC-A-2026-234-4060",
+      "Dirección General de Personal y Formación del Profesorado.- Resolución de 30 de octubre de 2026, por la que se aprueba y se hace pública la lista de personas aspirantes seleccionadas por especialidades, derivadas del procedimiento selectivo convocado por Orden de 11 de abril de 2025, para el ingreso y acceso en el Cuerpo de Profesores de Enseñanza Secundaria, Profesores de Escuelas Oficiales de Idiomas, Profesores de Artes Plásticas y Diseño y Profesores Especialistas en Sectores Singulares de Formación Profesional, en el ámbito de la Comunidad Autónoma de Canarias.",
+      "Consejería de Educación, Formación Profesional, Actividad Física y Deportes",
+      "2026-11-20",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/234/4060.html"
+    ],
+    [
+      "boc:BOC-A-2026-234-4061",
+      "boc",
+      "BOC-A-2026-234-4061",
+      "Secretaría General Técnica.- Resolución de 9 de noviembre de 2026, por la que se convoca, por el procedimiento de libre designación, la provisión del puesto de trabajo n.º 23360, denominado Jefatura de Servicio, adscrito a la Intervención General de esta Consejería.",
+      "Consejería de Hacienda y Relaciones con la Unión Europea",
+      "2026-11-20",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/234/4061.html"
+    ],
+    [
+      "boc:BOC-A-2026-234-4062",
+      "boc",
+      "BOC-A-2026-234-4062",
+      "RESOLUCIÓN de 9 de noviembre de 2026, de la Presidenta, por la que se convocan las pruebas selectivas para el ingreso, por el sistema general de acceso libre y promoción interna, a la Escala de Administración Tributaria del Cuerpo Superior de Administración (Grupo A, Subgrupo A1).",
+      "Agencia Tributaria Canaria",
+      "2026-11-20",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/234/4062.html"
+    ],
+    [
+      "boc:BOC-A-2026-234-4063",
+      "boc",
+      "BOC-A-2026-234-4063",
+      "RESOLUCIÓN de 9 de noviembre de 2026, de la Presidenta, por la que se convocan las pruebas selectivas para el ingreso, por el sistema general de acceso libre y promoción interna, a la Escala de Gestión Tributaria del Cuerpo de Gestión de la Administración (Grupo A, Subgrupo A2).",
+      "Agencia Tributaria Canaria",
+      "2026-11-20",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/234/4063.html"
+    ],
+    [
+      "boc:BOC-A-2026-234-4064",
+      "boc",
+      "BOC-A-2026-234-4064",
+      "RESOLUCIÓN de 9 de noviembre de 2026, por la que se corrige error en la Resolución de 27 de octubre de 2026, que convoca concurso público para la contratación de dos plazas de Profesorado Ayudante Doctor (BOC 223, de 9.11.2026).",
+      "Universidad de Las Palmas de Gran Canaria",
+      "2026-11-20",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/234/4064.html"
+    ],
+    [
+      "boc:BOC-A-2026-234-4065",
+      "boc",
+      "BOC-A-2026-234-4065",
+      "Secretaría General Técnica.- Resolución de 6 de noviembre de 2026, por la que se ordena la publicación del Protocolo General de Actuación entre el Gobierno de Canarias y la Fundación Alcohol y Sociedad (FAS).",
+      "Consejería de Bienestar Social, Igualdad, Juventud, Infancia y Familias",
+      "2026-11-20",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/234/4065.html"
+    ],
+    [
+      "boc:BOC-A-2026-234-4066",
+      "boc",
+      "BOC-A-2026-234-4066",
+      "Dirección General del Tesoro y Política Financiera.- Resolución de 12 de noviembre de 2026, por la que se hace público el resultado de la oferta pública de suscripción de Bonos de Deuda Pública de la Comunidad Autónoma de Canarias aptos para materializar las dotaciones a la Reserva para Inversiones en Canarias en 2026.",
+      "Consejería de Hacienda y Relaciones con la Unión Europea",
+      "2026-11-20",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/234/4066.html"
+    ],
+    [
+      "boc:BOC-A-2026-234-4067",
+      "boc",
+      "BOC-A-2026-234-4067",
+      "Instituto Canario de la Vivienda.- Resolución de 10 de noviembre de 2026, de la Directora, por la que se inicia el procedimiento de adjudicación de la promoción “7 viviendas Caideros”, integrada por siete viviendas protegidas de promoción pública, en régimen especial y modalidad de arrendamiento, situada en Caideros, en el término municipal de Gáldar, Gran Canaria.",
+      "Consejería de Obras Públicas, Vivienda y Movilidad",
+      "2026-11-20",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/234/4067.html"
+    ],
+    [
+      "boc:BOC-A-2026-234-4068",
+      "boc",
+      "BOC-A-2026-234-4068",
+      "ORDEN de 11 de noviembre de 2026, por la que se modifica la Orden de 7 de agosto de 2026, que determina las fiestas locales propias de cada municipio de la Comunidad Autónoma de Canarias para el año 2027 (BOC n.º 168, de 21.8.2026).",
+      "Consejería de Turismo y Empleo",
+      "2026-11-20",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/234/4068.html"
+    ],
+    [
+      "boc:BOC-A-2026-234-4069",
+      "boc",
+      "BOC-A-2026-234-4069",
+      "Dirección General de Calidad Ambiental.- Anuncio de 28 de octubre de 2026, por el que se da publicidad a la Resolución de 27 de octubre de 2026, que modifica la autorización ambiental integrada de la instalación denominada “Alucansa”, ubicada en el término municipal de Candelaria, Tenerife, titularidad de la entidad Aluminios Cándido, S.A.- Exptes. AAI-024-TF/001-2025 y AAI-024-TF/001-2026.",
+      "Consejería de Transición Ecológica y Energía",
+      "2026-11-20",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/234/4069.html"
+    ],
+    [
+      "boc:BOC-A-2026-234-4070",
+      "boc",
+      "BOC-A-2026-234-4070",
+      "Consejo Insular de Aguas de La Palma - Extracto de 12 de noviembre de 2026, relativo a la convocatoria de concurso público para concesión de auxilios a proyectos de obras hidráulicas de iniciativa privada para 2026.",
+      "Cabildo Insular de La Palma",
+      "2026-11-20",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/234/4070.html"
+    ],
+    [
+      "boc:BOC-A-2026-234-4071",
+      "boc",
+      "BOC-A-2026-234-4071",
+      "Consejo Insular de Aguas de Tenerife.- Anuncio de 6 de noviembre de 2026, por el que se somete a información pública la solicitud de autorización administrativa para el tratamiento y vertido de las aguas residuales procedentes de un centro residencial para personas discapacitadas, situado en la calle La Vera, n.º 65, en el término municipal de La Victoria de Acentejo.- Expte. 2246_EDAR G3327/2026.",
+      "Cabildo Insular de Tenerife",
+      "2026-11-20",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/234/4071.html"
+    ],
+    [
       "cabildo:TFE-3178320",
       "cabildo",
       "TFE-3178320",
@@ -34106,66 +33786,6 @@
       null,
       "2026-11-19",
       "https://sede.tenerife.es/es/tramites/3249058-Convocatoria-publica-para-la-cobertura-por-personal-laboral-fijo-de-tres-plazas-de-Oficial-de-Mantenimiento--Promocion-Interna--%28Oferta-de-Empleo-Publico-2025%29"
-    ],
-    [
-      "bop:BOP-SCT-2026-08-24-d6c1fdd8",
-      "bop",
-      "BOP-SCT-2026-08-24-d6c1fdd8",
-      "Anuncio relativo a Decreto dictado por la Concejalía Delegada en materia de Recursos Humanos con fecha 10 de agosto de 2026, mediante el que se aprueba la convocatoria y las Bases específicas que regirán en el procedimiento selectivo para la cobertura de una (1) plaza de Técnico/a Superior del Sistema Bibliotecario, Escala de Administración Especial, Subescala Técnica, Clase Técnicos/as Superiores, Grupo de Clasificación Profesional A, Subgrupo A1, del Ayuntamiento de Santa Cruz de Tenerife, incluida en la Oferta de Empleo Público del ejercicio 2025, por el turno de promoción interna",
-      "AYUNTAMIENTO DE SANTA CRUZ DE TENERIFE",
-      "2026-08-24",
-      null,
-      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-08-24"
-    ],
-    [
-      "bop:BOP-SCT-2026-08-24-bd77adfc",
-      "bop",
-      "BOP-SCT-2026-08-24-bd77adfc",
-      "Anuncio relativo a la aprobación de las Bases específicas por las que se regirá la convocatoria de pruebas selectivas para cubrir la vacante de Encargado/a de Obras, Infraestructuras y Servicios, Grupo III, personal laboral fijo, por el procedimiento de oposición libre del Ayuntamiento de La Frontera, así como la elaboración de una lista de reserva",
-      "AYUNTAMIENTO DE LA FRONTERA",
-      "2026-08-24",
-      null,
-      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-08-24"
-    ],
-    [
-      "bop:BOP-SCT-2026-08-24-2dc078e9",
-      "bop",
-      "BOP-SCT-2026-08-24-2dc078e9",
-      "Anuncio relativo a las Bases y convocatoria del proceso selectivo para la provisión mediante el concurso de traslados de un funcionario de carrera de una (1) plaza de Policía Local, perteneciente a la Escala de la Administración Especial, Subescala de Servicios Especiales, clase Policía Local (Grupo C, Subgrupo C1), del Ayuntamiento de la Villa y Puerto de Tazacorte",
-      "AYUNTAMIENTO DE TAZACORTE",
-      "2026-08-24",
-      null,
-      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-08-24"
-    ],
-    [
-      "bop:BOP-SCT-2026-08-24-eff44464",
-      "bop",
-      "BOP-SCT-2026-08-24-eff44464",
-      "Anuncio relativo a la Resolución de Alcaldía nº 2026-0738, de 18 de agosto de 2026, mediante la que se rectifican la Base Tercera, apartado e) de las Bases de 1 plaza de Director/a Residencia de Mayores y Coordinador/a de SAD Dependencia (Personal Laboral Fijo) mediante concurso-oposición contempladas en la OPE 2023 y configuración de lista de reserva",
-      "AYUNTAMIENTO DE VILLA DE GARAFÍA",
-      "2026-08-24",
-      null,
-      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-08-24"
-    ],
-    [
-      "bop:BOP-SCT-2026-08-24-ebb81cd0",
-      "bop",
-      "BOP-SCT-2026-08-24-ebb81cd0",
-      "Anuncio relativo a aprobación de la Oferta de Empleo 2026 del Ayuntamiento de Villa de Mazo",
-      "AYUNTAMIENTO DE VILLA DE MAZO",
-      "2026-08-24",
-      null,
-      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-08-24"
-    ],
-    [
-      "bop:BOP-SCT-2026-08-24-52718bdf",
-      "bop",
-      "BOP-SCT-2026-08-24-52718bdf",
-      "Anuncio relativo a listado definitivo de admitidos y excluidos de la convocatoria para la contratación, en régimen laboral fijo, de una plaza vacante de Gestor/a Deportivo",
-      "AYUNTAMIENTO DE VILLA DE LOS REALEJOS",
-      "2026-08-24",
-      null,
-      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-08-24"
     ],
     [
       "bop:BOP-SCT-2026-08-26-71ac509f",
@@ -36676,6 +36296,2606 @@
       "2026-11-20",
       null,
       "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-11-20"
+    ],
+    [
+      "bop:BOP-SCT-2026-11-23-dd8c4eec",
+      "bop",
+      "BOP-SCT-2026-11-23-dd8c4eec",
+      "Anuncio relativo a la Convocatoria y aprobación de las Bases reguladoras del examen para la obtención del Permiso Municipal de Conducción de autotaxis de Granadilla de Abona, segundo semestre de 2026",
+      "AYUNTAMIENTO DE GRANADILLA DE ABONA",
+      "2026-11-23",
+      null,
+      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-11-23"
+    ],
+    [
+      "bop:BOP-SCT-2026-11-23-d9f97c2d",
+      "bop",
+      "BOP-SCT-2026-11-23-d9f97c2d",
+      "Anuncio relativo a la aprobación de la Oferta de Empleo Público para 2026",
+      "AYUNTAMIENTO DE LOS LLANOS DE ARIDANE",
+      "2026-11-23",
+      null,
+      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-11-23"
+    ],
+    [
+      "bop:BOP-SCT-2026-11-23-e789b424",
+      "bop",
+      "BOP-SCT-2026-11-23-e789b424",
+      "Anuncio relativo a la aprobación de las Bases reguladoras de las convocatorias de las pruebas de aptitud para la obtención de permiso municipal del Autotaxi, en el municipio de Puerto de la Cruz",
+      "AYUNTAMIENTO DE PUERTO DE LA CRUZ",
+      "2026-11-23",
+      null,
+      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-11-23"
+    ],
+    [
+      "bop:BOP-SCT-2026-11-23-8b163664",
+      "bop",
+      "BOP-SCT-2026-11-23-8b163664",
+      "Anuncio relativo a la Corrección de error material previsto en el Anexo I de las Bases reguladoras del proceso selectivo de una (1) plaza de Dinamizador/a de Biblioteca, Grupo III, personal laboral fijo, por el turno de acceso libre, mediante el sistema de concurso-oposición",
+      "AYUNTAMIENTO DE SANTA CRUZ DE LA PALMA",
+      "2026-11-23",
+      null,
+      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-11-23"
+    ],
+    [
+      "emplea:EMP-24228",
+      "emplea",
+      "EMP-24228",
+      "Perfiles profesionales de diferentes áreas",
+      "CANARIOALEMANA DE AUTOMOVILES",
+      "2026-11-23",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24228/bolsa-de-empleo-diferentes-perfiles-profesionales-grupo-canaauto"
+    ],
+    [
+      "emplea:EMP-24243",
+      "emplea",
+      "EMP-24243",
+      "Cocinero/a",
+      "The Ritz-Carlton Abama",
+      "2026-11-23",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24243/cocinero-a-511"
+    ],
+    [
+      "emplea:EMP-24242",
+      "emplea",
+      "EMP-24242",
+      "Conductor/a de tren",
+      "The Ritz-Carlton Abama",
+      "2026-11-23",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24242/conductor-a-de-tren"
+    ],
+    [
+      "emplea:EMP-24241",
+      "emplea",
+      "EMP-24241",
+      "Mecánico/a oficial de segunda",
+      "Midas",
+      "2026-11-23",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24241/mecanico-a-oficial-de-segunda-4"
+    ],
+    [
+      "emplea:EMP-24240",
+      "emplea",
+      "EMP-24240",
+      "Recepcionista",
+      "Paradores de Turismo de España",
+      "2026-11-23",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24240/recepcionista-313"
+    ],
+    [
+      "emplea:EMP-24239",
+      "emplea",
+      "EMP-24239",
+      "Administrativo/a de taller",
+      "Grupo Cobra",
+      "2026-11-23",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24239/administrativo-a-de-taller"
+    ],
+    [
+      "emplea:EMP-24238",
+      "emplea",
+      "EMP-24238",
+      "Ayudante de cocina",
+      "Adrián Hoteles",
+      "2026-11-23",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24238/ayudante-de-cocina-519"
+    ],
+    [
+      "emplea:EMP-24237",
+      "emplea",
+      "EMP-24237",
+      "Colaborador/a de tienda",
+      "ALDI Supermercados",
+      "2026-11-23",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24237/colaborador-a-de-tienda-61"
+    ],
+    [
+      "emplea:EMP-24236",
+      "emplea",
+      "EMP-24236",
+      "Gestor/a de atención al cliente",
+      "TECH",
+      "2026-11-23",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24236/gestor-a-de-atencion-al-cliente"
+    ],
+    [
+      "emplea:EMP-24235",
+      "emplea",
+      "EMP-24235",
+      "Dependiente/a",
+      "JD Sports",
+      "2026-11-23",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24235/dependiente-a-642"
+    ],
+    [
+      "emplea:EMP-24234",
+      "emplea",
+      "EMP-24234",
+      "Mozo/a de almacén",
+      "Media Markt",
+      "2026-11-23",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24234/mozo-a-de-almacen-128"
+    ],
+    [
+      "emplea:EMP-24233",
+      "emplea",
+      "EMP-24233",
+      "Gestor/a comercial de banca",
+      "Cajasiete",
+      "2026-11-23",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24233/gestor-a-comercial-de-banca-5"
+    ],
+    [
+      "emplea:EMP-24232",
+      "emplea",
+      "EMP-24232",
+      "Pastelero/a",
+      "Palmelita",
+      "2026-11-23",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24232/pastelero-a-62"
+    ],
+    [
+      "emplea:EMP-24231",
+      "emplea",
+      "EMP-24231",
+      "Vendedor/a",
+      "Rituals Cosmetics",
+      "2026-11-23",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24231/vendedor-a-562"
+    ],
+    [
+      "emplea:EMP-24230",
+      "emplea",
+      "EMP-24230",
+      "Asistente/a de ventas",
+      "Scalpers",
+      "2026-11-23",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24230/asistente-a-de-ventas-160"
+    ],
+    [
+      "emplea:EMP-24229",
+      "emplea",
+      "EMP-24229",
+      "Conductor/a de camión",
+      "Carter",
+      "2026-11-23",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24229/conductor-a-de-camion-16"
+    ],
+    [
+      "emplea:EMP-24227",
+      "emplea",
+      "EMP-24227",
+      "Técnico/a de relaciones laborales",
+      "Cabildo Insular de Tenerife",
+      "2026-11-23",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24227/tecnico-a-de-relaciones-laborales-9"
+    ],
+    [
+      "emplea:EMP-24226",
+      "emplea",
+      "EMP-24226",
+      "Técnico/a para proyectos comunitarios",
+      "Fundacion general Universidad La Laguna (FGULL)",
+      "2026-11-20",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24226/tecnico-a-para-proyectos-comunitarios"
+    ],
+    [
+      "emplea:EMP-24225",
+      "emplea",
+      "EMP-24225",
+      "Óptico/a optometrista",
+      "Multiópticas",
+      "2026-11-20",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24225/optico-a-optometrista-39"
+    ],
+    [
+      "emplea:EMP-24224",
+      "emplea",
+      "EMP-24224",
+      "Comercial de productos Nespresso",
+      "DABA",
+      "2026-11-20",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24224/comercial-de-productos-nespresso-6"
+    ],
+    [
+      "emplea:EMP-24223",
+      "emplea",
+      "EMP-24223",
+      "Recepcionista de urgencias",
+      "Hospiten",
+      "2026-11-20",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24223/recepcionista-de-urgencias-8"
+    ],
+    [
+      "emplea:EMP-24222",
+      "emplea",
+      "EMP-24222",
+      "Intérprete con idiomas escandinavos",
+      "Hospiten",
+      "2026-11-20",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24222/interprete-con-idiomas-escandinavos-11"
+    ],
+    [
+      "emplea:EMP-24221",
+      "emplea",
+      "EMP-24221",
+      "Instalador/a de fibra óptica",
+      "DIGI",
+      "2026-11-20",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24221/instalador-a-de-fibra-optica-15"
+    ],
+    [
+      "emplea:EMP-24220",
+      "emplea",
+      "EMP-24220",
+      "Empaquetador/a de plátanos",
+      "Europlátano",
+      "2026-11-20",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24220/empaquetador-a-de-platanos-11"
+    ],
+    [
+      "emplea:EMP-24219",
+      "emplea",
+      "EMP-24219",
+      "Odontólogo/a endodoncista",
+      "Adeslas Dental",
+      "2026-11-20",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24219/odontologo-a-endodoncista-21"
+    ],
+    [
+      "emplea:EMP-24218",
+      "emplea",
+      "EMP-24218",
+      "Acompañante de transporte escolar",
+      "Alsa",
+      "2026-11-20",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24218/acompanante-de-transporte-escolar-5"
+    ],
+    [
+      "emplea:EMP-24217",
+      "emplea",
+      "EMP-24217",
+      "Anfitrión/a",
+      "Vincci Hoteles",
+      "2026-11-20",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24217/anfitrion-a-42"
+    ],
+    [
+      "emplea:EMP-24216",
+      "emplea",
+      "EMP-24216",
+      "Fregador/a",
+      "Iberostar Group",
+      "2026-11-20",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24216/fregador-a-107"
+    ],
+    [
+      "emplea:EMP-24215",
+      "emplea",
+      "EMP-24215",
+      "Técnico/a de mantenimiento",
+      "Iberostar Group",
+      "2026-11-20",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24215/tecnico-a-de-mantenimiento-106"
+    ],
+    [
+      "emplea:EMP-24214",
+      "emplea",
+      "EMP-24214",
+      "Vendedor/a de moda",
+      "Kiabi",
+      "2026-11-20",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24214/vendedor-a-de-moda-6"
+    ],
+    [
+      "emplea:EMP-24213",
+      "emplea",
+      "EMP-24213",
+      "Electromecánico/a",
+      "Opein",
+      "2026-11-20",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24213/electromecanico-a-81"
+    ],
+    [
+      "emplea:EMP-24212",
+      "emplea",
+      "EMP-24212",
+      "Higienista bucodental",
+      "Vitaldent",
+      "2026-11-20",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24212/higienista-bucodental-112"
+    ],
+    [
+      "emplea:EMP-24211",
+      "emplea",
+      "EMP-24211",
+      "Almacenero/a",
+      "Grupo Soledad",
+      "2026-11-20",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24211/almacenero-a-13"
+    ],
+    [
+      "emplea:EMP-24210",
+      "emplea",
+      "EMP-24210",
+      "Ingeniero/a técnico/a de ofertas y gestión de proyectos",
+      "Dobontech",
+      "2026-11-20",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24210/ngeniero-a-tecnico-a-de-ofertas-y-gestion-de-proyectos-energia-solar-movilidad-electrica-y-eficiencia-energetica"
+    ],
+    [
+      "emplea:EMP-24209",
+      "emplea",
+      "EMP-24209",
+      "Director/a de centro",
+      "Santander",
+      "2026-11-19",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24209/director-a-de-centro"
+    ],
+    [
+      "emplea:EMP-24208",
+      "emplea",
+      "EMP-24208",
+      "Agente de viajes",
+      "Halcón Viajes",
+      "2026-11-19",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24208/agente-de-viajes-32"
+    ],
+    [
+      "emplea:EMP-24207",
+      "emplea",
+      "EMP-24207",
+      "Vendedor/a",
+      "Kiwoko",
+      "2026-11-19",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24207/vendedor-a-561"
+    ],
+    [
+      "emplea:EMP-24206",
+      "emplea",
+      "EMP-24206",
+      "Repartidor/a de pizzas",
+      "Telepizza",
+      "2026-11-19",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24206/repartidor-a-de-pizzas-13"
+    ],
+    [
+      "emplea:EMP-24205",
+      "emplea",
+      "EMP-24205",
+      "Auxiliar de sección de alimentación",
+      "Makro",
+      "2026-11-19",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24205/auxiliar-de-seccion-de-alimentacion-2"
+    ],
+    [
+      "emplea:EMP-24204",
+      "emplea",
+      "EMP-24204",
+      "Asesor/a comercial",
+      "Adeslas Dental",
+      "2026-11-19",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24204/asesor-a-comercial-87"
+    ],
+    [
+      "emplea:EMP-24203",
+      "emplea",
+      "EMP-24203",
+      "Cocinero/a",
+      "Barceló Hotel Group",
+      "2026-11-19",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24203/cocinero-a-510"
+    ],
+    [
+      "emplea:EMP-24202",
+      "emplea",
+      "EMP-24202",
+      "Marmitón/a",
+      "Barceló Hotel Group",
+      "2026-11-19",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24202/marmiton-a-42"
+    ],
+    [
+      "emplea:EMP-24201",
+      "emplea",
+      "EMP-24201",
+      "Dependiente/a",
+      "Grupo Número 1",
+      "2026-11-19",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24201/dependiente-a-640"
+    ],
+    [
+      "emplea:EMP-24200",
+      "emplea",
+      "EMP-24200",
+      "Botones",
+      "Iberostar Group",
+      "2026-11-19",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24200/botones-46"
+    ],
+    [
+      "emplea:EMP-24199",
+      "emplea",
+      "EMP-24199",
+      "Oficial de primera frigorista",
+      "Grupo FCC",
+      "2026-11-19",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24199/oficial-de-primera-frigorista"
+    ],
+    [
+      "emplea:EMP-24198",
+      "emplea",
+      "EMP-24198",
+      "Asistente/a de marketing",
+      "Coral Hotels",
+      "2026-11-19",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24198/asistente-a-de-marketing-3"
+    ],
+    [
+      "emplea:EMP-24197",
+      "emplea",
+      "EMP-24197",
+      "Responsable territorial",
+      "Cruz Roja",
+      "2026-11-19",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24197/responsable-territorial"
+    ],
+    [
+      "emplea:EMP-24196",
+      "emplea",
+      "EMP-24196",
+      "Encargado/a de tienda",
+      "Pandora",
+      "2026-11-19",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24196/encargado-a-de-tienda-35"
+    ],
+    [
+      "emplea:EMP-24195",
+      "emplea",
+      "EMP-24195",
+      "Enfermero/a",
+      "Fundación Hospitalarias Tenerife",
+      "2026-11-19",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24195/enfermero-a-236"
+    ],
+    [
+      "emplea:EMP-24194",
+      "emplea",
+      "EMP-24194",
+      "Jefe/a de obra de instalaciones eléctricas y mecánicas",
+      "Veolia",
+      "2026-11-18",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24194/jefe-a-de-obra-de-instalaciones-electricas-y-mecanicas-2"
+    ],
+    [
+      "emplea:EMP-24193",
+      "emplea",
+      "EMP-24193",
+      "Acompañante de transporte escolar",
+      "Alsa",
+      "2026-11-18",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24193/acompanante-de-transporte-escolar-4"
+    ],
+    [
+      "emplea:EMP-24192",
+      "emplea",
+      "EMP-24192",
+      "Asesor/a de atención al alumnado",
+      "TECH",
+      "2026-11-18",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24192/asesor-a-de-atencion-al-alumnado"
+    ],
+    [
+      "emplea:EMP-24191",
+      "emplea",
+      "EMP-24191",
+      "Camarero/a",
+      "Spring Hotels Group",
+      "2026-11-18",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24191/camarero-a-374"
+    ],
+    [
+      "emplea:EMP-24190",
+      "emplea",
+      "EMP-24190",
+      "Responsable de colaboradores/as",
+      "Fund Grube",
+      "2026-11-18",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24190/responsable-de-colaboradores-as"
+    ],
+    [
+      "emplea:EMP-24189",
+      "emplea",
+      "EMP-24189",
+      "Ayudante de camarero/a",
+      "Iberostar Group",
+      "2026-11-18",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24189/ayudante-de-camarero-a-486"
+    ],
+    [
+      "emplea:EMP-24188",
+      "emplea",
+      "EMP-24188",
+      "Técnico/a de cámara de maduración",
+      "Europlátano",
+      "2026-11-18",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24188/tecnico-a-de-camara-de-maduracion"
+    ],
+    [
+      "emplea:EMP-24187",
+      "emplea",
+      "EMP-24187",
+      "Repartidor/a",
+      "Dialprix",
+      "2026-11-18",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24187/repartidor-a-221"
+    ],
+    [
+      "emplea:EMP-24186",
+      "emplea",
+      "EMP-24186",
+      "Oficial de ingeniería de activos industriales",
+      "Mahou San Miguel",
+      "2026-11-18",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24186/oficial-de-ingenieria-de-activos-industriales-2"
+    ],
+    [
+      "emplea:EMP-24185",
+      "emplea",
+      "EMP-24185",
+      "Jefe/a de sector",
+      "Hyatt Hotels",
+      "2026-11-18",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24185/jefe-a-de-sector-65"
+    ],
+    [
+      "emplea:EMP-24184",
+      "emplea",
+      "EMP-24184",
+      "Técnico/a de sonido",
+      "Marcha Go",
+      "2026-11-18",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24184/tecnico-a-de-sonido-7"
+    ],
+    [
+      "emplea:EMP-24183",
+      "emplea",
+      "EMP-24183",
+      "Dependiente/a",
+      "Grupo Número 1",
+      "2026-11-18",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24183/dependiente-a-639"
+    ],
+    [
+      "emplea:EMP-24182",
+      "emplea",
+      "EMP-24182",
+      "Matrón/a",
+      "Hospiten",
+      "2026-11-18",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24182/matron-a-6"
+    ],
+    [
+      "emplea:EMP-24181",
+      "emplea",
+      "EMP-24181",
+      "Técnico/a de contabilidad",
+      "ALDI Supermercados",
+      "2026-11-18",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24181/tecnico-a-de-contabilidad-5"
+    ],
+    [
+      "emplea:EMP-24180",
+      "emplea",
+      "EMP-24180",
+      "Asistente/a de ventas",
+      "Sprinter",
+      "2026-11-18",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24180/asistente-a-de-ventas-159"
+    ],
+    [
+      "emplea:EMP-24179",
+      "emplea",
+      "EMP-24179",
+      "Administrativo/a",
+      "ANAGA Y TENO",
+      "2026-11-18",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24179/administrativat"
+    ],
+    [
+      "emplea:EMP-24178",
+      "emplea",
+      "EMP-24178",
+      "Administrativo/a (grado derecho)",
+      "PROMOCIONES TIGOT, S.L.",
+      "2026-11-18",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24178/administrativat-con-grado-de-derecho-5"
+    ],
+    [
+      "emplea:EMP-24177",
+      "emplea",
+      "EMP-24177",
+      "Oficial técnico/a del grupo C (Electricidad)",
+      "ITER - Instituto Tecnológico y de Energías Renovables",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24177/oficial-tecnico-a-del-grupo-c-electricidad"
+    ],
+    [
+      "emplea:EMP-24176",
+      "emplea",
+      "EMP-24176",
+      "Manicurista",
+      "Delonix Beauty Studio",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24176/manicurista-24"
+    ],
+    [
+      "emplea:EMP-24175",
+      "emplea",
+      "EMP-24175",
+      "Vendedor/a deportista",
+      "Decathlon",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24175/vendedor-a-deportista-14"
+    ],
+    [
+      "emplea:EMP-24174",
+      "emplea",
+      "EMP-24174",
+      "Encargado/a de tienda",
+      "C&A",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24174/encargado-a-de-tienda-34"
+    ],
+    [
+      "emplea:EMP-24173",
+      "emplea",
+      "EMP-24173",
+      "Comercial regional de pasaje",
+      "Fred Olsen Express",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24173/comercial-regional-de-pasaje"
+    ],
+    [
+      "emplea:EMP-24172",
+      "emplea",
+      "EMP-24172",
+      "Expendedor/a de gasolinera",
+      "Plenergy",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24172/expendedor-a-de-gasolinera-27"
+    ],
+    [
+      "emplea:EMP-24171",
+      "emplea",
+      "EMP-24171",
+      "Técnico/a reparador/a de telefonía móvil",
+      "Worten",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24171/tecnico-a-reparador-a-de-telefonia-movil"
+    ],
+    [
+      "emplea:EMP-24170",
+      "emplea",
+      "EMP-24170",
+      "Cajero/a reponedor/a",
+      "Lidl",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24170/cajero-a-reponedor-a-174"
+    ],
+    [
+      "emplea:EMP-24169",
+      "emplea",
+      "EMP-24169",
+      "Cocinero/a",
+      "Beach Mate Resorts",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24169/cocinero-a-509"
+    ],
+    [
+      "emplea:EMP-24168",
+      "emplea",
+      "EMP-24168",
+      "Limpiador/a (con certificado de discapacidad)",
+      "Grupo SIFU",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24168/limpiador-a-con-certificado-de-discapacidad-8"
+    ],
+    [
+      "emplea:EMP-24167",
+      "emplea",
+      "EMP-24167",
+      "Administrativo/a del tráfico",
+      "GLS Group",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24167/administrativo-a-del-trafico"
+    ],
+    [
+      "emplea:EMP-24166",
+      "emplea",
+      "EMP-24166",
+      "Técnico/a de producción PCI",
+      "Prosegur",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24166/tecnico-a-de-produccion-pci"
+    ],
+    [
+      "emplea:EMP-24165",
+      "emplea",
+      "EMP-24165",
+      "Repartidor/a",
+      "Transgourmet GM Cash",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24165/repartidor-a-220"
+    ],
+    [
+      "emplea:EMP-24164",
+      "emplea",
+      "EMP-24164",
+      "Técnico/a de mantenimiento",
+      "Quirónsalud",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24164/tecnico-a-de-mantenimiento-105"
+    ],
+    [
+      "emplea:EMP-24163",
+      "emplea",
+      "EMP-24163",
+      "Técnico/a auxiliar en farmacia",
+      "Quirónsalud",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24163/tecnico-a-auxiliar-en-farmacia-2"
+    ],
+    [
+      "emplea:EMP-24162",
+      "emplea",
+      "EMP-24162",
+      "Dependiente/a",
+      "Druni",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24162/dependiente-a-641"
+    ],
+    [
+      "emplea:EMP-24158",
+      "emplea",
+      "EMP-24158",
+      "Personal sociosanitario de ayuda a domicilio (zona metropolitana)",
+      "EIS AILA DEPENDENCIA",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24158/personal-sociosanitario-de-ayuda-a-domicilio-zona-metropolitana"
+    ],
+    [
+      "emplea:EMP-24159",
+      "emplea",
+      "EMP-24159",
+      "Personal sociosanitario de ayuda a domicilio (zona norte)",
+      "EIS AILA DEPENDENCIA",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24159/personal-sociosanitario-de-ayuda-a-domicilio-zona-norte"
+    ],
+    [
+      "emplea:EMP-24157",
+      "emplea",
+      "EMP-24157",
+      "Ayudante de cocina",
+      "Meliá Hotels International",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24157/ayudante-de-cocina-518"
+    ],
+    [
+      "emplea:EMP-24156",
+      "emplea",
+      "EMP-24156",
+      "Cocinero/a",
+      "Meliá Hotels International",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24156/cocinero-a-508"
+    ],
+    [
+      "emplea:EMP-24155",
+      "emplea",
+      "EMP-24155",
+      "Alumno/a en prácticas de atención al cliente",
+      "Meliá Hotels International",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24155/alumno-a-en-practicas-de-guest-experience"
+    ],
+    [
+      "emplea:EMP-24154",
+      "emplea",
+      "EMP-24154",
+      "Controlador/a de negocio",
+      "Meliá Hotels International",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24154/controller-de-negocio"
+    ],
+    [
+      "emplea:EMP-24153",
+      "emplea",
+      "EMP-24153",
+      "Subdirector/a de alimentos y bebidas",
+      "Meliá Hotels International",
+      "2026-11-17",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24153/subdirector-a-de-alimentos-y-bebidas"
+    ],
+    [
+      "emplea:EMP-24152",
+      "emplea",
+      "EMP-24152",
+      "Dependiente/a",
+      "Ale-Hop",
+      "2026-11-16",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24152/dependiente-a-638"
+    ],
+    [
+      "emplea:EMP-24151",
+      "emplea",
+      "EMP-24151",
+      "Almacenero/a",
+      "Sacyr Concesiones",
+      "2026-11-16",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24151/almacenero-a-12"
+    ],
+    [
+      "emplea:EMP-24150",
+      "emplea",
+      "EMP-24150",
+      "Neuropsicólogo/a",
+      "Fundación Hospitalarias Tenerife",
+      "2026-11-16",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24150/neuropsicologo-a-9"
+    ],
+    [
+      "emplea:EMP-24149",
+      "emplea",
+      "EMP-24149",
+      "Vigilante de seguridad",
+      "Securitas",
+      "2026-11-16",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24149/vigilante-de-seguridad-90"
+    ],
+    [
+      "emplea:EMP-24148",
+      "emplea",
+      "EMP-24148",
+      "Ayudante de cocina",
+      "Dreamplace Hotels & Resorts",
+      "2026-11-16",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24148/ayudante-de-cocina-517"
+    ],
+    [
+      "emplea:EMP-24147",
+      "emplea",
+      "EMP-24147",
+      "Comercial de automoción",
+      "Datacol",
+      "2026-11-16",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24147/comercial-de-automocion-3"
+    ],
+    [
+      "emplea:EMP-24146",
+      "emplea",
+      "EMP-24146",
+      "Vendedor/a",
+      "Grupo Número 1",
+      "2026-11-16",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24146/vendedor-a-560"
+    ],
+    [
+      "emplea:EMP-24145",
+      "emplea",
+      "EMP-24145",
+      "Técnico/a de rayos",
+      "Hospiten",
+      "2026-11-16",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24145/tecnico-a-de-rayos-4"
+    ],
+    [
+      "emplea:EMP-24144",
+      "emplea",
+      "EMP-24144",
+      "Jefe/a de taller",
+      "Midas",
+      "2026-11-16",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24144/jefe-a-de-taller-3"
+    ],
+    [
+      "emplea:EMP-24143",
+      "emplea",
+      "EMP-24143",
+      "Administrativo/a de contabilidad",
+      "DISA",
+      "2026-11-16",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24143/administrativo-a-de-contabilidad-10"
+    ],
+    [
+      "emplea:EMP-24142",
+      "emplea",
+      "EMP-24142",
+      "Técnico/a de control financiero y activos fijos",
+      "DISA",
+      "2026-11-16",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24142/tecnico-a-de-control-financiero-y-activos-fijos-2"
+    ],
+    [
+      "emplea:EMP-24141",
+      "emplea",
+      "EMP-24141",
+      "Asistente/a de ventas",
+      "JD Sports",
+      "2026-11-16",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24141/asistente-a-de-ventas-158"
+    ],
+    [
+      "emplea:EMP-24140",
+      "emplea",
+      "EMP-24140",
+      "Doctor/a general",
+      "Vitaldent",
+      "2026-11-16",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24140/doctor-a-general"
+    ],
+    [
+      "emplea:EMP-24139",
+      "emplea",
+      "EMP-24139",
+      "Recepcionista",
+      "Hotel Tigaiga",
+      "2026-11-16",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24139/recepcionista-312"
+    ],
+    [
+      "emplea:EMP-24138",
+      "emplea",
+      "EMP-24138",
+      "Mozo/a de almacén",
+      "Aquaservice",
+      "2026-11-16",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24138/mozo-a-de-almacen-127"
+    ],
+    [
+      "emplea:EMP-24137",
+      "emplea",
+      "EMP-24137",
+      "Subgobernante/a",
+      "LUXURY TENERIFE HOTELS",
+      "2026-11-16",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24137/subgobernante-a-68"
+    ],
+    [
+      "emplea:EMP-24136",
+      "emplea",
+      "EMP-24136",
+      "Cocinero/a",
+      "LUXURY TENERIFE HOTELS",
+      "2026-11-16",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24136/cocinero-a-507"
+    ],
+    [
+      "emplea:EMP-24118",
+      "emplea",
+      "EMP-24118",
+      "Cuidador/a de transporte escolar",
+      "Sierra y González, S.A.",
+      "2026-11-13",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24118/cuidador-a-transporte-escolar-zona-guia-de-isora"
+    ],
+    [
+      "emplea:EMP-24134",
+      "emplea",
+      "EMP-24134",
+      "Agente de empleo y desarrollo local",
+      "Ayuntamiento de Los Realejos",
+      "2026-11-13",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24134/agente-de-empleo-y-desarrollo-local"
+    ],
+    [
+      "emplea:EMP-24113",
+      "emplea",
+      "EMP-24113",
+      "Auxiliar administrativo/a de gestión de servicios e incidencias",
+      "ASERVYS SERVICIOS INTEGRALES S.L.U.",
+      "2026-11-12",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24113/aux-administrativo-gestion-de-sservicios-e-incidencias"
+    ],
+    [
+      "emplea:EMP-24073",
+      "emplea",
+      "EMP-24073",
+      "Ayudante de camarero/a",
+      "REGENCY RESORTS",
+      "2026-11-10",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24073/ayte-camarero-a-2"
+    ],
+    [
+      "emplea:EMP-24053",
+      "emplea",
+      "EMP-24053",
+      "Oficial de embarque y asistente/a de ventas",
+      "PARADISE MARITIME SERVICES",
+      "2026-11-09",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24053/boarding-officer"
+    ],
+    [
+      "emplea:EMP-24052",
+      "emplea",
+      "EMP-24052",
+      "Técnico/a coordinador/a de planes sectoriales y proyectos empresariales",
+      "PROEXCA",
+      "2026-11-09",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24052/tecnico-a-coordinador-a-de-planes-sectoriales-y-proyectos-empresariales"
+    ],
+    [
+      "emplea:EMP-24051",
+      "emplea",
+      "EMP-24051",
+      "Técnico/a de comunicación corporativa y coordinación de eventos",
+      "PROEXCA",
+      "2026-11-09",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24051/tecnico-a-de-comunicacion-corporativa-y-coordinacion-de-eventos"
+    ],
+    [
+      "emplea:EMP-24050",
+      "emplea",
+      "EMP-24050",
+      "Agente de reservas",
+      "HOME2BOOK VACATION RENTALS S.L",
+      "2026-11-06",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/24050/agente-de-reservas-41"
+    ],
+    [
+      "emplea:EMP-23996",
+      "emplea",
+      "EMP-23996",
+      "Administrativo/a de facturación",
+      "Sierra y González, S.A.",
+      "2026-11-04",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/23996/administrativo-a-facturacion-4"
+    ],
+    [
+      "emplea:EMP-23910",
+      "emplea",
+      "EMP-23910",
+      "Soldador/a",
+      "ESTRUCTURAS METALICAS MALACAY",
+      "2026-10-28",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/23910/soldador"
+    ],
+    [
+      "emplea:EMP-23909",
+      "emplea",
+      "EMP-23909",
+      "Cerrajero/a",
+      "ESTRUCTURAS METALICAS MALACAY",
+      "2026-10-28",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/23909/cerrajero-2"
+    ],
+    [
+      "emplea:EMP-23851",
+      "emplea",
+      "EMP-23851",
+      "Coordinador/a del departamento de obras",
+      "Alexandre Hotels",
+      "2026-10-24",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/23851/ingeniero-industrial"
+    ],
+    [
+      "emplea:EMP-23722",
+      "emplea",
+      "EMP-23722",
+      "Peón/a de empaquetado",
+      "Fincas Bethenalva SL",
+      "2026-10-24",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/23722/peon-a-de-empaquetado"
+    ],
+    [
+      "emplea:EMP-23704",
+      "emplea",
+      "EMP-23704",
+      "Agente de viajes",
+      "CESETUR VIJAES, SLU",
+      "2026-10-24",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/23704/oferta-de-agente-de-viajes"
+    ],
+    [
+      "emplea:EMP-23702",
+      "emplea",
+      "EMP-23702",
+      "Telefonista",
+      "ORVECAME TENERIFE",
+      "2026-10-24",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/23702/telefonista-crm"
+    ],
+    [
+      "emplea:EMP-23668",
+      "emplea",
+      "EMP-23668",
+      "Peón/a agrícola",
+      "Fincas Bethengara SL",
+      "2026-10-24",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/23668/peon-a-agricola-en-guia-de-isora"
+    ],
+    [
+      "emplea:EMP-23686",
+      "emplea",
+      "EMP-23686",
+      "Peón/a agrícola",
+      "Fincas Bethengara SL",
+      "2026-10-24",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/23686/peon-a-agricola-en-granadilla"
+    ],
+    [
+      "emplea:EMP-23527",
+      "emplea",
+      "EMP-23527",
+      "Conductor/a transportista de mercancías",
+      "INTESA SERVICIOS LOGISTICOS SLU",
+      "2026-10-24",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/23527/conductor-tipo-c-transportista"
+    ],
+    [
+      "emplea:EMP-23526",
+      "emplea",
+      "EMP-23526",
+      "Limpiador/a y preparador/a de vehículos",
+      "ORVECAME TENERIFE",
+      "2026-10-24",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/23526/limpieza-y-preparacion-de-vehiculos"
+    ],
+    [
+      "emplea:EMP-23408",
+      "emplea",
+      "EMP-23408",
+      "Técnico/a de recursos humanos",
+      "Wisconsin Atlas SL",
+      "2026-09-24",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/23408/tecnico-a-de-recursos-humanos-38"
+    ],
+    [
+      "emplea:EMP-23263",
+      "emplea",
+      "EMP-23263",
+      "Pintor/a de vehículos",
+      "Automotor Canarias",
+      "2026-09-24",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/23263/pintor-a-de-vehiculos-5"
+    ],
+    [
+      "emplea:EMP-23262",
+      "emplea",
+      "EMP-23262",
+      "Chapista de vehículos",
+      "Automotor Canarias",
+      "2026-09-24",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/23262/chapista-de-vehiculos"
+    ],
+    [
+      "emplea:EMP-23210",
+      "emplea",
+      "EMP-23210",
+      "Técnico/a de contabilidad",
+      "HOTEL BAHIA DE ÁVALOS, S.A.",
+      "2026-09-24",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/23210/tecnico-de-contabilidad"
+    ],
+    [
+      "emplea:EMP-23211",
+      "emplea",
+      "EMP-23211",
+      "Cocinero/a",
+      "HOTEL BAHIA DE ÁVALOS, S.A.",
+      "2026-09-24",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/23211/cocinero-a-481"
+    ],
+    [
+      "emplea:EMP-23187",
+      "emplea",
+      "EMP-23187",
+      "Monitor/a deportivo/a",
+      "EBONE Servicios Educativos y Deportivos S.L.",
+      "2026-09-24",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/23187/monitor-a-deportivo-a-12"
+    ],
+    [
+      "emplea:EMP-23186",
+      "emplea",
+      "EMP-23186",
+      "Recepcionista de concesionario (con certificado de discapacidad)",
+      "ORVECAME",
+      "2026-09-24",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/23186/recepcionista-concesionario-certificado-discapacidad"
+    ],
+    [
+      "emplea:EMP-23092",
+      "emplea",
+      "EMP-23092",
+      "Recepcionista de hospital",
+      "Hospiten",
+      "2026-08-25",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/23092/recepcionista-de-hospital-5"
+    ],
+    [
+      "emplea:EMP-23030",
+      "emplea",
+      "EMP-23030",
+      "Protésico/a dental CAD/CAM",
+      "Grupo Ortodoncia Digital",
+      "2026-08-25",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/23030/protesico-a-dental-cad-cam-laboratorio-digital"
+    ],
+    [
+      "emplea:EMP-22732",
+      "emplea",
+      "EMP-22732",
+      "Camarero/a de pisos",
+      "IGS INGENIEROS S.L.",
+      "2026-07-26",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/22732/camareros-as-de-pisos-9"
+    ],
+    [
+      "emplea:EMP-22651",
+      "emplea",
+      "EMP-22651",
+      "Coordinador/a de experiencia del huésped",
+      "Gran Meliá Palacio de Isora",
+      "2026-07-26",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/22651/coordinador-a-de-experiencia-del-huesped-2"
+    ],
+    [
+      "emplea:EMP-22139",
+      "emplea",
+      "EMP-22139",
+      "Recepcionista",
+      "TuBillete.com",
+      "2026-06-26",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/22139/recepcionista-f"
+    ],
+    [
+      "emplea:EMP-22125",
+      "emplea",
+      "EMP-22125",
+      "Técnico/a de compras",
+      "LOS OLIVOS BEACH RESORT",
+      "2026-06-26",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/22125/tecnico-de-compras"
+    ],
+    [
+      "emplea:EMP-22123",
+      "emplea",
+      "EMP-22123",
+      "Socorrista",
+      "LOS OLIVOS BEACH RESORT",
+      "2026-06-26",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/22123/socorrista-22"
+    ],
+    [
+      "emplea:EMP-22124",
+      "emplea",
+      "EMP-22124",
+      "Cocinero/a",
+      "LOS OLIVOS BEACH RESORT",
+      "2026-06-26",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/22124/cocinero-9"
+    ],
+    [
+      "emplea:EMP-21693",
+      "emplea",
+      "EMP-21693",
+      "Cocinero/a",
+      "Barceló Hotel Group",
+      "2026-04-27",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/21693/cocinero-a-459"
+    ],
+    [
+      "emplea:EMP-21209",
+      "emplea",
+      "EMP-21209",
+      "Técnico/a superior de PRL",
+      "Veolia",
+      "2026-03-28",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/21209/tecnico-a-superior-de-prl-6"
+    ],
+    [
+      "emplea:EMP-20867",
+      "emplea",
+      "EMP-20867",
+      "Electromecánico/a",
+      "Domingo Alonso Group",
+      "2026-02-26",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/20867/electromecanico-a-62"
+    ],
+    [
+      "emplea:EMP-20279",
+      "emplea",
+      "EMP-20279",
+      "Asesor/a académico/a comercial",
+      "TECH",
+      "2025-12-28",
+      "2026-11-23",
+      "https://cabildoemplea.es/anuncio/20279/asesor-a-academico-a-comercial-17"
+    ],
+    [
+      "remotive:REM-2091137",
+      "remotive",
+      "REM-2091137",
+      "Senior Data Engineer",
+      "Lemon.io",
+      "2026-11-11",
+      "2026-11-23",
+      "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137"
+    ],
+    [
+      "remotive:REM-2091136",
+      "remotive",
+      "REM-2091136",
+      "Senior React Full-stack Developer",
+      "Lemon.io",
+      "2026-11-10",
+      "2026-11-23",
+      "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136"
+    ],
+    [
+      "remotive:REM-2091045",
+      "remotive",
+      "REM-2091045",
+      "Tier III Service Desk Engineer",
+      "Unio Digital",
+      "2026-11-07",
+      "2026-11-23",
+      "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045"
+    ],
+    [
+      "remotive:REM-2091165",
+      "remotive",
+      "REM-2091165",
+      "Full-Stack Developer",
+      "Fluence International, Inc.",
+      "2026-10-29",
+      "2026-11-23",
+      "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165"
+    ],
+    [
+      "remotive:REM-2091135",
+      "remotive",
+      "REM-2091135",
+      "Senior Back-end Developerusa",
+      "Lemon.io",
+      "2026-10-27",
+      "2026-11-23",
+      "https://remotive.com/remote-jobs/software-development/senior-back-end-developerusa-2091135"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/toptal-cryptography-specialist-for-ai-lab",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/toptal-cryptography-specialist-for-ai-lab",
+      "Cryptography Specialist for AI lab",
+      "Toptal",
+      "2026-11-05",
+      "2026-11-23",
+      "https://weworkremotely.com/remote-jobs/toptal-cryptography-specialist-for-ai-lab"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience",
+      "Senior Full-Stack Web Developer (.NET/C#/MongoDB/Angular/Redux) – AI-First, with GDPR Experience",
+      "Secure Privacy",
+      "2026-11-05",
+      "2026-11-23",
+      "https://weworkremotely.com/remote-jobs/secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/toptal-ml-inference-engineer-terminal-bench-task-designer",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/toptal-ml-inference-engineer-terminal-bench-task-designer",
+      "ML Inference Engineer – Terminal-Bench Task Designer",
+      "Toptal",
+      "2026-11-04",
+      "2026-11-23",
+      "https://weworkremotely.com/remote-jobs/toptal-ml-inference-engineer-terminal-bench-task-designer"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect",
+      "Senior Independent AI Engineer / Architect",
+      "A.Team",
+      "2024-06-16",
+      "2026-11-23",
+      "https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr",
+      "Senior Independent Software Developer ($90-$170/hr)",
+      "A.Team",
+      "2024-06-16",
+      "2026-11-23",
+      "https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1",
+      "FULL TIME: Software Engineer Position - React and Rest",
+      "Yooli",
+      "2026-08-05",
+      "2026-11-23",
+      "https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/welcomehome-software-senior-software-engineer",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/welcomehome-software-senior-software-engineer",
+      "Senior Software Engineer",
+      "WelcomeHome Software",
+      "2026-11-02",
+      "2026-11-23",
+      "https://weworkremotely.com/remote-jobs/welcomehome-software-senior-software-engineer"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/knock-lending-manager-front-end-remote",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/knock-lending-manager-front-end-remote",
+      "Lending Manager (Front End) - Remote",
+      "Knock",
+      "2026-11-01",
+      "2026-11-23",
+      "https://weworkremotely.com/remote-jobs/knock-lending-manager-front-end-remote"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-product-management-growth",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-product-management-growth",
+      "Principal Product Management, Growth",
+      "ZoomInfo Technologies LLC",
+      "2026-11-01",
+      "2026-11-23",
+      "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-product-management-growth"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/oportun-senior-ml-engineer-r14284",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/oportun-senior-ml-engineer-r14284",
+      "Senior ML Engineer (R14284)",
+      "Oportun",
+      "2026-11-01",
+      "2026-11-23",
+      "https://weworkremotely.com/remote-jobs/oportun-senior-ml-engineer-r14284"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/dropbox-backend-product-software-engineer-1",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/dropbox-backend-product-software-engineer-1",
+      "Backend Product Software Engineer",
+      "Dropbox",
+      "2026-10-31",
+      "2026-11-23",
+      "https://weworkremotely.com/remote-jobs/dropbox-backend-product-software-engineer-1"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-knowledge-graph",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-knowledge-graph",
+      "Backend Engineer, Knowledge Graph",
+      "GitLab",
+      "2026-10-31",
+      "2026-11-23",
+      "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-knowledge-graph"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/jumio-principal-enterprise-architect",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/jumio-principal-enterprise-architect",
+      "Principal Enterprise Architect",
+      "Jumio",
+      "2026-10-30",
+      "2026-11-23",
+      "https://weworkremotely.com/remote-jobs/jumio-principal-enterprise-architect"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3",
+      "Senior Shopify Developer (Remote + Flexible)",
+      "Storetasker",
+      "2024-05-13",
+      "2026-11-23",
+      "https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/salesloft-hr-enablement-lead",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/salesloft-hr-enablement-lead",
+      "HR Enablement Lead",
+      "Salesloft",
+      "2026-10-29",
+      "2026-11-23",
+      "https://weworkremotely.com/remote-jobs/salesloft-hr-enablement-lead"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/legion-senior-integration-engineer",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/legion-senior-integration-engineer",
+      "Senior Integration Engineer",
+      "Legion",
+      "2026-10-29",
+      "2026-11-23",
+      "https://weworkremotely.com/remote-jobs/legion-senior-integration-engineer"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/simpletiger-web-developer-wordpress-hubspot-u-s-based-remote-contractor",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/simpletiger-web-developer-wordpress-hubspot-u-s-based-remote-contractor",
+      "Web Developer: WordPress & HubSpot (U.S. Based, Remote Contractor)",
+      "SimpleTiger",
+      "2026-10-28",
+      "2026-11-23",
+      "https://weworkremotely.com/remote-jobs/simpletiger-web-developer-wordpress-hubspot-u-s-based-remote-contractor"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/coinbase-broker-dealer-operations-associate",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/coinbase-broker-dealer-operations-associate",
+      "Broker Dealer Operations, Associate",
+      "Coinbase",
+      "2026-10-27",
+      "2026-11-23",
+      "https://weworkremotely.com/remote-jobs/coinbase-broker-dealer-operations-associate"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/coinbase-associate-manager-internal-audit",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/coinbase-associate-manager-internal-audit",
+      "Associate Manager, Internal Audit",
+      "Coinbase",
+      "2026-10-27",
+      "2026-11-23",
+      "https://weworkremotely.com/remote-jobs/coinbase-associate-manager-internal-audit"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads",
+      "Frontend Engineer, Ads",
+      "Reddit",
+      "2026-10-26",
+      "2026-11-23",
+      "https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/planetscale-software-engineer-planetscale-postgres",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/planetscale-software-engineer-planetscale-postgres",
+      "Software Engineer - PlanetScale Postgres",
+      "PlanetScale",
+      "2026-10-25",
+      "2026-11-23",
+      "https://weworkremotely.com/remote-jobs/planetscale-software-engineer-planetscale-postgres"
+    ],
+    [
+      "boe:BOE-A-2026-18113",
+      "boe",
+      "BOE-A-2026-18113",
+      "Resolución de 14 de agosto de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo en la Dirección General de la Policía.",
+      "Ministerio del Interior",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18113"
+    ],
+    [
+      "boe:BOE-A-2026-18114",
+      "boe",
+      "BOE-A-2026-18114",
+      "Resolución de 21 de agosto de 2026, de la Dirección General de Personal, de la Consejería de Educación, Formación Profesional, Actividad Física y Deportes, por la que se publica la convocatoria del procedimiento selectivo excepcional de estabilización, por el sistema de concurso, para el ingreso en los Cuerpos de Catedráticos de Música y Artes Escénicas y de Profesores de Música y Artes Escénicas, y se convoca plaza de la especialidad de Escena Lírica.",
+      "Comunidad Autónoma de Canarias",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18114"
+    ],
+    [
+      "boe:BOE-A-2026-18115",
+      "boe",
+      "BOE-A-2026-18115",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Majadahonda (Madrid), referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+      "Administración Local",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18115"
+    ],
+    [
+      "boe:BOE-A-2026-18116",
+      "boe",
+      "BOE-A-2026-18116",
+      "Resolución de 18 de agosto de 2026, del Consorcio de Prevención y Extinción de Incendios en la Provincia de Badajoz, de la Diputación de Badajoz (Badajoz), referente a la convocatoria para proveer puestos de trabajo por el sistema de concurso.",
+      "Administración Local",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18116"
+    ],
+    [
+      "boe:BOE-A-2026-18117",
+      "boe",
+      "BOE-A-2026-18117",
+      "Resolución de 27 de julio de 2026, del Ayuntamiento de Móstoles (Madrid), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18117"
+    ],
+    [
+      "boe:BOE-A-2026-18118",
+      "boe",
+      "BOE-A-2026-18118",
+      "Resolución de 14 de agosto de 2026, del Ayuntamiento de Llíria (Valencia/València), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18118"
+    ],
+    [
+      "boe:BOE-A-2026-18119",
+      "boe",
+      "BOE-A-2026-18119",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Pallejà (Barcelona), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18119"
+    ],
+    [
+      "boe:BOE-A-2026-18120",
+      "boe",
+      "BOE-A-2026-18120",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Sant Joan les Fonts (Girona), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18120"
+    ],
+    [
+      "boe:BOE-A-2026-18121",
+      "boe",
+      "BOE-A-2026-18121",
+      "Resolución de 18 de agosto de 2026, del Ayuntamiento de Talayuelas (Cuenca), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18121"
+    ],
+    [
+      "boe:BOE-A-2026-18122",
+      "boe",
+      "BOE-A-2026-18122",
+      "Resolución de 18 de agosto de 2026, del Ayuntamiento de L'Eliana (Valencia/València), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18122"
+    ],
+    [
+      "boe:BOE-A-2026-18123",
+      "boe",
+      "BOE-A-2026-18123",
+      "Resolución de 18 de agosto de 2026, del Ayuntamiento de El Espinar (Segovia), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18123"
+    ],
+    [
+      "boe:BOE-A-2026-18124",
+      "boe",
+      "BOE-A-2026-18124",
+      "Resolución de 18 de agosto de 2026, del Ayuntamiento de Xàbia/Jávea (Alicante/Alacant), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18124"
+    ],
+    [
+      "boe:BOE-A-2026-18125",
+      "boe",
+      "BOE-A-2026-18125",
+      "Resolución de 18 de agosto de 2026, del Ayuntamiento de El Pla de Santa Maria (Tarragona), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18125"
+    ],
+    [
+      "boe:BOE-A-2026-18126",
+      "boe",
+      "BOE-A-2026-18126",
+      "Resolución de 18 de agosto de 2026, del Ayuntamiento de Molvízar (Granada), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18126"
+    ],
+    [
+      "boe:BOE-A-2026-18127",
+      "boe",
+      "BOE-A-2026-18127",
+      "Resolución de 18 de agosto de 2026, del Ayuntamiento de Manacor (Illes Balears), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18127"
+    ],
+    [
+      "boe:BOE-A-2026-18128",
+      "boe",
+      "BOE-A-2026-18128",
+      "Resolución de 18 de agosto de 2026, de la Diputación Provincial de Granada, referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18128"
+    ],
+    [
+      "boe:BOE-A-2026-18129",
+      "boe",
+      "BOE-A-2026-18129",
+      "Resolución de 18 de agosto de 2026, de la Mancomunidad Ría de Arousa Zona Norte (A Coruña), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18129"
+    ],
+    [
+      "boe:BOE-A-2026-18130",
+      "boe",
+      "BOE-A-2026-18130",
+      "Resolución de 18 de agosto de 2026, del Ayuntamiento de Fuente de Cantos (Badajoz), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18130"
+    ],
+    [
+      "boe:BOE-A-2026-18131",
+      "boe",
+      "BOE-A-2026-18131",
+      "Resolución de 18 de agosto de 2026, del Ayuntamiento de Colmenarejo (Madrid), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18131"
+    ],
+    [
+      "boe:BOE-A-2026-18132",
+      "boe",
+      "BOE-A-2026-18132",
+      "Resolución de 30 de julio de 2026, de la Universidad Complutense de Madrid, por la que se convoca concurso de acceso a plaza de cuerpos docentes universitarios.",
+      "Universidades",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18132"
+    ],
+    [
+      "boe:BOE-A-2026-18133",
+      "boe",
+      "BOE-A-2026-18133",
+      "Resolución de 30 de julio de 2026, de la Universidad Complutense de Madrid, por la que se convoca concurso de acceso a plaza de cuerpos docentes universitarios.",
+      "Universidades",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18133"
+    ],
+    [
+      "boe:BOE-A-2026-18134",
+      "boe",
+      "BOE-A-2026-18134",
+      "Resolución de 30 de julio de 2026, de la Universidad Complutense de Madrid, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "Universidades",
+      "2026-08-25",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18134"
+    ],
+    [
+      "boc:BOC-A-2026-170-3059",
+      "boc",
+      "BOC-A-2026-170-3059",
+      "ORDEN de 10 de agosto de 2026, por la que se resuelve la convocatoria para la provisión, por el procedimiento de libre designación, del puesto de trabajo n.º 27125, denominado Puesto Singularizado, adscrito a la Intervención General, efectuada por Resolución de 12 de mayo de 2026, de la Secretaría General Técnica de esta Consejería.",
+      "Consejería de Hacienda y Relaciones con la Unión Europea",
+      "2026-08-25",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/170/3059.html"
+    ],
+    [
+      "boc:BOC-A-2026-170-3060",
+      "boc",
+      "BOC-A-2026-170-3060",
+      "Dirección General de la Función Pública.- Resolución de 12 de agosto de 2026, por la que se nombra personal funcionario de carrera a las personas aspirantes seleccionadas en las pruebas selectivas para ingresar, por el sistema general de acceso libre, en el Cuerpo Superior Facultativo, Escala de Titulaciones Sanitarias, Especialidad de Farmacia Asistencial (Grupo A, Subgrupo A1), de la Administración Pública de la Comunidad Autónoma de Canarias, convocadas por Resolución de 29 de noviembre de 2023, y se les adjudica puesto de trabajo.",
+      "Consejería de Presidencia, Administraciones Públicas, Justicia y Seguridad",
+      "2026-08-25",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/170/3060.html"
+    ],
+    [
+      "boc:BOC-A-2026-170-3061",
+      "boc",
+      "BOC-A-2026-170-3061",
+      "Secretaría General Técnica.- Resolución de 7 de agosto de 2026, por la que se ordena la publicación del Convenio Específico al Convenio Marco de Cooperación para el desarrollo de actuaciones conjuntas en materia de juventud, suscrito el 17 de diciembre de 2024, entre la Consejería de Bienestar Social, Igualdad, Juventud, Infancia y Familias, la Universidad de La Laguna y la Fundación General de la Universidad de La Laguna para la realización del proyecto “Territorios Libres de Violencia: Construcción Comunitaria de Espacios Violeta”.",
+      "Consejería de Bienestar Social, Igualdad, Juventud, Infancia y Familias",
+      "2026-08-25",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/170/3061.html"
+    ],
+    [
+      "boc:BOC-A-2026-170-3062",
+      "boc",
+      "BOC-A-2026-170-3062",
+      "Secretaría General Técnica.- Resolución de 7 de agosto de 2026, por la que se ordena la publicación del Convenio Específico al Convenio Marco de Cooperación para el desarrollo de actuaciones conjuntas en materia de juventud, suscrito el 17 de diciembre de 2024, entre la Consejería de Bienestar Social, Igualdad, Juventud, Infancia y Familias, la Universidad de La Laguna y la Fundación General de la Universidad de La Laguna para la realización del proyecto “Brújula: herramientas para una planificación de políticas y actuaciones de prevención de la violencia contra las mujeres en los espacios universitarios”.",
+      "Consejería de Bienestar Social, Igualdad, Juventud, Infancia y Familias",
+      "2026-08-25",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/170/3062.html"
+    ],
+    [
+      "boc:BOC-A-2026-170-3063",
+      "boc",
+      "BOC-A-2026-170-3063",
+      "Dirección General de Dependencia.- Resolución de 11 de agosto de 2026, por la que se aprueba la Carta de Servicios de esta Dirección General.",
+      "Consejería de Bienestar Social, Igualdad, Juventud, Infancia y Familias",
+      "2026-08-25",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/170/3063.html"
+    ],
+    [
+      "boc:BOC-A-2026-170-3064",
+      "boc",
+      "BOC-A-2026-170-3064",
+      "Instituto Canario de Igualdad.- Resolución de 13 de agosto de 2026, de la Directora, por la que se requiere la subsanación de solicitudes presentadas a la convocatoria de subvenciones, en régimen de concurrencia competitiva, destinadas a fomentar el asociacionismo y promover la participación social de las mujeres en Canarias para el año 2026.",
+      "Consejería de Bienestar Social, Igualdad, Juventud, Infancia y Familias",
+      "2026-08-25",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/170/3064.html"
+    ],
+    [
+      "boc:BOC-A-2026-170-3065",
+      "boc",
+      "BOC-A-2026-170-3065",
+      "Secretaría General Técnica.- Anuncio por el que se hace pública la Resolución de 12 de agosto de 2026, que hace pública la relación de subvenciones concedidas por este Departamento, sin promover la concurrencia, durante el segundo trimestre de 2026.",
+      "Consejería de Educación, Formación Profesional, Actividad Física y Deportes",
+      "2026-08-25",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/170/3065.html"
+    ],
+    [
+      "boc:BOC-A-2026-170-3066",
+      "boc",
+      "BOC-A-2026-170-3066",
+      "ANUNCIO de 12 de agosto de 2026, relativo a la modificación parcial de las bases específicas de la convocatoria pública para la provisión definitiva, por el turno de acceso libre, de cuatro plazas de Limpiador/a, grupo profesional AP, del personal laboral de este Ayuntamiento.",
+      "Ayuntamiento de Arucas (Gran Canaria)",
+      "2026-08-25",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/170/3066.html"
+    ],
+    [
+      "boc:BOC-A-2026-170-3067",
+      "boc",
+      "BOC-A-2026-170-3067",
+      "ANUNCIO de 13 de agosto de 2026, relativo a la aprobación de las bases específicas que han de regir la convocatoria para la provisión, por turno libre, de una plaza de Técnico/a de Administración Especial, Subescala Técnica, Grupo A, Subgrupo A2, Agente de Empleo y Desarrollo Local, y constitución de lista de reserva.",
+      "Ayuntamiento de San Juan de la Rambla (Tenerife)",
+      "2026-08-25",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/170/3067.html"
+    ],
+    [
+      "boe:BOE-A-2026-18076",
+      "boe",
+      "BOE-A-2026-18076",
+      "Resolución de 14 de agosto de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación, en el Instituto de la Cinematografía y de las Artes Audiovisuales.",
+      "Ministerio de Cultura",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18076"
+    ],
+    [
+      "boe:BOE-A-2026-18077",
+      "boe",
+      "BOE-A-2026-18077",
+      "Resolución de 14 de agosto de 2026, de la Agencia Española de Protección de Datos, por la que se convoca la provisión de puestos de trabajo por el sistema de libre designación.",
+      "Agencia Española de Protección de Datos",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18077"
+    ],
+    [
+      "boe:BOE-A-2026-18078",
+      "boe",
+      "BOE-A-2026-18078",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Badajoz, referente a la convocatoria para proveer puesto de trabajo por el sistema de concurso.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18078"
+    ],
+    [
+      "boe:BOE-A-2026-18079",
+      "boe",
+      "BOE-A-2026-18079",
+      "Resolución de 28 de julio de 2026, del Ayuntamiento de Cardedeu (Barcelona), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18079"
+    ],
+    [
+      "boe:BOE-A-2026-18080",
+      "boe",
+      "BOE-A-2026-18080",
+      "Resolución de 11 de agosto de 2026, del Ayuntamiento de La Sénia (Tarragona), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18080"
+    ],
+    [
+      "boe:BOE-A-2026-18081",
+      "boe",
+      "BOE-A-2026-18081",
+      "Resolución de 13 de agosto de 2026, del Ayuntamiento de Noreña (Asturias), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18081"
+    ],
+    [
+      "boe:BOE-A-2026-18082",
+      "boe",
+      "BOE-A-2026-18082",
+      "Resolución de 14 de agosto de 2026, del Ayuntamiento de Nambroca (Toledo), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18082"
+    ],
+    [
+      "boe:BOE-A-2026-18083",
+      "boe",
+      "BOE-A-2026-18083",
+      "Resolución de 14 de agosto de 2026, del Ayuntamiento de Muro (Illes Balears), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18083"
+    ],
+    [
+      "boe:BOE-A-2026-18084",
+      "boe",
+      "BOE-A-2026-18084",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Monistrol de Montserrat (Barcelona), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18084"
+    ],
+    [
+      "boe:BOE-A-2026-18085",
+      "boe",
+      "BOE-A-2026-18085",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Segovia, referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18085"
+    ],
+    [
+      "boe:BOE-A-2026-18086",
+      "boe",
+      "BOE-A-2026-18086",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Mérida (Badajoz), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18086"
+    ],
+    [
+      "boe:BOE-A-2026-18087",
+      "boe",
+      "BOE-A-2026-18087",
+      "Resolución de 17 de agosto de 2026, de la Diputación Provincial de Badajoz, Organismo Autónomo para la Protección de la Legalidad Urbanística, Restaura, referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18087"
+    ],
+    [
+      "boe:BOE-A-2026-18088",
+      "boe",
+      "BOE-A-2026-18088",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de La Campana (Sevilla), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18088"
+    ],
+    [
+      "boe:BOE-A-2026-18089",
+      "boe",
+      "BOE-A-2026-18089",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Sorvilán (Granada), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18089"
+    ],
+    [
+      "boe:BOE-A-2026-18090",
+      "boe",
+      "BOE-A-2026-18090",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Tomelloso (Ciudad Real), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18090"
+    ],
+    [
+      "boe:BOE-A-2026-18091",
+      "boe",
+      "BOE-A-2026-18091",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Albatera (Alicante/Alacant), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18091"
+    ],
+    [
+      "boe:BOE-A-2026-18092",
+      "boe",
+      "BOE-A-2026-18092",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de El Puerto de Santa María (Cádiz), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18092"
+    ],
+    [
+      "boe:BOE-A-2026-18093",
+      "boe",
+      "BOE-A-2026-18093",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Cuenca, referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18093"
+    ],
+    [
+      "boe:BOE-A-2026-18094",
+      "boe",
+      "BOE-A-2026-18094",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Albatera (Alicante/Alacant), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18094"
+    ],
+    [
+      "boe:BOE-A-2026-18095",
+      "boe",
+      "BOE-A-2026-18095",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Teruel, referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18095"
+    ],
+    [
+      "boe:BOE-A-2026-18096",
+      "boe",
+      "BOE-A-2026-18096",
+      "Resolución de 17 de agosto de 2026, de la Diputación Provincial de Palencia, referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18096"
+    ],
+    [
+      "boe:BOE-A-2026-18097",
+      "boe",
+      "BOE-A-2026-18097",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Sant Feliu de Llobregat (Barcelona), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18097"
+    ],
+    [
+      "boe:BOE-A-2026-18098",
+      "boe",
+      "BOE-A-2026-18098",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Sant Feliu de Llobregat (Barcelona), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18098"
+    ],
+    [
+      "boe:BOE-A-2026-18099",
+      "boe",
+      "BOE-A-2026-18099",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Sant Feliu de Llobregat (Barcelona), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18099"
+    ],
+    [
+      "boe:BOE-A-2026-18100",
+      "boe",
+      "BOE-A-2026-18100",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Balmaseda (Bizkaia), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18100"
+    ],
+    [
+      "boe:BOE-A-2026-18101",
+      "boe",
+      "BOE-A-2026-18101",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de San Juan del Puerto (Huelva), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18101"
+    ],
+    [
+      "boe:BOE-A-2026-18102",
+      "boe",
+      "BOE-A-2026-18102",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Cáceres, referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18102"
+    ],
+    [
+      "boe:BOE-A-2026-18103",
+      "boe",
+      "BOE-A-2026-18103",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Aguilar de la Frontera (Córdoba), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18103"
+    ],
+    [
+      "boe:BOE-A-2026-18104",
+      "boe",
+      "BOE-A-2026-18104",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Abanto y Ciérvana-Abanto Zierbena (Bizkaia), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18104"
+    ],
+    [
+      "boe:BOE-A-2026-18105",
+      "boe",
+      "BOE-A-2026-18105",
+      "Resolución de 17 de agosto de 2026, del Ayuntamiento de Cox (Alicante/Alacant), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18105"
+    ],
+    [
+      "boe:BOE-A-2026-18106",
+      "boe",
+      "BOE-A-2026-18106",
+      "Resolución de 19 de agosto de 2026, de la Universidad de Zaragoza, por la que se publica la rectificación del proceso selectivo para ingreso, por el sistema general de acceso libre y promoción interna, en la Escala de Gestión.",
+      "Universidades",
+      "2026-08-24",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18106"
+    ],
+    [
+      "boc:BOC-A-2026-169-3041",
+      "boc",
+      "BOC-A-2026-169-3041",
+      "Servicio Canario de la Salud.- Resolución de 7 de julio de 2026, del Director, de nombramiento como personal estatutario fijo en plazas básicas vacantes de la categoría de Grupo Auxiliar Administrativo de la Función Administrativa, Grupo C/C2 Gestión y Servicios, del proceso selectivo excepcional de estabilización del empleo temporal de larga duración (concurso de méritos).",
+      "Consejería de Sanidad",
+      "2026-08-24",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/169/3041.html"
+    ],
+    [
+      "boc:BOC-A-2026-169-3042",
+      "boc",
+      "BOC-A-2026-169-3042",
+      "ORDEN de 11 de agosto de 2026, por la que se dispone el cese y nombramiento de vocales titulares y suplentes del Consejo de Estudiantes de la Educación Superior de Canarias.",
+      "Consejería de Universidades, Ciencia e Innovación y Cultura",
+      "2026-08-24",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/169/3042.html"
+    ],
+    [
+      "boc:BOC-A-2026-169-3043",
+      "boc",
+      "BOC-A-2026-169-3043",
+      "RESOLUCIÓN de 12 de agosto de 2026, del Presidente, por la que se hace público el Acuerdo del Pleno de 10 de agosto de 2026, que modifica puntualmente las bases de la convocatoria del concurso-oposición para la constitución de una lista de empleo específica para el nombramiento de personal funcionario interino del Cuerpo de Técnicos, Escala de Técnicos de Auditoría (Grupo A, Subgrupo A1), y que establece las normas de gestión de dicha lista y del desempeño del trabajo por los funcionarios interinos provenientes de la misma.",
+      "Audiencia de Cuentas de Canarias",
+      "2026-08-24",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/169/3043.html"
+    ],
+    [
+      "boc:BOC-A-2026-169-3044",
+      "boc",
+      "BOC-A-2026-169-3044",
+      "Viceconsejería de Economía e Internacionalización.- Resolución de 3 de agosto de 2026, por la que se designa a la Universidad Europea de Canarias como entidad formadora en el marco de las convocatorias del Programa de Becas en Negocios Internacionales, cofinanciado por el Fondo Social Europeo Plus (FSE+) Canarias 2021-2027.",
+      "Consejería de Economía, Industria, Comercio y Autónomos",
+      "2026-08-24",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/169/3044.html"
+    ],
+    [
+      "boc:BOC-A-2026-169-3045",
+      "boc",
+      "BOC-A-2026-169-3045",
+      "Secretaría General Técnica.- Resolución de 11 de agosto de 2026, por la que se ordena la publicación del Convenio de Cooperación entre la Consejería de Educación, Formación Profesional, Actividad Física y Deportes y la entidad colaboradora CPEI Little Star para la gestión de las subvenciones en régimen de concurrencia no competitiva destinadas al fomento de la escolarización temprana en las escuelas de educación infantil de titularidad municipal y los centros privados de educación infantil autorizados para impartir el primer ciclo de Educación Infantil de la Comunidad Autónoma de Canarias.",
+      "Consejería de Educación, Formación Profesional, Actividad Física y Deportes",
+      "2026-08-24",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/169/3045.html"
+    ],
+    [
+      "boc:BOC-A-2026-169-3046",
+      "boc",
+      "BOC-A-2026-169-3046",
+      "Secretaría General Técnica.- Resolución de 11 de agosto de 2026, por la que se ordena la publicación del Convenio de Cooperación entre la Consejería de Educación, Formación Profesional, Actividad Física y Deportes y la entidad colaboradora CPEI Mafalda para la gestión de las subvenciones en régimen de concurrencia no competitiva destinadas al fomento de la escolarización temprana en las escuelas de educación infantil de titularidad municipal y los centros privados de educación infantil autorizados para impartir el primer ciclo de Educación Infantil de la Comunidad Autónoma de Canarias.",
+      "Consejería de Educación, Formación Profesional, Actividad Física y Deportes",
+      "2026-08-24",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/169/3046.html"
+    ],
+    [
+      "boc:BOC-A-2026-169-3047",
+      "boc",
+      "BOC-A-2026-169-3047",
+      "Secretaría General Técnica.- Resolución de 11 de agosto de 2026, por la que se ordena la publicación del Convenio de Cooperación entre la Consejería de Educación, Formación Profesional, Actividad Física y Deportes y la entidad colaboradora CPEIPS Los Ángeles para la gestión de las subvenciones en régimen de concurrencia no competitiva destinadas al fomento de la escolarización temprana en las escuelas de educación infantil de titularidad municipal y los centros privados de educación infantil autorizados para impartir el primer ciclo de Educación Infantil de la Comunidad Autónoma de Canarias.",
+      "Consejería de Educación, Formación Profesional, Actividad Física y Deportes",
+      "2026-08-24",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/169/3047.html"
+    ],
+    [
+      "boc:BOC-A-2026-169-3048",
+      "boc",
+      "BOC-A-2026-169-3048",
+      "Secretaría General Técnica.- Resolución de 11 de agosto de 2026, por la que se dispone la publicación del Convenio entre la Administración General del Estado, a través del Ministerio de Agricultura, Pesca y Alimentación, y la Comunidad Autónoma de Canarias, a través del Instituto Canario de Estadística, en materia de estadística, año 2026.",
+      "Consejería de Hacienda y Relaciones con la Unión Europea",
+      "2026-08-24",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/169/3048.html"
+    ],
+    [
+      "boc:BOC-A-2026-169-3049",
+      "boc",
+      "BOC-A-2026-169-3049",
+      "Dirección General de la Función Pública.- Resolución de 11 de agosto de 2026, por la que, a propuesta del Ayuntamiento de Ingenio, provincia de Las Palmas, se clasifica el puesto de trabajo denominado Vicesecretaría, existente en su plantilla, en clase tercera, como puesto reservado a la Escala de funcionarios de Administración Local con habilitación de carácter nacional, Subescala de Secretaria-Intervención, con la naturaleza de puesto de colaboración inmediata y auxilio a las funciones del/la titular de la Secretaría, y se establece como forma de provisión la de concurso.",
+      "Consejería de Presidencia, Administraciones Públicas, Justicia y Seguridad",
+      "2026-08-24",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/169/3049.html"
+    ],
+    [
+      "boc:BOC-A-2026-169-3050",
+      "boc",
+      "BOC-A-2026-169-3050",
+      "Servicio Canario de la Salud. Dirección Gerencia del Complejo Hospitalario Universitario de Canarias.- Resolución de 10 de agosto de 2026, por la que se aprueba la relación provisional de solicitudes de carrera profesional, nivel 5, del Personal Sanitario de Formación Profesional de conformidad con el procedimiento ordinario excepcional previsto en la Instrucción n.º 8/2025, del Director del Servicio Canario de la Salud.",
+      "Consejería de Sanidad",
+      "2026-08-24",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/169/3050.html"
+    ],
+    [
+      "boc:BOC-A-2026-169-3051",
+      "boc",
+      "BOC-A-2026-169-3051",
+      "Viceconsejería de Acción Exterior.- Extracto de la Resolución de 10 de agosto de 2026, por la que se incrementa el crédito destinado y se amplia el plazo de presentación de solicitudes a la convocatoria del procedimiento de concesión de subvenciones destinadas a financiar proyectos de educación para la ciudadanía global y transformación social hacia la cooperación.",
+      "Presidencia del Gobierno",
+      "2026-08-24",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/169/3051.html"
+    ],
+    [
+      "boc:BOC-A-2026-169-3052",
+      "boc",
+      "BOC-A-2026-169-3052",
+      "Dirección General de Pesca.- Anuncio de 3 de agosto de 2026, por el que se someten a información pública el proyecto y el estudio de impacto ambiental, presentados por la entidad Gran Canaria Bass Company, S.L., para el otorgamiento de una concesión acuícola a situar en la zona de interés acuícola ZIA-GC-9, en el ámbito geográfico marino A.G.M.-GC-9, para la U.R.D.S.-1 y la U.R.E.S.-2, en la isla de Gran Canaria.",
+      "Consejería de Agricultura, Ganadería, Pesca y Soberanía Alimentaria",
+      "2026-08-24",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/169/3052.html"
+    ],
+    [
+      "boc:BOC-A-2026-169-3053",
+      "boc",
+      "BOC-A-2026-169-3053",
+      "Dirección General de Infraestructura Viaria.- Anuncio de 13 de agosto de 2026, relativo a la citación para el levantamiento de actas de ocupación de los bienes y derechos afectados por la ejecución del proyecto de construcción “Carretera Puerto del Rosario-Morro Jable. Tramo: Aeropuerto-Cruce de Pozo Negro”, Fuerteventura.",
+      "Consejería de Obras Públicas, Vivienda y Movilidad",
+      "2026-08-24",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/169/3053.html"
+    ],
+    [
+      "boc:BOC-A-2026-169-3054",
+      "boc",
+      "BOC-A-2026-169-3054",
+      "Consejo Insular de Aguas de Lanzarote.- Anuncio de 4 de agosto de 2026, por el que se somete a información pública la solicitud de autorización administrativa para la captación de agua, desalación de agua de mar y vertido del rechazo de salmuera, asociada a la planta desaladora de agua de mar, para autoconsumo, en las instalaciones del Hotel Seaside Los Jameos Playa, ubicado en Puerto del Carmen, en el término municipal de Tías.- Expte. 478/2026.",
+      "Cabildo Insular de Lanzarote y La Graciosa",
+      "2026-08-24",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/169/3054.html"
+    ],
+    [
+      "boc:BOC-A-2026-169-3055",
+      "boc",
+      "BOC-A-2026-169-3055",
+      "ANUNCIO de 10 de agosto de 2026, por el que se somete a información pública la aprobación inicial del Plan Parcial para la Ordenación del Sector 7-Parque Colón.- Expte. 1629/2023.",
+      "Ayuntamiento de El Sauzal (Tenerife)",
+      "2026-08-24",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/169/3055.html"
+    ],
+    [
+      "boc:BOC-A-2026-169-3056",
+      "boc",
+      "BOC-A-2026-169-3056",
+      "ANUNCIO de 6 de mayo de 2026, relativo a la convocatoria del proceso selectivo para la provisión, por el turno de promoción interna, de una plaza de Administrativo/a, perteneciente a la Escala de Administración General, Subescala Administrativa, Grupo C, Subgrupo C1.",
+      "Ayuntamiento de Los Llanos de Aridane (La Palma)",
+      "2026-08-24",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/169/3056.html"
+    ],
+    [
+      "boc:BOC-A-2026-169-3057",
+      "boc",
+      "BOC-A-2026-169-3057",
+      "ANUNCIO de 6 de mayo de 2026, relativo a la convocatoria del proceso selectivo para la provisión, mediante el sistema de oposición libre, de una plaza de Administrativo/a, perteneciente a la Escala de Administración General, Subescala Administrativa, Grupo C, Subgrupo C1, y configuración de lista de reserva.",
+      "Ayuntamiento de Los Llanos de Aridane (La Palma)",
+      "2026-08-24",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/169/3057.html"
+    ],
+    [
+      "boc:BOC-A-2026-169-3058",
+      "boc",
+      "BOC-A-2026-169-3058",
+      "ANUNCIO de 31 de julio de 2026, relativo a la Oferta de Empleo Público de este Ayuntamiento correspondiente a la anualidad 2026.",
+      "Ayuntamiento de Teror (Gran Canaria)",
+      "2026-08-24",
+      null,
+      "https://www.gobiernodecanarias.org/boc/2026/169/3058.html"
+    ],
+    [
+      "bop:BOP-SCT-2026-08-24-d6c1fdd8",
+      "bop",
+      "BOP-SCT-2026-08-24-d6c1fdd8",
+      "Anuncio relativo a Decreto dictado por la Concejalía Delegada en materia de Recursos Humanos con fecha 10 de agosto de 2026, mediante el que se aprueba la convocatoria y las Bases específicas que regirán en el procedimiento selectivo para la cobertura de una (1) plaza de Técnico/a Superior del Sistema Bibliotecario, Escala de Administración Especial, Subescala Técnica, Clase Técnicos/as Superiores, Grupo de Clasificación Profesional A, Subgrupo A1, del Ayuntamiento de Santa Cruz de Tenerife, incluida en la Oferta de Empleo Público del ejercicio 2025, por el turno de promoción interna",
+      "AYUNTAMIENTO DE SANTA CRUZ DE TENERIFE",
+      "2026-08-24",
+      null,
+      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-08-24"
+    ],
+    [
+      "bop:BOP-SCT-2026-08-24-bd77adfc",
+      "bop",
+      "BOP-SCT-2026-08-24-bd77adfc",
+      "Anuncio relativo a la aprobación de las Bases específicas por las que se regirá la convocatoria de pruebas selectivas para cubrir la vacante de Encargado/a de Obras, Infraestructuras y Servicios, Grupo III, personal laboral fijo, por el procedimiento de oposición libre del Ayuntamiento de La Frontera, así como la elaboración de una lista de reserva",
+      "AYUNTAMIENTO DE LA FRONTERA",
+      "2026-08-24",
+      null,
+      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-08-24"
+    ],
+    [
+      "bop:BOP-SCT-2026-08-24-2dc078e9",
+      "bop",
+      "BOP-SCT-2026-08-24-2dc078e9",
+      "Anuncio relativo a las Bases y convocatoria del proceso selectivo para la provisión mediante el concurso de traslados de un funcionario de carrera de una (1) plaza de Policía Local, perteneciente a la Escala de la Administración Especial, Subescala de Servicios Especiales, clase Policía Local (Grupo C, Subgrupo C1), del Ayuntamiento de la Villa y Puerto de Tazacorte",
+      "AYUNTAMIENTO DE TAZACORTE",
+      "2026-08-24",
+      null,
+      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-08-24"
+    ],
+    [
+      "bop:BOP-SCT-2026-08-24-eff44464",
+      "bop",
+      "BOP-SCT-2026-08-24-eff44464",
+      "Anuncio relativo a la Resolución de Alcaldía nº 2026-0738, de 18 de agosto de 2026, mediante la que se rectifican la Base Tercera, apartado e) de las Bases de 1 plaza de Director/a Residencia de Mayores y Coordinador/a de SAD Dependencia (Personal Laboral Fijo) mediante concurso-oposición contempladas en la OPE 2023 y configuración de lista de reserva",
+      "AYUNTAMIENTO DE VILLA DE GARAFÍA",
+      "2026-08-24",
+      null,
+      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-08-24"
+    ],
+    [
+      "bop:BOP-SCT-2026-08-24-ebb81cd0",
+      "bop",
+      "BOP-SCT-2026-08-24-ebb81cd0",
+      "Anuncio relativo a aprobación de la Oferta de Empleo 2026 del Ayuntamiento de Villa de Mazo",
+      "AYUNTAMIENTO DE VILLA DE MAZO",
+      "2026-08-24",
+      null,
+      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-08-24"
+    ],
+    [
+      "bop:BOP-SCT-2026-08-24-52718bdf",
+      "bop",
+      "BOP-SCT-2026-08-24-52718bdf",
+      "Anuncio relativo a listado definitivo de admitidos y excluidos de la convocatoria para la contratación, en régimen laboral fijo, de una plaza vacante de Gestor/a Deportivo",
+      "AYUNTAMIENTO DE VILLA DE LOS REALEJOS",
+      "2026-08-24",
+      null,
+      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-08-24"
     ],
     [
       "boe:BOE-A-2026-18017",

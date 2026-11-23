@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>Ofertas de empleo :: Cabildo Emplea</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Plataforma informativa para conocer las oportunidades formativas o laborales existentes en Tenerife">
+        <meta name="apple-mobile-web-app-title" content="Cabildo Emplea">
+        <link rel="shortcut icon" href="/build/images/favicon.png">
+                                         
+
+            <!-- Renders a link tag (if your module requires any CSS)-->
+                 <link rel="stylesheet" href="/build/app.css"> 
+                <script type="text/javascript" src="/build/js/jquery.min.js"></script>
+
+                    <script src="/build/runtime.js" defer></script><script src="/build/vendors-node_modules_symfony_stimulus-bridge_dist_index_js-node_modules_core-js_modules_es_ob-7db861.js" defer></script><script src="/build/app.js" defer></script>
+            <script src="/bundles/fosckeditor/ckeditor.js"></script>
+            <script>
+                if (typeof CKEDITOR !== 'undefined') {
+                    CKEDITOR.config.removePlugins = 'exportpdf';
+                    CKEDITOR.config.versionCheck = false;
+                }
+            </script>
+            <!-- Renders app.js & a webpack runtime.js file -->
+                <!--script src="/build/runtime.js" defer></script-->
+                <!--script src="/build/app.js" defer></script-->
+                <!-- Global site tag (gtag.js) - Google Analytics 
+        <script async="" src="https://www.googletagmanager.com/gtag/js?id=UA-137031951-1"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
+
+            function gtag() {
+                dataLayer.push(arguments);
+            }
+
+            gtag('js', new Date());
+            gtag('config', 'UA-137031951-1');
+        </script>-->
+    </head>
+    <body class="">
+        <header id="main-header">
+            <div class="wrap">
+
+    <div class="desktop-menu">
+        <div class="logo"><a href="/"><img src="/build/images/logo.svg" alt="Cabildo Emplea"></a></div>
+        
+        <div class="menus" id="menu-desk">
+
+                            <div class="login">        <ul>
+            
+                <li class="first">        <a href="/login">INICIAR SESIÓN</a>        
+    </li>
+
+    
+                <li class="last">        <a href="/registro">REGISTRARSE</a>        
+    </li>
+
+
+    </ul>
+</div>
+            
+            <nav class="principal">        <ul>
+            
+                <li class="current first">        <a href="/categoria/ofertas-de-empleo">Ofertas de Empleo</a>        
+    </li>
+
+    
+                <li>        <a href="/categoria/formacion">Formación</a>        
+    </li>
+
+    
+                <li class="last">        <a href="/noticias">Noticias</a>        
+    </li>
+
+
+    </ul>
+</nav>
+        </div>
+    </div>
+    <div class="mobile-menu">
+        <div class="top">
+            <div class="logo"><a href="/"><img src="/build/images/logo.svg" alt="Cabildo Emplea"></a></div>
+            
+            <button class="menu-toggle" id="mobile-menu"></button>
+        </div>
+    
+        <div class="menus" id="menu">
+
+                            <div class="login">        <ul>
+            
+                <li class="first">        <a href="/login">INICIAR SESIÓN</a>        
+    </li>
+
+    
+                <li class="last">        <a href="/registro">REGISTRARSE</a>        
+    </li>
+
+
+    </ul>
+</div>
+            
+            <nav class="principal">        <ul>
+            
+                <li class="current first">        <a href="/categoria/ofertas-de-empleo">Ofertas de Empleo</a>        
+    </li>
+
+    
+                <li>        <a href="/categoria/formacion">Formación</a>        
+    </li>
+
+    
+                <li class="last">        <a href="/noticias">Noticias</a>        
+    </li>
+
+
+    </ul>
+</nav>
+        </div>
+    </div>
+</div>
+
+<script>
+    document.getElementById("mobile-menu").onclick = function() {openMenu()};
+
+    function openMenu() {
+        document.getElementById("menu").classList.toggle('visible');
+        document.getElementById("mobile-menu").classList.toggle('close');
+    }
+</script>        </header>
+
+        <div class="cabecera">
+    <div class="wrap">
+        <div class="oportunidades">Ofertas de empleo<br><span>Tenemos 144 oportunidades</span></div>
+    </div>
+</div>
+
+        <div id="overlay">
+    <div class="wrap mensajes">
+         
+    </div>
+</div>
+
+<div class="wrap mensajes">
+        </div>
+    
+
+
+
+<script>
+alert = document.getElementById('alertpopup');
+overlay = document.getElementById('overlay');
+cerrar = document.getElementById('btn-cerrar');
+if(document.body.contains(alert)) {
+    cerrar.addEventListener('click', cerrarAlert);
+    overlay.classList.add('overlay');
+    document.getElementsByTagName("body")[0].style = 'overflow: hidden';
+}
+
+function cerrarAlert() {
+    overlay.classList.remove('overlay');
+    document.getElementsByTagName("body")[0].style = 'overflow: auto';
+    alert.parentNode.removeChild(alert);
+}
+</script>        
+
+        
+<div class="wrap categorias">
+    <div class="types-filter">
+        <div class="left">
+            <div class="filter">
+                <a href="/categoria/ofertas-de-empleo">
+                    Todas las ofertas <span class="badge">144</span>
+                </a>
+            </div>
+            <div class="filter">
+                <a href="/categoria/ofertas-de-empleo?type=5">
+                    Empresas <span class="badge">138</span>
+                </a>
+            </div>
+            <div class="filter">
+                <a href="/categoria/ofertas-de-empleo?type=6">
+                    Público <span class="badge">6</span>
+                </a>
+            </div>
+        </div>
+        <div class="right">
+            <div class="form-busqueda">
+                <form name="form" method="post"><div id="form"><div><label for="form_busqueda">Busqueda</label><input type="search" id="form_busqueda" name="form[busqueda]" placeholder="Introduzca su búsqueda" minlength="3" /></div><div><button type="submit" id="form_buscar" name="form[buscar]">Buscar</button></div><input type="hidden" id="form__token" name="form[_token]" value="QbxZLiWiD8fpy2t6WtBYrcEOPkqmSY6T0Woa4agfuNM" /></div></form>
+            </div>
+        </div>
+    </div>
+
+        
+    <div class="anuncios">
+                    <div class="anuncio anuncio-1">
+                <a href="/anuncio/24228/bolsa-de-empleo-diferentes-perfiles-profesionales-grupo-canaauto">
+                    <div class="imagen">
+                                                <img src="/uploads/images/anuncios/54641553ad86c4f5df6f5ad3eaf44db3ca6a557b.jpg">
+                                            </div>
+                    <div class="titulo">Perfiles profesionales de diferentes áreas</div>
+                    <div class="bottom">
+                        Ofertas de empleo - hace 9 horas - Santa Cruz de Tenerife                     </div>
+                </a>
+            </div>
+                    <div class="anuncio anuncio-2">
+                <a href="/anuncio/24243/cocinero-a-511">
+                    <div class="imagen">
+                                                <img src="/uploads/images/anuncios/39db8ed3b6891711bf8b28ab8f4fdd119a43f0dc.jpg">
+                                            </div>
+                    <div class="titulo">Cocinero/a</div>
+                    <div class="bottom">
+                        Ofertas de empleo - hace 9 horas - Guía de Isora                     </div>
+                </a>
+            </div>
+                    <div class="anuncio anuncio-3">
+                <a href="/anuncio/24242/conductor-a-de-tren">
+                    <div class="imagen">
+                                                <img src="/uploads/images/anuncios/730e4e2ca15213ce323c4a41a2c8da6861cc2af8.jpg">
+                                            </div>
+                    <div class="titulo">Conductor/a de tren</div>
+                    <div class="bottom">
+                        Ofertas de empleo - hace 9 horas - Guía de Isora                     </div>
+                </a>
+            </div>
+                    <div class="anuncio anuncio-4">
+                <a href="/anuncio/24241/mecanico-a-oficial-de-segunda-4">
+                    <div class="imagen">
+                                                <img src="/uploads/images/anuncios/96edd805066c321db1cdaf2a17c6faecaabe7ba8.jpg">
+                                            </div>
+                    <div class="titulo">Mecánico/a oficial de segunda</div>
+                    <div class="bottom">
+                        Ofertas de empleo - hace 9 horas - Santa Cruz de Tenerife                     </div>
+                </a>
+            </div>
+                    <div class="anuncio anuncio-5">
+                <a href="/anuncio/24240/recepcionista-313">
+                    <div class="imagen">
+                                                <img src="/uploads/images/anuncios/f33e03f5890d84018f69df536675acf96e71920b.jpg">
+                                            </div>
+                    <div class="titulo">Recepcionista</div>
+                    <div class="bottom">
+                        Ofertas de empleo - hace 9 horas - La Orotava                     </div>
+                </a>
+            </div>
+                    <div class="anuncio anuncio-6">
+                <a href="/anuncio/24239/administrativo-a-de-taller">
+                    <div class="imagen">
+                                                <img src="/uploads/images/anuncios/646af84e6bb7979bf48a9e6fe4763bcab220a427.jpg">
+                                            </div>
+                    <div class="titulo">Administrativo/a de taller</div>
+                    <div class="bottom">
+                        Ofertas de empleo - hace 9 horas - Arona                     </div>
+                </a>
+            </div>
+                    <div class="anuncio anuncio-7">
+                <a href="/anuncio/24238/ayudante-de-cocina-519">
+                    <div class="imagen">
+                                                <img src="/uploads/images/anuncios/b5db475b11ecabb53d179d4b9a2dafd8a36d38d9.jpg">
+                                            </div>
+                    <div class="titulo">Ayudante de cocina</div>
+                    <div class="bottom">
+                        Ofertas de empleo - hace 9 horas - Adeje                     </div>
+                </a>
+            </div>
+                    <div class="anuncio anuncio-8">
+                <a href="/anuncio/24237/colaborador-a-de-tienda-61">
+                    <div class="imagen">
+                                                <img src="/uploads/images/anuncios/2dd73da948336e08b04d2da91fba1f69fd03c205.jpg">
+                                            </div>
+                    <div class="titulo">Colaborador/a de tienda</div>
+                    <div class="bottom">
+                        Ofertas de empleo - hace 9 horas - Adeje                     </div>
+                </a>
+            </div>
+                    <div class="anuncio anuncio-9">
+                <a href="/anuncio/24236/gestor-a-de-atencion-al-cliente">
+                    <div class="imagen">
+                                                <img src="/uploads/images/anuncios/bf7c6bc1c499830f78c2f5a0bf0072eca8ec6e8e.jpg">
+                                            </div>
+                    <div class="titulo">Gestor/a de atención al cliente</div>
+                    <div class="bottom">
+                        Ofertas de empleo - hace 10 horas - San Cristóbal de la Laguna                     </div>
+                </a>
+            </div>
+                    <div class="anuncio anuncio-10">
+                <a href="/anuncio/24235/dependiente-a-642">
+                    <div class="imagen">
+                                                <img src="/uploads/images/anuncios/3c2cd51d4d8211e7ddcad27f3346c78b67a18d06.jpg">
+                                            </div>
+                    <div class="titulo">Dependiente/a</div>
+                    <div class="bottom">
+                        Ofertas de empleo - hace 10 horas - Adeje                     </div>
+                </a>
+            </div>
+                    <div class="anuncio anuncio-11">
+                <a href="/anuncio/24234/mozo-a-de-almacen-128">
+                    <div class="imagen">
+                                                <img src="/uploads/images/anuncios/062259909920947e0697a2284e430c471e8e1028.jpg">
+                                            </div>
+                    <div class="titulo">Mozo/a de almacén</div>
+                    <div class="bottom">
+                        Ofertas de empleo - hace 10 horas - Santa Cruz de Tenerife                     </div>
+                </a>
+            </div>
+                    <div class="anuncio anuncio-12">
+                <a href="/anuncio/24233/gestor-a-comercial-de-banca-5">
+                    <div class="imagen">
+                                                <img src="/uploads/images/anuncios/0257bdf6ec0b93594f8ff088ac1ced1ce38532f4.jpg">
+                                            </div>
+                    <div class="titulo">Gestor/a comercial de banca</div>
+                    <div class="bottom">
+                        Ofertas de empleo - hace 10 horas - Santa Cruz de Tenerife                     </div>
+                </a>
+            </div>
+            </div>
+
+    
+        <div class="navigation">
+            <div class="pagination">
+        
+        
+                                    <span class="current">1</span>
+                                                <span class="page">
+                    <a href="/categoria/ofertas-de-empleo?pag=2">2</a>
+                </span>
+                                                <span class="page">
+                    <a href="/categoria/ofertas-de-empleo?pag=3">3</a>
+                </span>
+                                                <span class="page">
+                    <a href="/categoria/ofertas-de-empleo?pag=4">4</a>
+                </span>
+                                                <span class="page">
+                    <a href="/categoria/ofertas-de-empleo?pag=5">5</a>
+                </span>
+                    
+                    <span class="next">
+                <a rel="next" href="/categoria/ofertas-de-empleo?pag=2">&gt;</a>
+            </span>
+        
+                    <span class="last">
+                <a href="/categoria/ofertas-de-empleo?pag=12">&gt;&gt;</a>
+            </span>
+            </div>
+
+    </div>
+</div>
+
+        
+        <footer>
+    <div class="wrap">
+        <div class="top"></div>
+        <div class="middle">
+            <div class="contacto">
+                <div class="mail"><a href="mailto:cabildoemplea@fifede.org">cabildoemplea@fifede.org</a></div>
+                <div class="enlaces-rrss">
+                    <a class="twitter" href="https://twitter.com/fifedetfe?lang=es" target="_blank"></a>
+                    <a class="facebook" href="https://www.facebook.com/Cabildo-Emplea-508432649509912/" target="_blank"></a>
+                    <a class="instagram" href="https://www.instagram.com/fifedetfe/" target="_blank"></a>
+                    <a class="youtube" href="https://www.youtube.com/channel/UCkGw74Rq0J3JWRK9JE_QdFw" target="_blank"></a>
+                </div>
+                <a class="whatsapp" href="tel:+34673362032" target="_blank">
+                    <span class="img"><img src="/build/images/ico-whatsapp.svg"></span>
+                    <span>Teléfono: 673 36 20 32<br>horario de 9 a 14 horas.<br>Te atendemos también por WhatsApp</span>
+                </a>
+            </div>
+            <div class="candidatos">
+                <span>Candidatos</span>
+                <a href="/categoria/ofertas-de-empleo">Ver ofertas</a>
+                <a href="/cuenta">Panel de control</a>
+            </div>
+            <div class="empresas">
+                <span>Empresas</span>
+                <a href="/anuncio/nuevo">Publicar oferta</a>
+                <a href="/cuenta">Panel de control</a>
+            </div>
+            <div class="condiciones">
+                <span>Condiciones</span>
+                <!-- Nuevo enlace añadido -->
+                <a href="https://whistleblowersoftware.com/secure/fifede" target="_blank" class="canal-interno">Canal interno de información</a>
+		<nav class="legal">        <ul>
+            
+                <li class="first">        <a href="/pagina/aviso-legal">Aviso legal</a>        
+    </li>
+
+    
+                <li>        <a href="/pagina/politica-de-cookies">Política de cookies</a>        
+    </li>
+
+    
+                <li>        <a href="/pagina/terminos">Términos de uso</a>        
+    </li>
+
+    
+                <li class="last">        <a href="/pagina/politica-privacidad">Política de privacidad</a>        
+    </li>
+
+
+    </ul>
+</nav>
+                
+            </div>
+        </div>
+        <div class="bottom">
+             <div class="copyright"><span>Copyright © 2021&nbsp;<a href="/">Cabildo Emplea</a>.</span> <span>Desarrollado por&nbsp;<a href="https://crokis.com" target="_blank">Crokis</a>.</span>
+        </div>
+    </div>
+        <link rel="stylesheet" href="/bundles/chcookieconsent/css/cookie_consent.css">
+    
+    
+    <script src="/bundles/chcookieconsent/js/cookie_consent.js"></script>
+
+<div class="ch-cookie-consent ch-cookie-consent--light-theme ch-cookie-consent--top ">
+            <h3 class="ch-cookie-consent__title">
+        Utilizamos cookies propias y de terceros para fines analíticos. Puedes configurar o rechazar la utilización de cookies. 
+        </h3>
+
+        <div class="ch-cookie-consent__intro">Más información en </div>
+
+        <a class="ch-cookie-consent__read-more" href="/pagina/politica-de-cookies">Política de Cookies</a>
+
+    <form name="cookie_consent" method="post" class="ch-cookie-consent__form">
+        <div class="ch-cookie-consent__category-group">
+                                                    <div class="ch-cookie-consent__category">
+        <div class="ch-cookie-consent__category-toggle">
+                            <input type="radio" id="cookie_consent_analytics_0" name="cookie_consent[analytics]" required="required" value="true" /><label for="cookie_consent_analytics_0" class="required">Sí</label>                            <input type="radio" id="cookie_consent_analytics_1" name="cookie_consent[analytics]" required="required" value="false" checked="checked" /><label for="cookie_consent_analytics_1" class="required">No</label>                    </div>
+        <div class="ch-cookie-consent__category-information">
+            <h4 class="ch-cookie-consent__category-title">¿Quieres cookies analíticas?</h4>
+            <p class="ch-cookie-consent__category-description"></p>
+        </div>
+    </div>
+
+                                                                                            <input type="hidden" id="cookie_consent__token" name="cookie_consent[_token]" value="inMGqYswJNmXSf5K1hQqxwSvn9C9ENSPhT24vxGFYsY" />
+                                    </div>
+
+        <div class="ch-cookie-consent__btn-group">
+                <div class="ch-cookie-consent__btn-wrapper">
+        <button type="button" id="cookie_consent_save" name="cookie_consent[save]" class="btn ch-cookie-consent__btn">Guardar</button>
+    </div>
+
+                    </div>
+    </form>
+</div>
+
+
+    
+    <script>
+        document.addEventListener('cookie-consent-form-submit-successful', function (e) {
+            e.preventDefault();
+            location.reload(); 
+        }, false);
+    </script>
+
+    </footer>
+
+    </body>
+</html>

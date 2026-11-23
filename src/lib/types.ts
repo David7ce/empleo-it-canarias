@@ -1,6 +1,12 @@
-export type SourceId = 'boe' | 'boc' | 'cabildo' | 'bop';
+export type SourceId = 'boe' | 'boc' | 'cabildo' | 'bop' | 'emplea' | 'remotive' | 'wwr' | 'manual';
 
-export type Scope = 'estado' | 'canarias' | 'tenerife' | 'local-canarias' | 'otra';
+export type Scope = 'estado' | 'canarias' | 'tenerife' | 'local-canarias' | 'remoto' | 'otra';
+
+/** Empleo público (boletín, convocatoria) o privado (tablón, portal de empresa). */
+export type OfferKind = 'publica' | 'privada' | null;
+
+/** Dónde se desempeña el puesto, cuando el anuncio lo dice. */
+export type WorkMode = 'presencial' | 'remoto' | 'hibrido' | null;
 
 export type ITLevel = 'confirmado' | 'probable' | 'posible';
 
@@ -57,6 +63,8 @@ export interface Offer {
   excerpt: string;
   hasFullText: boolean;
   openByPortal?: boolean;
+  kind?: OfferKind;
+  workMode?: WorkMode;
 }
 
 export interface CorpusItem {

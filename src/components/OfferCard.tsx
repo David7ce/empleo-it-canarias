@@ -4,6 +4,7 @@ import {
   FAMILY_LABELS,
   LEVEL_LABELS,
   SOURCE_LABELS,
+  WORK_MODE_LABELS,
   accessLabel,
   daysLeft,
   formatDate,
@@ -31,6 +32,10 @@ export function OfferCard({ offer, onOpen, today }: Props) {
     <article className={`offer-card src-${offer.source}`} data-level={offer.it.level}>
       <div className="offer-top">
         <span className={`source-pill src-${offer.source}`}>{SOURCE_LABELS[offer.source]}</span>
+        {offer.kind === 'privada' && <span className="tag tag-kind">Privado</span>}
+        {offer.workMode && (
+          <span className={`tag tag-mode mode-${offer.workMode}`}>{WORK_MODE_LABELS[offer.workMode]}</span>
+        )}
         <span className={`level-chip level-${offer.it.level}`} title={LEVEL_LABELS[offer.it.level]}>
           {LEVEL_LABELS[offer.it.level]}
         </span>
@@ -44,7 +49,9 @@ export function OfferCard({ offer, onOpen, today }: Props) {
               ? 'plazo cerrado'
               : offer.openByPortal
                 ? 'abierta · consultar plazo'
-                : 'sin plazo publicado'}
+                : offer.workMode === 'remoto'
+                  ? 'plazo en el anuncio'
+                  : 'sin plazo publicado'}
         </span>
       </div>
 
@@ -93,7 +100,7 @@ export function OfferCard({ offer, onOpen, today }: Props) {
 
       <div className="offer-actions">
         <a className="btn btn-ghost" href={offer.url} target="_blank" rel="noreferrer noopener">
-          Documento oficial <IconExternal width={15} height={15} />
+          {offer.kind === 'privada' ? 'Ver oferta original' : 'Documento oficial'} <IconExternal width={15} height={15} />
         </a>
         {offer.pdfUrl && (
           <a className="btn btn-ghost" href={offer.pdfUrl} target="_blank" rel="noreferrer noopener">

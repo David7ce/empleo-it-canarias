@@ -24,13 +24,17 @@ import { collectBoe } from './lib/boe.mjs';
 import { collectBoc } from './lib/boc.mjs';
 import { collectCabildo } from './lib/cabildo.mjs';
 import { collectBop } from './lib/bop.mjs';
+import { collectEmplea } from './lib/emplea.mjs';
+import { collectRemotive } from './lib/remotive.mjs';
+import { collectWwr } from './lib/wwr.mjs';
+import { collectManual } from './lib/manual.mjs';
 import { MANUAL_SOURCES, SOURCES } from './lib/sources.mjs';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const DATA = join(ROOT, 'data');
 
 function parseArgs(argv) {
-  const args = { days: 90, sources: 'boe,boc,cabildo,bop', refresh: false, cache: true, maxText: 80, today: null };
+  const args = { days: 90, sources: 'boe,boc,cabildo,bop,emplea,remotive,wwr,manual', refresh: false, cache: true, maxText: 80, today: null };
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
     if (arg === '--days') args.days = Number(argv[++i]);
@@ -77,6 +81,8 @@ function keepPrevious(offer, todayIso) {
   // descargar y a clasificar en vez de arrastrar resultados obsoletos.
   if (offer.classifierVersion !== CLASSIFIER_VERSION) return false;
   if (offer.source === 'cabildo') return false; // el portal es la lista viva
+  // Cabildo Emplea es un tablón: si la oferta ya no está, está cerrada.
+  if (offer.source === 'emplea') return false;
   if (offer.deadline) {
     const diff = (Date.parse(`${todayIso}T00:00:00Z`) - Date.parse(`${offer.deadline}T00:00:00Z`)) / 86400000;
     return diff <= 7;
@@ -155,6 +161,58 @@ async function main() {
     } catch (error) {
       report.sources.bop = { ok: false, error: error.message, ms: Date.now() - t0 };
       report.errors.push(`BOP: ${error.message}`);
+    }
+  }
+
+  if (enabled.has('emplea')) {
+    const t0 = Date.now();
+    try {
+      const res = await collectEmplea({ cache, log });
+      offers.push(...res.offers);
+      corpus.push(...res.corpus);
+      report.sources.emplea = { ok: true, ms: Date.now() - t0, ...res.stats, offers: res.offers.length };
+    } catch (error) {
+      report.sources.emplea = { ok: false, error: error.message, ms: Date.now() - t0 };
+      report.errors.push(`Cabildo Emplea: ${error.message}`);
+    }
+  }
+
+  if (enabled.has('remotive')) {
+    const t0 = Date.now();
+    try {
+      const res = await collectRemotive({ cache, log });
+      offers.push(...res.offers);
+      corpus.push(...res.corpus);
+      report.sources.remotive = { ok: true, ms: Date.now() - t0, ...res.stats, offers: res.offers.length };
+    } catch (error) {
+      report.sources.remotive = { ok: false, error: error.message, ms: Date.now() - t0 };
+      report.errors.push(`Remotive: ${error.message}`);
+    }
+  }
+
+  if (enabled.has('wwr')) {
+    const t0 = Date.now();
+    try {
+      const res = await collectWwr({ cache, log });
+      offers.push(...res.offers);
+      corpus.push(...res.corpus);
+      report.sources.wwr = { ok: true, ms: Date.now() - t0, ...res.stats, offers: res.offers.length };
+    } catch (error) {
+      report.sources.wwr = { ok: false, error: error.message, ms: Date.now() - t0 };
+      report.errors.push(`WWR: ${error.message}`);
+    }
+  }
+
+  if (enabled.has('manual')) {
+    const t0 = Date.now();
+    try {
+      const res = await collectManual({ root: ROOT, log });
+      offers.push(...res.offers);
+      corpus.push(...res.corpus);
+      report.sources.manual = { ok: true, ms: Date.now() - t0, ...res.stats, offers: res.offers.length };
+    } catch (error) {
+      report.sources.manual = { ok: false, error: error.message, ms: Date.now() - t0 };
+      report.errors.push(`A mano: ${error.message}`);
     }
   }
 

@@ -177,7 +177,7 @@ export const TERMS = {
 export const CORE_FAMILIES = new Set(['desarrollo', 'sistemas', 'redes', 'ciberseguridad', 'datos', 'soporte', 'gestion-tic']);
 export const RELATED_FAMILIES = new Set(['geo', 'electronica', 'docencia-tic']);
 
-export const CLASSIFIER_VERSION = 6;
+export const CLASSIFIER_VERSION = 7;
 
 /** Términos de una sola palabra que sí valen como prueba dentro del texto. */
 const BODY_SINGLE_WORDS = new Set([
@@ -232,7 +232,10 @@ function countHits(normalizedText, term) {
  * @param {string} [body] - texto completo de la disposición, si se ha descargado
  */
 export function classifyIT(title, body = '') {
-  const t = normalize(title);
+  // "Técnico/a de sistemas" es como se publica un puesto de verdad, pero el
+  // término del catálogo no lleva el sufijo de género: se quita antes de
+  // normalizar para no perder la mitad de las plazas privadas.
+  const t = normalize(String(title ?? '').replace(/\/(?:a|o)\b/gi, ''));
   const b = normalize(body);
   /** @type {Record<string, number>} */
   const families = /** @type {any} */ ({});

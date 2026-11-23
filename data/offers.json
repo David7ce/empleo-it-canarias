@@ -1,22 +1,71 @@
 {
-  "generatedAt": "2026-11-21T22:53:17.480Z",
+  "generatedAt": "2026-11-23T20:41:59.693Z",
   "window": {
     "days": 90,
-    "from": "2026-08-24",
-    "to": "2026-11-21"
+    "from": "2026-08-26",
+    "to": "2026-11-23"
   },
   "counts": {
-    "offers": 17,
-    "corpus": 3669,
+    "offers": 44,
+    "corpus": 3891,
     "bySource": {
+      "emplea": 1,
       "cabildo": 4,
       "boe": 5,
       "boc": 4,
-      "bop": 4
+      "remotive": 5,
+      "bop": 4,
+      "wwr": 21
     },
-    "open": 12
+    "open": 13
   },
   "offers": [
+    {
+      "source": "emplea",
+      "officialId": "EMP-24221",
+      "title": "Instalador/a de fibra óptica",
+      "organism": "DIGI",
+      "scope": "tenerife",
+      "place": "Santa Cruz de Tenerife",
+      "publishedAt": "2026-11-20",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "Cabildo Emplea",
+      "section": "Ofertas de empleo",
+      "url": "https://cabildoemplea.es/anuncio/24221/instalador-a-de-fibra-optica-15",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": null,
+      "openByPortal": true,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "probable",
+        "families": [
+          "redes"
+        ],
+        "reasons": [
+          {
+            "term": "fibra optica",
+            "family": "redes",
+            "where": "titulo",
+            "weight": 3
+          }
+        ],
+        "score": 9,
+        "plazaNames": []
+      },
+      "excerpt": "Nº de vacantes: 16 Funciones Gestión autónoma de la carga de trabajo/instalaciones diaria. Mantenimiento y resolución de incidencias técnicas sobre la red física. Instalación en domicilio de cliente de servicios de telefonía fija y banda ancha, sobre red de FTTH. Requisitos Carné de conducir vigente. Al menos 1 año de experiencia, haciendo instalaciones de fibra óptica.…",
+      "hasFullText": true,
+      "id": "emplea:EMP-24221",
+      "deadlineStatus": "abierta-portal",
+      "classifierVersion": 7
+    },
     {
       "source": "cabildo",
       "officialId": "TFE-3248978",
@@ -66,7 +115,7 @@
       "hasFullText": false,
       "id": "cabildo:TFE-3248978",
       "deadlineStatus": "abierta-portal",
-      "classifierVersion": 6
+      "classifierVersion": 7
     },
     {
       "source": "cabildo",
@@ -93,10 +142,16 @@
       "it": {
         "level": "probable",
         "families": [
-          "gestion-tic",
-          "sistemas"
+          "sistemas",
+          "gestion-tic"
         ],
         "reasons": [
+          {
+            "term": "tecnico de sistemas",
+            "family": "sistemas",
+            "where": "titulo",
+            "weight": 5
+          },
           {
             "term": "sistemas de informacion",
             "family": "gestion-tic",
@@ -110,14 +165,14 @@
             "weight": 2
           }
         ],
-        "score": 18,
+        "score": 33,
         "plazaNames": []
       },
       "excerpt": "Convocatoria pública para la cobertura por funcionario/a de carrera de una plaza de Técnico/a de Sistemas de Información (Promoción Interna) (Oferta de Empleo Público 2024)",
       "hasFullText": false,
       "id": "cabildo:TFE-3256982",
       "deadlineStatus": "abierta-portal",
-      "classifierVersion": 6
+      "classifierVersion": 7
     },
     {
       "source": "cabildo",
@@ -161,7 +216,7 @@
       "hasFullText": false,
       "id": "cabildo:TFE-3258317",
       "deadlineStatus": "abierta-portal",
-      "classifierVersion": 6
+      "classifierVersion": 7
     },
     {
       "source": "cabildo",
@@ -212,7 +267,7 @@
       "hasFullText": false,
       "id": "cabildo:TFE-3247286",
       "deadlineStatus": "abierta-portal",
-      "classifierVersion": 6
+      "classifierVersion": 7
     },
     {
       "source": "boe",
@@ -296,7 +351,7 @@
       "hasFullText": true,
       "id": "boe:BOE-A-2026-24218",
       "deadlineStatus": "abierta",
-      "classifierVersion": 6
+      "classifierVersion": 7
     },
     {
       "source": "boc",
@@ -367,7 +422,7 @@
       "hasFullText": true,
       "id": "boc:BOC-A-2026-233-4038",
       "deadlineStatus": "abierta",
-      "classifierVersion": 6
+      "classifierVersion": 7
     },
     {
       "source": "boe",
@@ -409,7 +464,145 @@
       "hasFullText": true,
       "id": "boe:BOE-A-2026-23809",
       "deadlineStatus": "abierta",
-      "classifierVersion": 6
+      "classifierVersion": 7
+    },
+    {
+      "source": "remotive",
+      "officialId": "REM-2091137",
+      "title": "Senior Data Engineer",
+      "organism": "Lemon.io",
+      "scope": "remoto",
+      "place": "LATAM, Europe, USA, Canada, APAC",
+      "publishedAt": "2026-11-11",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "Remotive",
+      "section": "Remoto · Data and Analytics",
+      "url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "datos"
+        ],
+        "reasons": [
+          {
+            "term": "Data and Analytics",
+            "family": "datos",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior React Full-stack Engineers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based.…",
+      "hasFullText": true,
+      "id": "remotive:REM-2091137",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "remotive",
+      "officialId": "REM-2091136",
+      "title": "Senior React Full-stack Developer",
+      "organism": "Lemon.io",
+      "scope": "remoto",
+      "place": "LATAM, Europe, USA, Canada, APAC",
+      "publishedAt": "2026-11-10",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "Remotive",
+      "section": "Remoto · Software Development",
+      "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091136",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Software Development",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. New roles for Senior React Full-stack Engineers come in all the time, and several are open right now. Two ways to work with clients Contract: most roles are contract-based.…",
+      "hasFullText": true,
+      "id": "remotive:REM-2091136",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "remotive",
+      "officialId": "REM-2091045",
+      "title": "Tier III Service Desk Engineer",
+      "organism": "Unio Digital",
+      "scope": "remoto",
+      "place": "Worldwide",
+      "publishedAt": "2026-11-07",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "Remotive",
+      "section": "Remoto · Information Technology",
+      "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "sistemas"
+        ],
+        "reasons": [
+          {
+            "term": "Information Technology",
+            "family": "sistemas",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Unió Digital is an Arizona-based managed service provider (MSP) delivering Managed IT Services, Low Voltage Cabling, Access Control, Video Surveillance, and Intrusion Services. We believe technology should be intuitive, not intimidating. We are looking for an experienced Tier 3 Service Desk Technician with exceptional problem-solving skills.…",
+      "hasFullText": true,
+      "id": "remotive:REM-2091045",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
     },
     {
       "source": "bop",
@@ -451,7 +644,559 @@
       "hasFullText": false,
       "id": "bop:BOP-SCT-2026-11-06-49c67002",
       "deadlineStatus": "sin-plazo",
-      "classifierVersion": 6
+      "classifierVersion": 7
+    },
+    {
+      "source": "wwr",
+      "officialId": "WWR-https://weworkremotely.com/remote-jobs/toptal-cryptography-specialist-for-ai-lab",
+      "title": "Cryptography Specialist for AI lab",
+      "organism": "Toptal",
+      "scope": "remoto",
+      "place": "Anywhere in the World",
+      "publishedAt": "2026-11-05",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "We Work Remotely",
+      "section": "Remoto · Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/toptal-cryptography-specialist-for-ai-lab",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Full-Stack Programming",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Headquarters: Overview A fast-growing AI evaluation company is building expert-level benchmarks that test how well AI agents handle real professional work in the terminal. We are hiring cryptography experts to turn real, paid tasks from their own work into end-to-end challenges for AI agents, each with a working solution and a check that proves the result is correct. ***THIS IS A TASK BASED COMPENSATION MODEL.…",
+      "hasFullText": true,
+      "id": "wwr:WWR-https://weworkremotely.com/remote-jobs/toptal-cryptography-specialist-for-ai-lab",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "wwr",
+      "officialId": "WWR-https://weworkremotely.com/remote-jobs/secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience",
+      "title": "Senior Full-Stack Web Developer (.NET/C#/MongoDB/Angular/Redux) – AI-First, with GDPR Experience",
+      "organism": "Secure Privacy",
+      "scope": "remoto",
+      "place": "Anywhere in the World",
+      "publishedAt": "2026-11-05",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "We Work Remotely",
+      "section": "Remoto · Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Full-Stack Programming",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Headquarters: Europe (DK) URL: https://secureprivacy.ai Secure Privacy is expanding, and we’re looking for an experienced Senior Full-Stack Developer with expertise in .NET, C#, and MongoDB, along with GDPR experience, to join our team! You’ll work remotely with a diverse group of developers, helping us build cutting-edge data privacy solutions for global clients.…",
+      "hasFullText": true,
+      "id": "wwr:WWR-https://weworkremotely.com/remote-jobs/secure-privacy-senior-full-stack-web-developer-net-c-mongodb-angular-redux-ai-first-with-gdpr-experience",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "wwr",
+      "officialId": "WWR-https://weworkremotely.com/remote-jobs/toptal-ml-inference-engineer-terminal-bench-task-designer",
+      "title": "ML Inference Engineer – Terminal-Bench Task Designer",
+      "organism": "Toptal",
+      "scope": "remoto",
+      "place": "Anywhere in the World",
+      "publishedAt": "2026-11-04",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "We Work Remotely",
+      "section": "Remoto · Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/toptal-ml-inference-engineer-terminal-bench-task-designer",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Full-Stack Programming",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Headquarters: Overview We are building a benchmark that tests how well AI agents handle real expert work in a terminal. We are hiring ML inference and serving experts to turn real, paid tasks from their jobs into expert-level Terminal-Bench challenges. Each task includes the environment, a working solution, and an automated check that proves the result is correct. ***THIS IS A TASK BASED COMPENSATION MODEL.…",
+      "hasFullText": true,
+      "id": "wwr:WWR-https://weworkremotely.com/remote-jobs/toptal-ml-inference-engineer-terminal-bench-task-designer",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "wwr",
+      "officialId": "WWR-https://weworkremotely.com/remote-jobs/welcomehome-software-senior-software-engineer",
+      "title": "Senior Software Engineer",
+      "organism": "WelcomeHome Software",
+      "scope": "remoto",
+      "place": "Anywhere in the World",
+      "publishedAt": "2026-11-02",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "We Work Remotely",
+      "section": "Remoto · Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/welcomehome-software-senior-software-engineer",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Full-Stack Programming",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Headquarters: Atlanta, Georgia URL: https://www.welcomehomesoftware.com/homecarecrm?utm_term=home%20care%20software&utm_campaign=Lead+Gen+-+Home+Care+-+Branded+%26+General&utm_source=adwords&utm_medium=ppc&hsa_acc=3279896849&hsa_cam=22158696391&hsa_grp=179100793812&hsa_ad=730236934988&hsa_s About WelcomeHome WelcomeHome is an Atlanta-based SaaS provider with the mission to build the best Customer Relationship Managem…",
+      "hasFullText": true,
+      "id": "wwr:WWR-https://weworkremotely.com/remote-jobs/welcomehome-software-senior-software-engineer",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "wwr",
+      "officialId": "WWR-https://weworkremotely.com/remote-jobs/knock-lending-manager-front-end-remote",
+      "title": "Lending Manager (Front End) - Remote",
+      "organism": "Knock",
+      "scope": "remoto",
+      "place": "Anywhere in the World",
+      "publishedAt": "2026-11-01",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "We Work Remotely",
+      "section": "Remoto · Front-End Programming",
+      "url": "https://weworkremotely.com/remote-jobs/knock-lending-manager-front-end-remote",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Front-End Programming",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Headquarters: Remote Knock is redefining the home buying and selling experience, and we’re only getting started! We’re a passionate team of industry experts who knew there had to be a better, simpler way for people to navigate the journey between homes. That people-first mindset is core to how we operate, and why Knock has been honored as one of Inc.’s Best Workplaces six times in the past seven years.…",
+      "hasFullText": true,
+      "id": "wwr:WWR-https://weworkremotely.com/remote-jobs/knock-lending-manager-front-end-remote",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "wwr",
+      "officialId": "WWR-https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-product-management-growth",
+      "title": "Principal Product Management, Growth",
+      "organism": "ZoomInfo Technologies LLC",
+      "scope": "remoto",
+      "place": "Anywhere in the World",
+      "publishedAt": "2026-11-01",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "We Work Remotely",
+      "section": "Remoto · Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-product-management-growth",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Full-Stack Programming",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Headquarters: Remote ZoomInfo is where careers accelerate. We move fast, think boldly, and empower you to do the best work of your life. You’ll be surrounded by teammates who care deeply, challenge each other, and celebrate wins. With tools that amplify your impact and a culture that backs your ambition, you won’t just contribute. You’ll make things happen fast.…",
+      "hasFullText": true,
+      "id": "wwr:WWR-https://weworkremotely.com/remote-jobs/zoominfo-technologies-llc-principal-product-management-growth",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "wwr",
+      "officialId": "WWR-https://weworkremotely.com/remote-jobs/oportun-senior-ml-engineer-r14284",
+      "title": "Senior ML Engineer (R14284)",
+      "organism": "Oportun",
+      "scope": "remoto",
+      "place": "Anywhere in the World",
+      "publishedAt": "2026-11-01",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "We Work Remotely",
+      "section": "Remoto · Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/oportun-senior-ml-engineer-r14284",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Full-Stack Programming",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Headquarters: Remote - India Who We Are Oportun (Nasdaq: OPRT) is a mission-driven financial services company that puts its members' financial goals within reach. With intelligent borrowing, savings, and budgeting capabilities, Oportun empowers members with the confidence to build a better financial future.…",
+      "hasFullText": true,
+      "id": "wwr:WWR-https://weworkremotely.com/remote-jobs/oportun-senior-ml-engineer-r14284",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "wwr",
+      "officialId": "WWR-https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-knowledge-graph",
+      "title": "Backend Engineer, Knowledge Graph",
+      "organism": "GitLab",
+      "scope": "remoto",
+      "place": "Anywhere in the World",
+      "publishedAt": "2026-10-31",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "We Work Remotely",
+      "section": "Remoto · Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-knowledge-graph",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Full-Stack Programming",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Headquarters: Remote, Canada; Remote, United States GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation.…",
+      "hasFullText": true,
+      "id": "wwr:WWR-https://weworkremotely.com/remote-jobs/gitlab-backend-engineer-knowledge-graph",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "wwr",
+      "officialId": "WWR-https://weworkremotely.com/remote-jobs/dropbox-backend-product-software-engineer-1",
+      "title": "Backend Product Software Engineer",
+      "organism": "Dropbox",
+      "scope": "remoto",
+      "place": "Anywhere in the World",
+      "publishedAt": "2026-10-31",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "We Work Remotely",
+      "section": "Remoto · Back-End Programming",
+      "url": "https://weworkremotely.com/remote-jobs/dropbox-backend-product-software-engineer-1",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Back-End Programming",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Headquarters: Remote - Mexico Role Description As a Product Engineer at Dropbox, you will play a pivotal role in shaping the future of collaboration and file sharing. Your responsibilities will revolve around developing and enhancing our suite of Dropbox Products to deliver exceptional user experiences.…",
+      "hasFullText": true,
+      "id": "wwr:WWR-https://weworkremotely.com/remote-jobs/dropbox-backend-product-software-engineer-1",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "wwr",
+      "officialId": "WWR-https://weworkremotely.com/remote-jobs/jumio-principal-enterprise-architect",
+      "title": "Principal Enterprise Architect",
+      "organism": "Jumio",
+      "scope": "remoto",
+      "place": "Anywhere in the World",
+      "publishedAt": "2026-10-30",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "We Work Remotely",
+      "section": "Remoto · Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/jumio-principal-enterprise-architect",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Full-Stack Programming",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Headquarters: India (remote) Enterprise Architect - Cloud & AI Role Overview Jumio is not just processing transactions; we are pioneering the future of identity intelligence. To lead this transformation, you serve as a visionary AI Adoption Catalyst and Systems Architect , redefining our technical landscape. In this role, you aren’t a traditional gatekeeper—you are a Developer Advocate and mission-driven leader.…",
+      "hasFullText": true,
+      "id": "wwr:WWR-https://weworkremotely.com/remote-jobs/jumio-principal-enterprise-architect",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "remotive",
+      "officialId": "REM-2091165",
+      "title": "Full-Stack Developer",
+      "organism": "Fluence International, Inc.",
+      "scope": "remoto",
+      "place": "Worldwide",
+      "publishedAt": "2026-10-29",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "Remotive",
+      "section": "Remoto · Software Development",
+      "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Software Development",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "We’re looking for a pragmatic, security-minded Full-Stack Developer to help build and scale Fluence’s B2B products used by clinicians, researchers, and organizations in psychedelic-assisted therapy and mental health. You’ll work closely with and report to our Senior AI & Design Lead to turn product requirements into robust, secure, and well-documented applications, as well as maintain existing ones.…",
+      "hasFullText": true,
+      "id": "remotive:REM-2091165",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "wwr",
+      "officialId": "WWR-https://weworkremotely.com/remote-jobs/salesloft-hr-enablement-lead",
+      "title": "HR Enablement Lead",
+      "organism": "Salesloft",
+      "scope": "remoto",
+      "place": "Anywhere in the World",
+      "publishedAt": "2026-10-29",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "We Work Remotely",
+      "section": "Remoto · Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/salesloft-hr-enablement-lead",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Full-Stack Programming",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Headquarters: United States, Remote Job Title: HR Enablement Lead Job Location: United States, Remote This is a fully remote opportunity and can be worked from any location in the United States. ABOUT THE COMPANY: Salesloft is building the next era of enterprise revenue — one where teams make confident decisions powered by AI and real signals.…",
+      "hasFullText": true,
+      "id": "wwr:WWR-https://weworkremotely.com/remote-jobs/salesloft-hr-enablement-lead",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
     },
     {
       "source": "boc",
@@ -520,7 +1265,7 @@
       "hasFullText": true,
       "id": "boc:BOC-A-2026-217-3723",
       "deadlineStatus": "cerrada",
-      "classifierVersion": 6
+      "classifierVersion": 7
     },
     {
       "source": "boc",
@@ -582,7 +1327,329 @@
       "hasFullText": true,
       "id": "boc:BOC-A-2026-217-3724",
       "deadlineStatus": "cerrada",
-      "classifierVersion": 6
+      "classifierVersion": 7
+    },
+    {
+      "source": "wwr",
+      "officialId": "WWR-https://weworkremotely.com/remote-jobs/legion-senior-integration-engineer",
+      "title": "Senior Integration Engineer",
+      "organism": "Legion",
+      "scope": "remoto",
+      "place": "Anywhere in the World",
+      "publishedAt": "2026-10-29",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "We Work Remotely",
+      "section": "Remoto · Back-End Programming",
+      "url": "https://weworkremotely.com/remote-jobs/legion-senior-integration-engineer",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Back-End Programming",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Headquarters: Remote, Mexico Senior Integration Engineer Remote, Mexico JOB OVERVIEW Are you passionate about building large-scale applications leveraging public cloud services and integration design patterns? As an Integration Engineer, you will work on developing and maintaining Integration & Automation Solutions for Legion WFM customers.…",
+      "hasFullText": true,
+      "id": "wwr:WWR-https://weworkremotely.com/remote-jobs/legion-senior-integration-engineer",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "wwr",
+      "officialId": "WWR-https://weworkremotely.com/remote-jobs/simpletiger-web-developer-wordpress-hubspot-u-s-based-remote-contractor",
+      "title": "Web Developer: WordPress & HubSpot (U.S. Based, Remote Contractor)",
+      "organism": "SimpleTiger",
+      "scope": "remoto",
+      "place": "Anywhere in the World",
+      "publishedAt": "2026-10-28",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "We Work Remotely",
+      "section": "Remoto · Front-End Programming",
+      "url": "https://weworkremotely.com/remote-jobs/simpletiger-web-developer-wordpress-hubspot-u-s-based-remote-contractor",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Front-End Programming",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Headquarters: Sarasota, FL URL: https://www.simpletiger.com/ SimpleTiger is hiring a part-time contract web developer to build, improve, and troubleshoot client websites in WordPress and HubSpot, with the potential to grow into a larger role. We’re a B2B SaaS marketing agency helping software companies grow through SEO, content marketing, paid media, and answer engine optimization (AEO).…",
+      "hasFullText": true,
+      "id": "wwr:WWR-https://weworkremotely.com/remote-jobs/simpletiger-web-developer-wordpress-hubspot-u-s-based-remote-contractor",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "wwr",
+      "officialId": "WWR-https://weworkremotely.com/remote-jobs/coinbase-associate-manager-internal-audit",
+      "title": "Associate Manager, Internal Audit",
+      "organism": "Coinbase",
+      "scope": "remoto",
+      "place": "Anywhere in the World",
+      "publishedAt": "2026-10-27",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "We Work Remotely",
+      "section": "Remoto · Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-associate-manager-internal-audit",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Full-Stack Programming",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Headquarters: Remote - UK Ready to do the most impactful work of your career? At Coinbase , we are uncompromising on our mission to increase economic freedom. The bar is high, the environment is intense, and we like it that way. This isn't a place for complacency, it’s a place to be pushed past your perceived limits.…",
+      "hasFullText": true,
+      "id": "wwr:WWR-https://weworkremotely.com/remote-jobs/coinbase-associate-manager-internal-audit",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "wwr",
+      "officialId": "WWR-https://weworkremotely.com/remote-jobs/coinbase-broker-dealer-operations-associate",
+      "title": "Broker Dealer Operations, Associate",
+      "organism": "Coinbase",
+      "scope": "remoto",
+      "place": "Anywhere in the World",
+      "publishedAt": "2026-10-27",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "We Work Remotely",
+      "section": "Remoto · Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/coinbase-broker-dealer-operations-associate",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Full-Stack Programming",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Headquarters: Remote - USA Ready to do the most impactful work of your career? At Coinbase , we are uncompromising on our mission to increase economic freedom. The bar is high, the environment is intense, and we like it that way. This isn't a place for complacency, it’s a place to be pushed past your perceived limits.…",
+      "hasFullText": true,
+      "id": "wwr:WWR-https://weworkremotely.com/remote-jobs/coinbase-broker-dealer-operations-associate",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "remotive",
+      "officialId": "REM-2091135",
+      "title": "Senior Back-end Developerusa",
+      "organism": "Lemon.io",
+      "scope": "remoto",
+      "place": "Europe, USA, Canada, Australia, Singapore, Mexico, Saudi Arabia",
+      "publishedAt": "2026-10-27",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "Remotive",
+      "section": "Remoto · Software Development",
+      "url": "https://remotive.com/remote-jobs/software-development/senior-back-end-developerusa-2091135",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Software Development",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Lemon.io helps companies in the US and Europe hire experienced engineers, from funded startups to teams like Klarna, Retool, and Pinterest. We’ve been doing this since 2015, and more than 1,500 companies have hired engineers through us. Currently, we have a few open positions from our client, an AI-native cloud company.…",
+      "hasFullText": true,
+      "id": "remotive:REM-2091135",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "wwr",
+      "officialId": "WWR-https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads",
+      "title": "Frontend Engineer, Ads",
+      "organism": "Reddit",
+      "scope": "remoto",
+      "place": "Anywhere in the World",
+      "publishedAt": "2026-10-26",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "We Work Remotely",
+      "section": "Remoto · Front-End Programming",
+      "url": "https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Front-End Programming",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Headquarters: Remote - United States Reddit is a community of communities. It’s built on shared interests, passion, and trust, and is home to the most open and authentic conversations on the internet. Every day, Reddit users submit, vote, and comment on the topics they care most about.…",
+      "hasFullText": true,
+      "id": "wwr:WWR-https://weworkremotely.com/remote-jobs/reddit-frontend-engineer-ads",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "wwr",
+      "officialId": "WWR-https://weworkremotely.com/remote-jobs/planetscale-software-engineer-planetscale-postgres",
+      "title": "Software Engineer - PlanetScale Postgres",
+      "organism": "PlanetScale",
+      "scope": "remoto",
+      "place": "Anywhere in the World",
+      "publishedAt": "2026-10-25",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "We Work Remotely",
+      "section": "Remoto · Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/planetscale-software-engineer-planetscale-postgres",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Full-Stack Programming",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Headquarters: Remote PlanetScale is growing rapidly and reinventing the database space. The PlanetScale platform delivers a fully managed, multi-cloud Postgres service designed for the most demanding production workloads. We handle the complexity of provisioning, scaling, replication, and failover - so engineering teams can focus on building their products.…",
+      "hasFullText": true,
+      "id": "wwr:WWR-https://weworkremotely.com/remote-jobs/planetscale-software-engineer-planetscale-postgres",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
     },
     {
       "source": "boe",
@@ -663,7 +1730,7 @@
       "hasFullText": true,
       "id": "boe:BOE-A-2026-21474",
       "deadlineStatus": "cerrada",
-      "classifierVersion": 6
+      "classifierVersion": 7
     },
     {
       "source": "boc",
@@ -707,7 +1774,7 @@
       "hasFullText": true,
       "id": "boc:BOC-A-2026-200-3442",
       "deadlineStatus": "sin-plazo",
-      "classifierVersion": 6
+      "classifierVersion": 7
     },
     {
       "source": "boe",
@@ -749,7 +1816,7 @@
       "hasFullText": true,
       "id": "boe:BOE-A-2026-19566",
       "deadlineStatus": "cerrada",
-      "classifierVersion": 6
+      "classifierVersion": 7
     },
     {
       "source": "bop",
@@ -787,6 +1854,12 @@
             "weight": 5
           },
           {
+            "term": "ingeniero tecnico de telecomunicaciones",
+            "family": "redes",
+            "where": "titulo",
+            "weight": 5
+          },
+          {
             "term": "administracion electronica",
             "family": "gestion-tic",
             "where": "titulo",
@@ -811,14 +1884,14 @@
             "weight": 2
           }
         ],
-        "score": 81,
+        "score": 96,
         "plazaNames": []
       },
       "excerpt": "Anuncio relativo a Decreto dictado por la Concejalía Delegada en materia de Recursos Humanos con fecha 18 de agosto de 2026, mediante el que se aprueban las Bases específicas que rigen la convocatoria para la provisión del puesto de trabajo denominado “Coordinador/a Tecnológico/a de Canales de Atención”, adscrito al Servicio Técnico de Administración Electrónica y Tecnología, Escala de Administración Especial, Subescala Técnica Media, Grupo de Clasificación Profesional A, Subgrupo A2, vinculado a plazas de Ingeniero/a Técnico/a en Informática de Gestión, Ingeniero/a Técnico/a en Informática de Sistemas, Diplomado/a en Informática o Ingeniero/a Técnico/a de Telecomunicaciones, por el procedimiento de concurso general",
       "hasFullText": false,
       "id": "bop:BOP-SCT-2026-09-11-9de2c1de",
       "deadlineStatus": "sin-plazo",
-      "classifierVersion": 6
+      "classifierVersion": 7
     },
     {
       "source": "boe",
@@ -873,7 +1946,7 @@
       "hasFullText": true,
       "id": "boe:BOE-A-2026-18783",
       "deadlineStatus": "cerrada",
-      "classifierVersion": 6
+      "classifierVersion": 7
     },
     {
       "source": "bop",
@@ -922,7 +1995,7 @@
       "hasFullText": false,
       "id": "bop:BOP-SCT-2026-09-04-fce6b819",
       "deadlineStatus": "sin-plazo",
-      "classifierVersion": 6
+      "classifierVersion": 7
     },
     {
       "source": "bop",
@@ -971,7 +2044,191 @@
       "hasFullText": false,
       "id": "bop:BOP-SCT-2026-08-28-44450bab",
       "deadlineStatus": "sin-plazo",
-      "classifierVersion": 6
+      "classifierVersion": 7
+    },
+    {
+      "source": "wwr",
+      "officialId": "WWR-https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1",
+      "title": "FULL TIME: Software Engineer Position - React and Rest",
+      "organism": "Yooli",
+      "scope": "remoto",
+      "place": "Anywhere in the World",
+      "publishedAt": "2026-08-05",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "We Work Remotely",
+      "section": "Remoto · Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Full-Stack Programming",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Headquarters: Australia URL: http://yooli.co Job description We are seeking a highly skilled Senior Software Engineer to join our team and contribute to the transformative tech evolution in healthcare. This critical role involves developing, integrating, and optimising our backend and database systems.…",
+      "hasFullText": true,
+      "id": "wwr:WWR-https://weworkremotely.com/remote-jobs/yooli-full-time-software-engineer-position-react-and-rest-1",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "wwr",
+      "officialId": "WWR-https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect",
+      "title": "Senior Independent AI Engineer / Architect",
+      "organism": "A.Team",
+      "scope": "remoto",
+      "place": "Anywhere in the World",
+      "publishedAt": "2024-06-16",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "We Work Remotely",
+      "section": "Remoto · Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Full-Stack Programming",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Headquarters: NYC and TLV URL: http://a.team/ai-jobs?utm_source=wwr&utm_medium=post&utm_campaign=wwrai Senior Independent AI Engineer / Architect Remote | Americas, Europe, or Israel Most AI engineers can find work. Finding work worth doing is harder.…",
+      "hasFullText": true,
+      "id": "wwr:WWR-https://weworkremotely.com/remote-jobs/a-team-senior-independent-ai-engineer-architect",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "wwr",
+      "officialId": "WWR-https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr",
+      "title": "Senior Independent Software Developer ($90-$170/hr)",
+      "organism": "A.Team",
+      "scope": "remoto",
+      "place": "Anywhere in the World",
+      "publishedAt": "2024-06-16",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "We Work Remotely",
+      "section": "Remoto · Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Full-Stack Programming",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Headquarters: NYC and TLV URL: https://build.a.team/wwrfastrackreferral Imagine choosing your projects, collaborating with the best, and keeping every dollar you earn. At A·Team, we’ve turned this vision into reality for top-tier independent software builders.…",
+      "hasFullText": true,
+      "id": "wwr:WWR-https://weworkremotely.com/remote-jobs/a-team-senior-independent-software-developer-90-170-hr",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
+    },
+    {
+      "source": "wwr",
+      "officialId": "WWR-https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3",
+      "title": "Senior Shopify Developer (Remote + Flexible)",
+      "organism": "Storetasker",
+      "scope": "remoto",
+      "place": "Anywhere in the World",
+      "publishedAt": "2024-05-13",
+      "firstSeenAt": "2026-11-23",
+      "bulletin": "We Work Remotely",
+      "section": "Remoto · Full-Stack Programming",
+      "url": "https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3",
+      "pdfUrl": null,
+      "kind": "privada",
+      "workMode": "remoto",
+      "openByPortal": false,
+      "plazas": null,
+      "access": "libre",
+      "grupo": null,
+      "titulacion": [],
+      "deadline": null,
+      "deadlineBasis": "desconocido",
+      "deadlineQuote": null,
+      "deadlineDays": null,
+      "it": {
+        "level": "confirmado",
+        "families": [
+          "desarrollo"
+        ],
+        "reasons": [
+          {
+            "term": "Full-Stack Programming",
+            "family": "desarrollo",
+            "where": "titulo",
+            "weight": 5
+          }
+        ],
+        "score": 15,
+        "plazaNames": []
+      },
+      "excerpt": "Headquarters: Brooklyn, NY URL: https://resources.storetasker.com/become-an-expert?apply=true&source=weworkremotely_best_2021 Shopify developers love to freelance with Storetasker. Endless, quality clients: from well known DTC brands to top agencies. Fully remote, flexible: work as much or as little as you want, wherever you want. A talented and helpful community: it's freelance (with a team).…",
+      "hasFullText": true,
+      "id": "wwr:WWR-https://weworkremotely.com/remote-jobs/storetasker-senior-shopify-developer-remote-flexible-3",
+      "deadlineStatus": "sin-plazo",
+      "classifierVersion": 7
     }
   ]
 }

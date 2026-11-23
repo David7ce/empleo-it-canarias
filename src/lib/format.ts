@@ -5,6 +5,10 @@ export const SOURCE_LABELS: Record<SourceId, string> = {
   boc: 'BOC',
   cabildo: 'Cabildo Tenerife',
   bop: 'BOP Tenerife',
+  emplea: 'Cabildo Emplea',
+  remotive: 'Remoto',
+  wwr: 'WWR',
+  manual: 'A mano',
 };
 
 export const SOURCE_COLORS: Record<SourceId, string> = {
@@ -12,6 +16,16 @@ export const SOURCE_COLORS: Record<SourceId, string> = {
   boc: 'var(--src-boc)',
   cabildo: 'var(--src-cabildo)',
   bop: 'var(--src-bop)',
+  emplea: 'var(--src-emplea)',
+  remotive: 'var(--src-remotive)',
+  wwr: 'var(--src-wwr)',
+  manual: 'var(--src-manual)',
+};
+
+export const WORK_MODE_LABELS: Record<'presencial' | 'remoto' | 'hibrido', string> = {
+  presencial: 'Presencial',
+  remoto: 'Remoto',
+  hibrido: 'Híbrido',
 };
 
 export const FAMILY_LABELS: Record<string, string> = {
@@ -57,8 +71,8 @@ export const SCOPE_LABELS: Record<string, string> = {
   estado: 'Administración del Estado',
   canarias: 'Canarias',
   'local-canarias': 'Administración local canaria',
-  tinerife: 'Tenerife',
   tenerife: 'Tenerife',
+  remoto: 'Remoto (desde Canarias)',
   otra: 'Otra administración',
 };
 
