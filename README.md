@@ -7,12 +7,12 @@ que publica **Cabildo Emplea** (FIFEDE, Tenerife), las ofertas **remotas** de
 Remotive y We Work Remotely que admiten trabajar desde aquí, y las que **añadas a
 mano**.
 
-La app hace tres cosas:
+La app hace cuatro cosas:
 
 1. **Lista** las ofertas TIC indexadas, con su publicación de origen, plazo
    (cuando se puede deducir del texto) y el motivo por el que se consideran del
-   sector. Por defecto enseña solo Tenerife; el selector cambia a Canarias o a
-   toda España.
+   sector. Por defecto enseña Canarias + Tenerife + remoto; el selector reduce a
+   solo Tenerife o abre a toda España.
 2. **Verifica** un anuncio que te llega por cualquier vía: pegas el texto, el
    enlace o el identificador y lo compara con lo publicado en los boletines y en
    el tablón, además de señalar correos personales, pagos, urgencias y enlaces
@@ -21,6 +21,9 @@ La app hace tres cosas:
 3. **Acepta** cualquier oferta que encuentres en otro sitio con
    `node scripts/add-offer.mjs`: se guarda en el repositorio y pasa a ser una más
    de la lista, sin depender de que su portal publique un listado legible.
+4. **Orienta** con un directorio de 29 empresas tecnológicas de Canarias (isla,
+   web, página de empleo y redes) y marca cuáles tienen ofertas en la app ahora
+   mismo.
 
 La lista se puede exportar a CSV o JSON y las fechas de cierre a un calendario
 `.ics`; cada ficha tiene enlace propio (`#/oferta/<id>`) para guardarla o
@@ -72,9 +75,12 @@ npm run ingest     # descarga BOE, BOC, Cabildo y BOP de los últimos 90 días
 npm run dev        # desarrollo con recarga
 npm run build      # genera dist/ con los datos dentro
 npm run preview    # sirve dist/ (aquí el verificador puede cargar el corpus)
-npm test           # pruebas de clasificación, plazos, BOP y exportación (49, sin red)
+npm test           # pruebas de clasificación, plazos, BOP, exportación y empresas (74, sin red)
 npm run test:live  # comprueba que las cuatro fuentes siguen respondiendo
 npm run task:install  # tarea diaria de Windows que ejecuta npm run refresh
+
+# Directorio de empresas TIC (lista externa, CC0): relee el clon y escribe data/companies.json
+node scripts/sync-companies.mjs [ruta-al-clon]
 ```
 
 `npm run task:install` registra una tarea en el usuario actual (sin
@@ -206,6 +212,31 @@ Las fuentes que se consultan a mano (Función Pública del Gobierno de Canarias,
 Oferta de Empleo Público, SCE, sede del Cabildo y buscador del Estado) están en
 la pestaña **Fuentes**, con el motivo de no estar indexadas.
 
+## Empresas
+
+La pestaña **Empresas** es el otro lado del mostrador: las convocatorias dicen qué
+se publica, el directorio dice **a quién se le puede escribir** aunque no publique
+nada en un boletín. Son 29 empresas tecnológicas de Canarias con su isla, su página
+de empleo, su web y sus redes.
+
+- **Origen:** el proyecto [tech-companies-canarias](https://github.com/DanielRamosAcosta/tech-companies-canarias)
+  (licencia **CC0 1.0**), que se mantiene a mano en
+  `D:\Workspaces\Git-clones\tech-companies-canarias`. Ese clon es de terceros: no se
+  edita ni se commitea desde aquí.
+- **Cómo entra:** `node scripts/sync-companies.mjs` lee `src/companies.ts` (el
+  fichero de datos, no el README generado), limpia los `utm_*` de los enlaces y
+  escribe **`data/companies.json`**, que sí se versiona: la app compila y despliega
+  sin el clon. Se relee solo cuando interese; no entra en la ingesta diaria.
+- **Cruce con las ofertas:** cada tarjeta cuenta cuántas ofertas de la app citan esa
+  empresa como organismo. La comparación normaliza acentos, signos y forma jurídica
+  (`S.L.`, `Ltd.`, `Inc.`…), así que `SYSTEM 73, S.L.` encuentra a `System73 Ltd.`,
+  y exige palabras completas: `Lean` no casa con `Clean`. Hoy ninguna de las 29
+  tiene ofertas indexadas; el botón aparecerá solo cuando alguna publique en un
+  portal que ya se lee.
+- **Fallos visibles, no silenciosos:** si el formato de origen cambia, el script
+  falla y no escribe nada (mejor un error que un directorio a medias). Una empresa
+  con la llave mal indentada llegó a colarse en el origen; hay un test que lo cubre.
+
 ---
 
 ## Estructura
@@ -215,10 +246,12 @@ scripts/
   ingest.mjs            orquesta la descarga y escribe data/
   live-check.mjs        comprobación opcional de las cuatro fuentes reales
   install-task.ps1      tarea diaria de Windows (npm run refresh)
+  sync-companies.mjs    lee el clon de tech-companies-canarias y escribe data/companies.json
   lib/text.mjs          normalización, fechas, días hábiles
   lib/holidays.mjs      festivos de Canarias y Tenerife, por año y con fuente
   lib/classify.mjs      familias TIC, niveles, filtros de oferta/resultado
   lib/parse.mjs         plazas, acceso, grupo, titulación, plazo, nombres de plaza
+  lib/companies.mjs     lee src/companies.ts del clon, limpia utm y valida la lista
   lib/boe.mjs           adaptador BOE
   lib/boc.mjs           adaptador BOC
   lib/cabildo.mjs       adaptador Cabildo de Tenerife
@@ -233,15 +266,17 @@ scripts/
   lib/http.mjs          GET con reintentos, charset y caché en disco
 src/
   App.tsx               lista, filtros, exportación y navegación
-  components/           tarjeta, ficha, verificador, fuentes
+  components/           tarjeta, ficha, verificador, fuentes, empresas
   lib/format.ts         fechas, urgencia, etiquetas
   lib/verify.ts         identificadores, coincidencia por título y señales
   lib/export.ts         CSV, JSON y calendario .ics
+  lib/companies.ts      normaliza nombres y cruza empresas con ofertas
   lib/types.ts          modelo de datos
 public/data/corpus.json corpus para el verificador (generado, 180 días)
 data/offers.json        convocatorias TIC (generado)
 data/sources.json       fuentes y última ejecución (generado)
-test/                   pruebas de ingest, app, BOP, festivos y exportación
+data/companies.json     directorio TIC externo (generado por sync-companies, CC0)
+test/                   pruebas de ingest, app, BOP, festivos, empresas y exportación
 docs/                   fuentes verificadas y notas de mantenimiento
 ```
 

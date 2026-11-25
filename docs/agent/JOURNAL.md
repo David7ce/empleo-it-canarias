@@ -1,8 +1,25 @@
-# Journal — empleo-it-canarias
+# Journal - empleo-it-canarias
 
 Append-only, lo más nuevo primero.
 
-## 2026-11-23 (tarde) — Tecnoempleo: 309 ofertas TIC de Tenerife
+## 2026-11-25 - Directorio de empresas TIC (cuarta pestaña)
+
+- El dueño quiere integrar `tech-companies-canarias` (clon en `Git-clones`, CC0) en
+  la app. Se añade la pestaña **Empresas**: 29 empresas con isla, web, página de
+  empleo y redes, búsqueda y filtro por isla.
+- La lista entra por **`scripts/sync-companies.mjs`**, que parsea
+  `src/companies.ts` (Node no puede importar el TS por sus `const enum`) y escribe
+  `data/companies.json` con origen, commit y licencia. Limpia los `utm_*`. En el
+  origen hay una entrada con la llave a 4 espacios en vez de 2: se ancla al campo
+  `name`, no a la sangría, y hay test de regresión.
+- El cruce con las ofertas usa el organism normalizado (`src/lib/companies.ts`):
+  `SYSTEM 73, S.L.` encuentra a `System73 Ltd.`, `Lean` no casa con `Clean`.
+  Resultado de hoy: **0 de 29** empresas con ofertas indexadas; se dice en la vista
+  en vez de disimularlo. El botón de ofertas aparece solo cuando hay.
+- 9 pruebas nuevas (74 en total); build en verde; revisado en el navegador con
+  Playwright (pestaña, filtros, búsqueda y enlaces).
+
+## 2026-11-23 (tarde) - Tecnoempleo: 309 ofertas TIC de Tenerife
 
 - Por la mañana el portal estaba en mantenimiento (503); por la tarde volvió con
   315 ofertas para `pr=272`. Se adaptó `scripts/lib/tecnoempleo.mjs`: listado

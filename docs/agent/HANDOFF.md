@@ -5,8 +5,9 @@ Actualizado: 2026-11-23.
 ## Estado
 
 App funcionando de punta a punta, con **nueve fuentes** (cuatro de empleo público,
-dos portales privados de Tenerife, dos de empleo remoto y las ofertas a mano).
-`npx vitest run` (65 pruebas), `npm run build` y `node scripts/ingest.mjs` pasan.
+dos portales privados de Tenerife, dos de empleo remoto y las ofertas a mano) y
+**cuatro pestañas** (Ofertas, Empresas, Verificador, Fuentes).
+`npx vitest run` (74 pruebas), `npm run build` y `node scripts/ingest.mjs` pasan.
 
 Datos publicados: ventana **25 ago - 23 nov 2026** (90 días), **4.200
 publicaciones** en el corpus de verificación y **353 ofertas TIC** (5 BOE, 4 BOC, 4
@@ -17,6 +18,24 @@ corpus retiene **180 días**.
 con Tecnoempleo dentro ya hay cientos de ofertas de la isla, y esconder el remoto
 dejaría fuera puestos que se pueden desempeñar desde aquí. «Solo Tenerife» sigue a
 un clic.
+
+## Directorio de empresas (2026-11-25)
+
+- **Cuarta pestaña, Empresas:** 29 empresas tecnológicas de Canarias con isla, web,
+  página de empleo y redes. Salen de `tech-companies-canarias` (CC0 1.0), que vive
+  como clon en `D:\Workspaces\Git-clones\tech-companies-canarias` (no se edita ni
+  se commitea allí).
+- **`node scripts/sync-companies.mjs [clon]`** lee `src/companies.ts` —el fichero de
+  datos, no el README generado—, quita los `utm_*` y escribe `data/companies.json`
+  versionado, así que la app compila sin el clon. Comprueba el número y falla en vez
+  de escribir una lista a medias.
+- **Cruce con las ofertas:** cuenta las que citan la empresa como organismo, con el
+  nombre normalizado (acentos, signos y `S.L.`/`Ltd.`/`Inc.` fuera) y por palabras
+  completas. Hoy **0 de 29** tienen ofertas indexadas: la tarjeta lo dice y el botón
+  «N ofertas en la app» aparecerá solo cuando alguna publique en un portal leído.
+- **Verificado:** pestaña, 29 tarjetas, 10 en Gran Canaria, búsqueda por nombre,
+  enlaces de empleo y redes correctos, 74 pruebas en verde y build de producción.
+  La cifra de la lista (`29`) y su origen se muestran en el pie de la vista.
 
 ## Empleo privado y remoto (2026-11-23)
 

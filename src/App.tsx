@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import offersRaw from '../data/offers.json';
 import sourcesRaw from '../data/sources.json';
+import companiesRaw from '../data/companies.json';
 import type { CorpusItem, Offer, OffersPayload, Scope, SourceId, SourcesPayload } from './lib/types';
 import { downloadFile, exportFilename, toCsv, toIcs, toJson } from './lib/export';
 import { decodeCorpus, type CorpusPayload } from './lib/corpus';
@@ -19,13 +20,16 @@ import { OfferCard } from './components/OfferCard';
 import { OfferDetail } from './components/OfferDetail';
 import { Verifier } from './components/Verifier';
 import { SourcesView } from './components/SourcesView';
+import { CompaniesView } from './components/CompaniesView';
 import { ThemeToggle } from './components/ThemeToggle';
 import { IconAlert, IconCalendar, IconExternal, IconList, IconSearch, IconShield, IconUsers } from './components/Icons';
+import type { CompaniesPayload } from './lib/companies';
 
 const payload = offersRaw as unknown as OffersPayload;
 const sources = sourcesRaw as unknown as SourcesPayload;
+const companies = companiesRaw as unknown as CompaniesPayload;
 
-type View = 'ofertas' | 'verificador' | 'fuentes';
+type View = 'ofertas' | 'empresas' | 'verificador' | 'fuentes';
 type StatusFilter = 'vigentes' | 'todas' | 'pronto';
 type LevelFilter = 'todas' | 'claras';
 type ScopeFilter = 'tenerife' | 'canarias' | 'todas';
@@ -93,6 +97,21 @@ export function App() {
   const closeOffer = () => {
     setSelected(null);
     history.replaceState(null, '', `${window.location.pathname}${window.location.search}`);
+  };
+
+  /**
+   * "Ver ofertas" desde el directorio de empresas: se limpian los filtros que
+   * podrían esconder lo que la tarjeta acaba de contar (ámbito, estado, nivel,
+   * fuente y familia) y se busca el nombre. Así el número y la lista coinciden.
+   */
+  const seeCompanyOffers = (companyName: string) => {
+    setQuery(companyName);
+    setSourceFilter(new Set(ALL_SOURCES));
+    setFamilyFilter(new Set());
+    setStatus('todas');
+    setLevel('todas');
+    setScope('todas');
+    setView('ofertas');
   };
 
   const exportAs = (kind: 'csv' | 'json' | 'ics') => {
@@ -281,6 +300,10 @@ export function App() {
         <button type="button" className={view === 'ofertas' ? 'active' : ''} onClick={() => setView('ofertas')}>
           <IconList width={16} height={16} /> Ofertas
           <span className="count">{payload.offers.length}</span>
+        </button>
+        <button type="button" className={view === 'empresas' ? 'active' : ''} onClick={() => setView('empresas')}>
+          <IconUsers width={16} height={16} /> Empresas
+          <span className="count">{companies.count}</span>
         </button>
         <button type="button" className={view === 'verificador' ? 'active' : ''} onClick={() => setView('verificador')}>
           <IconSearch width={16} height={16} /> Verificador
@@ -531,6 +554,10 @@ export function App() {
             .
           </p>
         </main>
+      )}
+
+      {view === 'empresas' && (
+        <CompaniesView payload={companies} offers={payload.offers} onSeeOffers={seeCompanyOffers} />
       )}
 
       {view === 'verificador' && (

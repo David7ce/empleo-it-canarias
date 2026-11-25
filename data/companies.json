@@ -1,0 +1,691 @@
+{
+  "generatedAt": "2026-11-25T00:58:01.747Z",
+  "source": {
+    "repo": "https://github.com/DanielRamosAcosta/tech-companies-canarias",
+    "commit": "7d5605d",
+    "license": "CC0-1.0",
+    "file": "src/companies.ts"
+  },
+  "count": 29,
+  "companies": [
+    {
+      "name": "2Coders",
+      "website": "https://2coders.com/",
+      "hiringFrom": [
+        "Gran Canaria"
+      ],
+      "jobPage": "https://2coders.com/work-with-us/",
+      "socials": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/2Coders"
+        },
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/2coders/"
+        },
+        {
+          "type": "Linkedin",
+          "url": "https://es.linkedin.com/company/2coders"
+        }
+      ]
+    },
+    {
+      "name": "Acid Tango",
+      "website": "https://acidtango.com/",
+      "hiringFrom": [
+        "Tenerife"
+      ],
+      "jobPage": "https://www.linkedin.com/company/acid-tango/jobs/",
+      "socials": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/Acid-Tango-101103077972357"
+        },
+        {
+          "type": "Github",
+          "url": "https://github.com/acidtango"
+        },
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/acidtango"
+        },
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/acid-tango"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/acidtango"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/channel/UCFqkwvYiCRR3dupcxvbNOGA"
+        }
+      ]
+    },
+    {
+      "name": "Arte Consultores",
+      "website": "https://arte.dev/index-es.html",
+      "hiringFrom": [
+        "Tenerife"
+      ],
+      "jobPage": "https://arte.dev/trabajo.html",
+      "socials": [
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/artedev"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/arte_dev"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/channel/UCAEdAn0If7IN_xVBgrZftaw"
+        }
+      ]
+    },
+    {
+      "name": "Avantic",
+      "website": "http://www.avantic.net/",
+      "hiringFrom": [
+        "Tenerife"
+      ],
+      "jobPage": "https://www.linkedin.com/company/avantic-estudio-de-ingenieros/jobs",
+      "socials": [
+        {
+          "type": "Github",
+          "url": "https://github.com/avantic"
+        },
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/avantic-estudio-de-ingenieros"
+        }
+      ]
+    },
+    {
+      "name": "Conectatec",
+      "website": "https://www.conectatec.com/",
+      "hiringFrom": [
+        "Tenerife"
+      ],
+      "jobPage": "https://www.linkedin.com/company/conectatec/jobs",
+      "socials": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/conectatectf"
+        },
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/conectatec"
+        },
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/conectatec"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/user/seoconectatec"
+        }
+      ]
+    },
+    {
+      "name": "Ecommium",
+      "website": "https://ecommium.com/",
+      "hiringFrom": [
+        "Gran Canaria"
+      ],
+      "jobPage": "https://ecommium.com/unete-al-equipo",
+      "socials": [
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/ecommium-ecommerce"
+        }
+      ]
+    },
+    {
+      "name": "edataconsulting",
+      "website": "https://edataconsulting.es/",
+      "hiringFrom": [
+        "Gran Canaria"
+      ],
+      "jobPage": "https://people.edataconsulting.es/",
+      "socials": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/edataconsulting"
+        },
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/edataconsulting/"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/edataconsulting"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/channel/UCEEixyMsLJPw7-v_gtkSDrw"
+        }
+      ]
+    },
+    {
+      "name": "Expero",
+      "website": "https://www.experoinc.com/",
+      "hiringFrom": [
+        "Tenerife"
+      ],
+      "jobPage": "https://www.experoinc.com/about/careers",
+      "socials": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/experoinc"
+        },
+        {
+          "type": "Github",
+          "url": "https://github.com/experoinc"
+        },
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/experoinc"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/experoinc"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/channel/UCSpX7JV7sC-mH46oM09n_Nw"
+        }
+      ]
+    },
+    {
+      "name": "Glotio",
+      "website": "https://glotio.com/",
+      "hiringFrom": [
+        "Gran Canaria"
+      ],
+      "jobPage": "https://www.linkedin.com/company/glotio/jobs",
+      "socials": [
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/glotio"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/Glotio1"
+        }
+      ]
+    },
+    {
+      "name": "HolaSoft",
+      "website": "https://www.holasoft.es/",
+      "hiringFrom": [
+        "Tenerife"
+      ],
+      "jobPage": "https://www.linkedin.com/company/holasoft/jobs",
+      "socials": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/HolaSoft.tpv.erp"
+        },
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/holasoft"
+        }
+      ]
+    },
+    {
+      "name": "HYVE",
+      "website": "https://www.hyve.net/",
+      "hiringFrom": [
+        "Gran Canaria"
+      ],
+      "jobPage": "https://www.hyve.net/en/careers",
+      "socials": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/hyvetheinnovationcompany"
+        },
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/hyve_innovation"
+        },
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/hyve-ag"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/hyve_innovation"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/channel/UCnazwh6SE2Rex_J2982kyTQ"
+        }
+      ]
+    },
+    {
+      "name": "Ingenium Ventures",
+      "website": "https://www.ingeniumventures.com/",
+      "hiringFrom": [
+        "Tenerife"
+      ],
+      "jobPage": "https://www.ingeniumventures.com/talento",
+      "socials": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/IngeniumVentures"
+        },
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/ingenium-ventures"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/ingeniumv"
+        }
+      ]
+    },
+    {
+      "name": "Intelequia",
+      "website": "https://intelequia.com/",
+      "hiringFrom": [
+        "Tenerife"
+      ],
+      "jobPage": "https://intelequia.com/social/empleos",
+      "socials": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/Intelequia"
+        },
+        {
+          "type": "Github",
+          "url": "https://github.com/intelequia"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/intelequia"
+        }
+      ]
+    },
+    {
+      "name": "Lean Mind",
+      "website": "https://leanmind.es/",
+      "hiringFrom": [
+        "Tenerife"
+      ],
+      "jobPage": "https://leanmind.es/es/empleo",
+      "socials": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/Lean-Mind-106484421092863"
+        },
+        {
+          "type": "Github",
+          "url": "https://github.com/lean-mind"
+        },
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/leanfulness_es"
+        },
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/leanfulness"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/leanfulness_es"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/channel/UCW16ot2jRfF3LgUSCEiGd8g"
+        }
+      ]
+    },
+    {
+      "name": "MHP Software",
+      "website": "http://mhp-solution-group.es/",
+      "hiringFrom": [
+        "Tenerife"
+      ],
+      "jobPage": "https://www.infojobs.net/mhp-software-sl/em-i98555454495549777280322013095644317473/ofertas",
+      "socials": [
+        {
+          "type": "Github",
+          "url": "https://github.com/mhpes"
+        },
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/mhp-software-s-l-/"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/mhpsoftware"
+        }
+      ]
+    },
+    {
+      "name": "Omnia Infosys",
+      "website": "https://omniainfosys.com/",
+      "hiringFrom": [
+        "Tenerife"
+      ],
+      "jobPage": "https://www.linkedin.com/company/omnia-infosys-slu/jobs/",
+      "socials": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/Omnia-Infosys-126364607419620"
+        },
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/omnia-infosys-slu"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/OmniaInfosys"
+        }
+      ]
+    },
+    {
+      "name": "Open Canarias",
+      "website": "https://www.opencanarias.com/",
+      "hiringFrom": [
+        "Tenerife"
+      ],
+      "jobPage": "https://www.linkedin.com/company/open-canarias-sl/jobs",
+      "socials": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/opencanarias"
+        },
+        {
+          "type": "Github",
+          "url": "https://github.com/opencanarias"
+        },
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/open-canarias-sl"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/OpenCanarias"
+        }
+      ]
+    },
+    {
+      "name": "Prodanet",
+      "website": "https://www.prodanet.com/",
+      "hiringFrom": [
+        "Tenerife"
+      ],
+      "jobPage": "https://www.linkedin.com/company/prodanet/jobs",
+      "socials": [
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/prodanet"
+        }
+      ]
+    },
+    {
+      "name": "Proyectran",
+      "website": "https://www.proyectran.com/",
+      "hiringFrom": [
+        "Tenerife"
+      ],
+      "jobPage": "https://www.linkedin.com/company/proyectran/jobs",
+      "socials": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/Proyectran"
+        },
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/proyectran"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/Proyectran"
+        }
+      ]
+    },
+    {
+      "name": "Secret Source",
+      "website": "https://www.secret-source.eu/",
+      "hiringFrom": [
+        "Gran Canaria"
+      ],
+      "jobPage": "https://careers.secret-source.eu/",
+      "socials": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/secretsource"
+        },
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/secret_source.eu"
+        },
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/secret-source"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/SecretSourceEU"
+        }
+      ]
+    },
+    {
+      "name": "Sirokko Open Source Solutions",
+      "website": "https://www.sirokko.es/",
+      "hiringFrom": [
+        "Gran Canaria"
+      ],
+      "jobPage": "https://www.linkedin.com/company/sirokko-open-source-solutions-s-l-/jobs/",
+      "socials": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/SirokkoOSS"
+        },
+        {
+          "type": "Github",
+          "url": "https://github.com/sirokko"
+        },
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/sirokko-open-source-solutions-s-l-/"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/sirokkooss"
+        }
+      ]
+    },
+    {
+      "name": "Sngular",
+      "website": "https://www.sngular.com/es/",
+      "hiringFrom": [
+        "Remoto"
+      ],
+      "jobPage": "https://www.sngular.com/es/talento",
+      "socials": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/SngularPeople"
+        },
+        {
+          "type": "Github",
+          "url": "https://github.com/sngular"
+        },
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/sngular_team/"
+        },
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/sngular/"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://x.com/sngular"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/channel/UCJDkEoAAZclorR4jEF9Kv3Q"
+        }
+      ]
+    },
+    {
+      "name": "Squaads",
+      "website": "https://squaads.com/",
+      "hiringFrom": [
+        "Gran Canaria"
+      ],
+      "jobPage": "https://www.linkedin.com/company/squaads/jobs/",
+      "socials": [
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/squaads/"
+        }
+      ]
+    },
+    {
+      "name": "System73 Ltd.",
+      "website": "https://system73.com/",
+      "hiringFrom": [
+        "Tenerife"
+      ],
+      "jobPage": "https://system73.com/careers",
+      "socials": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/system73limited"
+        },
+        {
+          "type": "Github",
+          "url": "https://github.com/system73"
+        },
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/system-73"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/system73limited"
+        }
+      ]
+    },
+    {
+      "name": "TecAlliance",
+      "website": "https://www.tecalliance.net/",
+      "hiringFrom": [
+        "Tenerife"
+      ],
+      "jobPage": "https://www.tecalliance.net/en/career",
+      "socials": [
+        {
+          "type": "Facebook",
+          "url": "facebook.com/TecAlliance"
+        },
+        {
+          "type": "Instagram",
+          "url": "https://www.instagram.com/tecalliance"
+        },
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/tecalliance"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/TecAlliance"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/channel/UC_b7gPw0OabQ3b2CDTtdFnw"
+        }
+      ]
+    },
+    {
+      "name": "Técnicas Competitivas",
+      "website": "https://www.tecnicascompetitivas.com/",
+      "hiringFrom": [
+        "Tenerife",
+        "Gran Canaria"
+      ],
+      "jobPage": "https://www.linkedin.com/company/tecnicas-competitivas/jobs",
+      "socials": [
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/tecnicas-competitivas"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/TecnicasTCSA"
+        }
+      ]
+    },
+    {
+      "name": "The Agile Monkeys",
+      "website": "https://www.theagilemonkeys.com/",
+      "hiringFrom": [
+        "Gran Canaria"
+      ],
+      "jobPage": "https://www.linkedin.com/company/theagilemonkeys/jobs",
+      "socials": [
+        {
+          "type": "Facebook",
+          "url": "https://www.facebook.com/TheAgileMonkeys"
+        },
+        {
+          "type": "Github",
+          "url": "https://github.com/theam"
+        },
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/theagilemonkeys"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/theagilemonkeys"
+        }
+      ]
+    },
+    {
+      "name": "Ultebra",
+      "website": "https://www.ultebra.eu/",
+      "hiringFrom": [
+        "Tenerife"
+      ],
+      "jobPage": "https://www.ultebra.eu/#join",
+      "socials": [
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/ultebra-solutions-s-l"
+        },
+        {
+          "type": "Twitter",
+          "url": "https://twitter.com/ultebra"
+        }
+      ]
+    },
+    {
+      "name": "XalDigital",
+      "website": "https://www.xaldigital.com/",
+      "hiringFrom": [
+        "Tenerife"
+      ],
+      "jobPage": "https://www.linkedin.com/company/xal-digital/jobs",
+      "socials": [
+        {
+          "type": "Linkedin",
+          "url": "https://www.linkedin.com/company/xal-digital"
+        },
+        {
+          "type": "YouTube",
+          "url": "https://www.youtube.com/channel/UCmC9ZbHwg_5Jff9QNRoRofw"
+        }
+      ]
+    }
+  ]
+}

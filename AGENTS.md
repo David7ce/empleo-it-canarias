@@ -17,19 +17,29 @@ empaquetan/sirven como estáticos.
 ```bash
 npm install
 npm run ingest     # red; escribe data/ y public/data/corpus.json (90 días)
-npm test           # 62 pruebas; no usa red
+npm test           # 74 pruebas; no usa red
 npm run test:live  # red; comprueba las fuentes reales
 npm run build      # tsc + vite -> dist/
 npm run preview    # sirve dist/ (necesario para el verificador)
 npm run task:install  # tarea diaria de Windows (npm run refresh)
 node scripts/add-offer.mjs --title "…" --url "https://…"   # oferta a mano
+node scripts/sync-companies.mjs [ruta-al-clon]             # data/companies.json desde el clon
 ```
 
 ## Reglas del repositorio
 
 - **Los datos son generados.** No editar a mano `data/offers.json`,
-  `data/sources.json`, `public/data/corpus.json` ni `dist/`: se sobrescriben.
-  Se regeneran con `npm run ingest` y `npm run build`.
+  `data/sources.json`, `data/companies.json`, `public/data/corpus.json` ni
+  `dist/`: se sobrescriben. Se regeneran con `npm run ingest`, `npm run build` y
+  `node scripts/sync-companies.mjs`.
+- **El directorio de empresas es de terceros.** `data/companies.json` sale de
+  `tech-companies-canarias` (CC0 1.0), que vive como clon en
+  `D:\Workspaces\Git-clones\tech-companies-canarias`: ese clon no se edita, no se
+  commitea y no se pushea desde aquí. El JSON sí se versiona, para que la app
+  compile sin el clon; se relee solo cuando se quiera.
+- **Los nombres se comparan normalizados** (`src/lib/companies.ts`): sin acentos,
+  sin signos y sin forma jurídica, y por palabras completas. Un cruce que no
+  aparece es un dato, no un fallo: la lista y las ofertas son independientes.
 - **Los festivos son datos verificados, no una regla.** Si se añade un año,
   hacerlo en `scripts/lib/holidays.mjs` con su resolución del BOE/BOC. Si un año
   falta, el cálculo debe degradar a «estimado», nunca inventar una fecha.
@@ -65,4 +75,5 @@ node scripts/add-offer.mjs --title "…" --url "https://…"   # oferta a mano
 | Ofertas añadidas a mano | `scripts/lib/manual.mjs` + `scripts/add-offer.mjs` |
 | Verificación de un anuncio pegado | `src/lib/verify.ts` |
 | Exportación CSV/JSON/ICS | `src/lib/export.ts` |
+| Directorio de empresas y cruce con ofertas | `scripts/lib/companies.mjs` (lectura) + `src/lib/companies.ts` (normalización y cruce) |
 | Corpus compacto (filas) | `scripts/ingest.mjs` + `src/lib/corpus.ts` |
