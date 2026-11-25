@@ -1,7 +1,8 @@
 # AGENTS.md — empleo-it-canarias
 
 Punto de entrada para cualquier agente que toque este repositorio. Lee también
-[`README.md`](README.md) y [`docs/agent/HANDOFF.md`](docs/agent/HANDOFF.md).
+[`README.md`](README.md). El trabajo abierto está en el ROADMAP central de
+AgenticHub; el HANDOFF del repo es archivo.
 
 ## Qué es
 
