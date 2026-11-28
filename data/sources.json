@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-26T16:40:44.065Z",
+  "generatedAt": "2026-11-27T23:56:33.015Z",
   "sources": [
     {
       "id": "boe",
@@ -134,19 +134,19 @@
     }
   ],
   "report": {
-    "generatedAt": "2026-11-26T16:40:44.065Z",
+    "generatedAt": "2026-11-27T23:56:33.015Z",
     "window": {
       "days": 90,
-      "from": "2026-08-29",
-      "to": "2026-11-26"
+      "from": "2026-08-30",
+      "to": "2026-11-27"
     },
     "sources": {
       "boe": {
         "ok": true,
-        "ms": 5124,
+        "ms": 7232,
         "days": 77,
         "daysWithoutBulletin": 13,
-        "items": 2435,
+        "items": 2466,
         "itCandidates": 5,
         "textFetched": 13,
         "errors": [],
@@ -154,7 +154,7 @@
       },
       "boc": {
         "ok": true,
-        "ms": 1377,
+        "ms": 1178,
         "bulletins": 61,
         "items": 972,
         "itCandidates": 4,
@@ -165,7 +165,7 @@
       },
       "cabildo": {
         "ok": true,
-        "ms": 23,
+        "ms": 19,
         "items": 32,
         "itCandidates": 4,
         "errors": [],
@@ -173,17 +173,17 @@
       },
       "bop": {
         "ok": true,
-        "ms": 394,
-        "days": 40,
-        "daysWithoutBulletin": 50,
-        "items": 1440,
-        "employmentItems": 250,
+        "ms": 733,
+        "days": 41,
+        "daysWithoutBulletin": 49,
+        "items": 1478,
+        "employmentItems": 258,
         "offers": 3,
         "errors": []
       },
       "emplea": {
         "ok": true,
-        "ms": 2101,
+        "ms": 2129,
         "items": 144,
         "pages": 13,
         "details": 144,
@@ -193,7 +193,7 @@
       },
       "remotive": {
         "ok": true,
-        "ms": 14,
+        "ms": 13,
         "items": 15,
         "kept": 5,
         "errors": [],
@@ -201,7 +201,7 @@
       },
       "tecnoempleo": {
         "ok": true,
-        "ms": 2561,
+        "ms": 2578,
         "items": 309,
         "pages": 11,
         "errors": [
@@ -211,7 +211,7 @@
       },
       "wwr": {
         "ok": true,
-        "ms": 27,
+        "ms": 29,
         "items": 25,
         "kept": 21,
         "errors": [],
@@ -229,7 +229,7 @@
     "errors": []
   },
   "cache": {
-    "hits": 556,
-    "misses": 77
+    "hits": 555,
+    "misses": 78
   }
 }
