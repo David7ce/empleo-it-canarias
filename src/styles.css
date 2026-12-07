@@ -1867,3 +1867,81 @@ blockquote {
   color: var(--muted);
   font-size: 0.82rem;
 }
+
+/* ---------- Ajustes de ancho (7 dic) ----------
+   Una rejilla sin columnas explícitas toma el ancho de su contenido más ancho:
+   en móvil, la fila de fuentes empujaba toda la página a 660 px. */
+
+.filters {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.chip-group,
+.result-actions {
+  flex-wrap: wrap;
+}
+
+.filter-row > * {
+  min-width: 0;
+}
+
+.filter-row select {
+  max-width: 100%;
+}
+
+.list-more {
+  display: flex;
+  justify-content: center;
+  margin: 6px 0 22px;
+}
+
+@media (max-width: 620px) {
+  /* Las cuatro cifras en una fila compacta: la lista empieza antes. */
+  .stats {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .stat {
+    padding: 8px 8px;
+  }
+
+  .stat-value {
+    font-size: 1.1rem;
+  }
+
+  .stat-label {
+    font-size: 0.66rem;
+    line-height: 1.2;
+  }
+
+  .tabs {
+    scrollbar-width: none;
+  }
+
+  .tabs::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Filtros secundarios: siempre a la vista en escritorio, plegados en móvil. */
+.filters-more {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+
+.filters-toggle {
+  display: none;
+}
+
+@media (max-width: 620px) {
+  .filters-toggle {
+    display: inline-flex;
+    justify-self: start;
+  }
+
+  .filters-more:not(.open) {
+    display: none;
+  }
+}

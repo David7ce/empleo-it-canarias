@@ -52,6 +52,9 @@ function inScope(value: Scope, filter: ScopeFilter) {
 }
 type SortMode = 'recientes' | 'plazo' | 'plazas';
 
+/** Tarjetas por tanda en la lista de ofertas. */
+const LIST_PAGE = 40;
+
 const ALL_SOURCES: SourceId[] = ['boe', 'boc', 'cabildo', 'bop', 'emplea', 'tecnoempleo', 'remotive', 'wwr', 'manual'];
 
 export function App() {
@@ -218,6 +221,14 @@ export function App() {
     });
   }, [baseSet, query, familyFilter, status, sort, today]);
 
+  // La lista se pinta por tandas: 350 tarjetas de golpe eran ~10 000 nodos y
+  // 100 000 px de página en móvil. Cada cambio de filtros vuelve a la primera.
+  const [shown, setShown] = useState(LIST_PAGE);
+  // En móvil los filtros secundarios se pliegan tras la búsqueda; en escritorio
+  // el CSS los muestra siempre y el botón no se ve.
+  const [filtersOpen, setFiltersOpen] = useState(false);
+  useEffect(() => setShown(LIST_PAGE), [filtered]);
+
   const hiddenByScope = useMemo(() => {
     if (scope === 'todas') return 0;
     return payload.offers.filter(
@@ -285,7 +296,7 @@ export function App() {
           </span>
           <div>
             <h1>Empleo TIC Canarias</h1>
-            <p>Convocatorias públicas del BOE, BOC, Cabildo y BOP · empleo privado de Tenerife y remoto</p>
+            <p>Convocatorias públicas del BOE, BOC, Cabildo y BOP · empleo privado TIC en Canarias y remoto</p>
           </div>
         </div>
         <div className="header-tools">
@@ -354,6 +365,17 @@ export function App() {
               />
             </div>
 
+            <button
+              type="button"
+              className="btn btn-ghost filters-toggle"
+              onClick={() => setFiltersOpen((open) => !open)}
+              aria-expanded={filtersOpen}
+              aria-controls="filters-more"
+            >
+              {filtersOpen ? 'Ocultar filtros' : 'Más filtros'}
+            </button>
+
+            <div id="filters-more" className={`filters-more ${filtersOpen ? 'open' : ''}`}>
             <div className="filter-row">
               <div className="chip-group" role="group" aria-label="Fuente">
                 {ALL_SOURCES.map((id) => (
@@ -438,6 +460,7 @@ export function App() {
                 </div>
               </div>
             )}
+            </div>
           </section>
 
           <div className="result-bar">
@@ -486,9 +509,16 @@ export function App() {
           </div>
 
           <div className="offer-list">
-            {filtered.map((offer) => (
+            {filtered.slice(0, shown).map((offer) => (
               <OfferCard key={offer.id} offer={offer} onOpen={openOffer} today={today} />
             ))}
+            {filtered.length > shown && (
+              <div className="list-more">
+                <button type="button" className="btn btn-ghost" onClick={() => setShown((n) => n + LIST_PAGE)}>
+                  Mostrar {Math.min(LIST_PAGE, filtered.length - shown)} más · quedan {filtered.length - shown}
+                </button>
+              </div>
+            )}
             {filtered.length === 0 && (
               <div className="empty">
                 <IconCalendar width={28} height={28} />
