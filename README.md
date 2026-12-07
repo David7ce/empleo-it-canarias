@@ -91,6 +91,15 @@ equipo está apagado a las 08:00. Opciones del script: `-Hour`/`-Minute`,
 `-LogonDelayMinutes` y `-NoLogon` (solo el diario). Se quita con
 `npm run task:remove`.
 
+`npm run refresh` termina con `scripts/commit-data.mjs --push`: hace commit solo
+de los tres ficheros generados (`data/offers.json`, `data/sources.json`,
+`public/data/corpus.json`) y lo publica. Los datos se versionan a propósito: la
+ingesta parte de la ejecución anterior (`firstSeenAt`, ofertas que ya salieron de
+su fuente), así que git es su historial y su copia. No hace nada fuera de `main` ni
+durante un merge o rebase, no toca lo que haya preparado el dueño, y solo hace push
+si todos los commits sin publicar son de datos; si hay trabajo propio sin publicar,
+el commit queda en local y el push es del dueño.
+
 Opciones de ingesta:
 
 ```bash

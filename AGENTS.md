@@ -22,14 +22,14 @@ npm test           # 74 pruebas; no usa red
 npm run test:live  # red; comprueba las fuentes reales
 npm run build      # tsc + vite -> dist/
 npm run preview    # sirve dist/ (necesario para el verificador)
-npm run task:install  # tarea diaria de Windows (npm run refresh)
+npm run task:install  # tarea diaria de Windows (npm run refresh: ingesta, build y commit+push de los datos)
 node scripts/add-offer.mjs --title "…" --url "https://…"   # oferta a mano
 node scripts/sync-companies.mjs [ruta-al-clon]             # data/companies.json desde el clon
 ```
 
 ## Reglas del repositorio
 
-- **Los datos son generados.** No editar a mano `data/offers.json`,
+- **Los datos son generados** y los commitea `npm run refresh` (`scripts/commit-data.mjs`); no hacer commits de datos a mano. No editar a mano `data/offers.json`,
   `data/sources.json`, `data/companies.json`, `public/data/corpus.json` ni
   `dist/`: se sobrescriben. Se regeneran con `npm run ingest`, `npm run build` y
   `node scripts/sync-companies.mjs`.

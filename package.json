@@ -13,7 +13,7 @@
     "task:install": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/install-task.ps1",
     "task:remove": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/install-task.ps1 -Uninstall",
     "ingest": "node scripts/ingest.mjs",
-    "refresh": "npm run ingest && npm run build"
+    "refresh": "npm run ingest && npm run build && node scripts/commit-data.mjs --push"
   },
   "dependencies": {
     "react": "^19.2.5",
