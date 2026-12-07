@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T16:51:12.729Z",
+  "generatedAt": "2026-12-07T18:15:10.223Z",
   "sources": [
     {
       "id": "boe",
@@ -134,7 +134,7 @@
     }
   ],
   "report": {
-    "generatedAt": "2026-12-07T16:51:12.729Z",
+    "generatedAt": "2026-12-07T18:15:10.223Z",
     "window": {
       "days": 90,
       "from": "2026-09-09",
@@ -143,7 +143,7 @@
     "sources": {
       "boe": {
         "ok": true,
-        "ms": 7139,
+        "ms": 7808,
         "days": 77,
         "daysWithoutBulletin": 13,
         "items": 2543,
@@ -154,7 +154,7 @@
       },
       "boc": {
         "ok": true,
-        "ms": 1042,
+        "ms": 1092,
         "bulletins": 54,
         "items": 879,
         "itCandidates": 4,
@@ -165,7 +165,7 @@
       },
       "cabildo": {
         "ok": true,
-        "ms": 16,
+        "ms": 14,
         "items": 32,
         "itCandidates": 4,
         "errors": [],
@@ -173,7 +173,7 @@
       },
       "bop": {
         "ok": true,
-        "ms": 532,
+        "ms": 270,
         "days": 41,
         "daysWithoutBulletin": 49,
         "items": 1486,
@@ -183,7 +183,7 @@
       },
       "emplea": {
         "ok": true,
-        "ms": 2109,
+        "ms": 2163,
         "items": 144,
         "pages": 13,
         "details": 144,
@@ -201,7 +201,7 @@
       },
       "tecnoempleo": {
         "ok": true,
-        "ms": 2656,
+        "ms": 2506,
         "items": 309,
         "pages": 11,
         "errors": [
@@ -211,7 +211,7 @@
       },
       "wwr": {
         "ok": true,
-        "ms": 18,
+        "ms": 24,
         "items": 25,
         "kept": 21,
         "errors": [],
@@ -219,7 +219,7 @@
       },
       "manual": {
         "ok": true,
-        "ms": 3,
+        "ms": 1,
         "items": 0,
         "itCandidates": 0,
         "errors": [],
@@ -229,7 +229,7 @@
     "errors": []
   },
   "cache": {
-    "hits": 537,
-    "misses": 79
+    "hits": 539,
+    "misses": 77
   }
 }
