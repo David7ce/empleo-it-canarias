@@ -198,3 +198,36 @@ describe('Ofertas añadidas a mano', () => {
     expect(offers[0].source).toBe('manual');
   });
 });
+
+describe('Tecnoempleo por provincias', () => {
+  it('reads both provinces, tags their scope and keeps an offer listed twice once', async () => {
+    const { collectTecnoempleo, TECNOEMPLEO_PROVINCES } = await import('../scripts/lib/tecnoempleo.mjs');
+    const html = fixture('tecnoempleo-list.html');
+    const requested = [];
+    const cache = { get: (url, load) => load() };
+    // Same listing for both provinces: every Las Palmas card is a duplicate.
+    const fetchPage = async (url) => { requested.push(url); return url.includes('pagina=') ? '' : html; };
+    const { offers, corpus, stats } = await collectTecnoempleo({ cache, fetchPage, pause: async () => {}, provinces: TECNOEMPLEO_PROVINCES });
+    expect(TECNOEMPLEO_PROVINCES.map((p) => p.scope)).toEqual(['tenerife', 'canarias']);
+    expect(requested.some((u) => u.endsWith('/las-palmas'))).toBe(true);
+    expect(offers.length).toBeGreaterThan(0);
+    expect(offers.every((o) => o.scope === 'tenerife')).toBe(true);
+    expect(new Set(offers.map((o) => o.officialId)).size).toBe(offers.length);
+    expect(corpus.length).toBe(offers.length);
+    expect(stats.byProvince['las-palmas']).toBe(0);
+  });
+
+  it('a Las Palmas offer carries scope canarias and its province, and a failing province does not stop the rest', async () => {
+    const { collectTecnoempleo, TECNOEMPLEO_PROVINCES } = await import('../scripts/lib/tecnoempleo.mjs');
+    const html = fixture('tecnoempleo-list.html');
+    const cache = { get: (url, load) => load() };
+    const fetchPage = async (url) => {
+      if (url.includes('sta.-cruz')) throw new Error('503');
+      return url.includes('pagina=') ? '' : html;
+    };
+    const { offers, stats } = await collectTecnoempleo({ cache, fetchPage, pause: async () => {}, provinces: TECNOEMPLEO_PROVINCES });
+    expect(stats.errors[0]).toMatch(/503/);
+    expect(offers.length).toBeGreaterThan(0);
+    expect(offers[0]).toMatchObject({ scope: 'canarias', place: 'Provincia de Las Palmas' });
+  });
+});

@@ -11,21 +11,38 @@
  *
  * `pr=272` es el código de provincia de Santa Cruz de Tenerife; el listado cubre
  * la provincia entera, no solo la capital.
+ *
+ * Desde el 7 dic también se lee la provincia de Las Palmas (Gran Canaria,
+ * Lanzarote y Fuerteventura), con ámbito `canarias`: sale con el filtro
+ * «Canarias», no con «Solo Tenerife». Una oferta publicada en las dos provincias
+ * se queda con la primera (Tenerife).
  */
 import { get, sleep } from './http.mjs';
 import { collapse, decodeEntities, excerpt, htmlToText, normalize } from './text.mjs';
 
-const BASE = 'https://www.tecnoempleo.com/ofertas-trabajo/sta.-cruz-de-tenerife';
+const ROOT = 'https://www.tecnoempleo.com/ofertas-trabajo';
 const MAX_PAGES = 14;
+
+/** Provincias leídas, en orden: la primera gana si una oferta sale en dos. */
+export const TECNOEMPLEO_PROVINCES = [
+  { slug: 'sta.-cruz-de-tenerife', name: 'Santa Cruz de Tenerife', scope: 'tenerife' },
+  { slug: 'las-palmas', name: 'Las Palmas', scope: 'canarias' },
+];
+const BASE = `${ROOT}/${TECNOEMPLEO_PROVINCES[0].slug}`;
+
+export function provinceUrl(province, page = 1) {
+  const base = `${ROOT}/${province.slug}`;
+  return page === 1 ? base : `${base}?pagina=${page}`;
+}
 
 export const TECNOEMPLEO_SOURCE = {
   id: 'tecnoempleo',
   label: 'Tecnoempleo',
-  longLabel: 'Tecnoempleo · informática y telecomunicaciones en Santa Cruz de Tenerife',
+  longLabel: 'Tecnoempleo · informática y telecomunicaciones en Canarias',
   url: BASE,
-  api: `${BASE}?pagina=N`,
-  scope: 'Santa Cruz de Tenerife · sector TIC',
-  what: 'Ofertas de empleo de informática y telecomunicaciones publicadas para la provincia de Santa Cruz de Tenerife.',
+  api: `${ROOT}/{provincia}?pagina=N`,
+  scope: 'Provincias de Santa Cruz de Tenerife y Las Palmas · sector TIC',
+  what: 'Ofertas de empleo de informática y telecomunicaciones publicadas para las dos provincias canarias.',
   method: 'HTML del listado paginado (?pagina=N); la tarjeta trae empresa, fecha, modalidad y extracto',
   caveat:
     'El portal no publica plazo de solicitud: las ofertas aparecen mientras están activas y se enlaza a cada una. La fecha es la de publicación que muestra la tarjeta. Al ser un portal exclusivo del sector, la clasificación TIC viene del propio portal y no de un análisis del texto.',
@@ -96,77 +113,91 @@ export function parseTecnoempleoPage(html) {
   return items;
 }
 
-export async function collectTecnoempleo({ cache, log = () => {}, maxPages = MAX_PAGES } = {}) {
-  const stats = { items: 0, pages: 0, errors: [] };
+export async function collectTecnoempleo({
+  cache,
+  log = () => {},
+  maxPages = MAX_PAGES,
+  provinces = TECNOEMPLEO_PROVINCES,
+  fetchPage = (url) => get(url).then((response) => response.body),
+  pause = () => sleep(200),
+} = {}) {
+  const stats = { items: 0, pages: 0, errors: [], byProvince: {} };
   const offers = [];
   const corpus = [];
   const seen = new Set();
   const today = new Date().toISOString().slice(0, 10);
 
-  for (let page = 1; page <= maxPages; page += 1) {
-    const url = page === 1 ? BASE : `${BASE}?pagina=${page}`;
-    let html;
-    try {
-      html = await cache.get(url, () => get(url).then((response) => response.body));
-    } catch (error) {
-      stats.errors.push(`${url}: ${error.message}`);
-      break;
+  for (const province of provinces) {
+    const before = seen.size;
+    // Un fallo en una provincia no se lleva las demás.
+    for (let page = 1; page <= maxPages; page += 1) {
+      const url = provinceUrl(province, page);
+      let html;
+      try {
+        html = await cache.get(url, () => fetchPage(url));
+      } catch (error) {
+        stats.errors.push(`${url}: ${error.message}`);
+        break;
+      }
+      stats.pages += 1;
+      const parsed = parseTecnoempleoPage(html);
+      const items = parsed.filter((item) => !seen.has(item.id));
+      for (const item of items) seen.add(item.id);
+      for (const item of items) offers.push(...toRecords(item, province, today, corpus));
+      if (parsed.length < 10 || !items.length) break; // última página, o una que repite
+      await pause();
     }
-    stats.pages += 1;
-    const items = parseTecnoempleoPage(html).filter((item) => !seen.has(item.id));
-    if (!items.length) break;
-    for (const item of items) seen.add(item.id);
-
-    for (const item of items) {
-      const family = familyFromText(`${item.category ?? ''} ${item.tags.join(' ')} ${item.title}`);
-      const base = {
-        source: 'tecnoempleo',
-        officialId: `TEC-${item.id}`,
-        title: item.title,
-        organism: item.company ?? 'Empresa no indicada',
-        scope: 'tenerife',
-        place: 'Provincia de Santa Cruz de Tenerife',
-        publishedAt: item.publishedAt,
-        firstSeenAt: today,
-        bulletin: 'Tecnoempleo',
-        section: item.category ?? 'Informática y telecomunicaciones',
-        url: item.url,
-        pdfUrl: null,
-        kind: 'privada',
-        workMode: workModeFromBadge(item.modeRaw),
-        openByPortal: true,
-      };
-      corpus.push(base);
-      offers.push({
-        ...base,
-        plazas: null,
-        access: 'libre',
-        grupo: null,
-        titulacion: [],
-        deadline: null,
-        deadlineBasis: 'desconocido',
-        deadlineQuote: null,
-        deadlineDays: null,
-        it: {
-          level: 'confirmado',
-          families: [family],
-          reasons: [
-            { term: item.category ?? 'portal TIC', family, where: 'titulo', weight: 5 },
-            ...item.tags.slice(0, 2).map((tag) => ({ term: tag, family, where: 'texto', weight: 3 })),
-          ],
-          score: 15,
-          plazaNames: [],
-        },
-        excerpt: excerpt(item.text, 420) || `Oferta de ${family} en ${base.organism}.`,
-        hasFullText: Boolean(item.text),
-      });
-    }
-
-    if (items.length < 10) break; // última página
-    await sleep(200);
+    stats.byProvince[province.slug] = seen.size - before;
   }
 
   stats.items = seen.size;
-  log(`Tecnoempleo: ${seen.size} ofertas en ${stats.pages} páginas`);
+  const parts = provinces.map((p) => `${p.name} ${stats.byProvince[p.slug] ?? 0}`).join(', ');
+  log(`Tecnoempleo: ${seen.size} ofertas en ${stats.pages} páginas (${parts})`);
   return { offers, corpus, stats };
+}
+
+/** La oferta y su fila del corpus; devuelve la oferta en una lista. */
+function toRecords(item, province, today, corpus) {
+  const family = familyFromText(`${item.category ?? ''} ${item.tags.join(' ')} ${item.title}`);
+  const base = {
+    source: 'tecnoempleo',
+    officialId: `TEC-${item.id}`,
+    title: item.title,
+    organism: item.company ?? 'Empresa no indicada',
+    scope: province.scope,
+    place: `Provincia de ${province.name}`,
+    publishedAt: item.publishedAt,
+    firstSeenAt: today,
+    bulletin: 'Tecnoempleo',
+    section: item.category ?? 'Informática y telecomunicaciones',
+    url: item.url,
+    pdfUrl: null,
+    kind: 'privada',
+    workMode: workModeFromBadge(item.modeRaw),
+    openByPortal: true,
+  };
+  corpus.push(base);
+  return [{
+    ...base,
+    plazas: null,
+    access: 'libre',
+    grupo: null,
+    titulacion: [],
+    deadline: null,
+    deadlineBasis: 'desconocido',
+    deadlineQuote: null,
+    deadlineDays: null,
+    it: {
+      level: 'confirmado',
+      families: [family],
+      reasons: [
+        { term: item.category ?? 'portal TIC', family, where: 'titulo', weight: 5 },
+        ...item.tags.slice(0, 2).map((tag) => ({ term: tag, family, where: 'texto', weight: 3 })),
+      ],
+      score: 15,
+      plazaNames: [],
+    },
+    excerpt: excerpt(item.text, 420) || `Oferta de ${family} en ${base.organism}.`,
+    hasFullText: Boolean(item.text),
+  }];
 }

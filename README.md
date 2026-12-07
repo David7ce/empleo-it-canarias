@@ -183,7 +183,9 @@ Reglas principales (`scripts/lib/classify.mjs`):
 - **No entra en portales que lo prohíben.** InfoJobs y LinkedIn no publican
   listado ni API para esto, y rastrearlos va contra sus condiciones. Para esas
   ofertas está `add-offer.mjs`. Tecnoempleo sí se indexa: su listado es HTML
-  público y su paginación es explícita.
+  público y su paginación es explícita, y su robots.txt lo permite a agentes
+  genéricos (`*`). Fuera, porque su robots.txt lo prohíbe: el BOP de Las Palmas
+  (`Disallow: /` para todos) y el Cabildo de Gran Canaria.
 - **No inventa cobertura.** Remotive y We Work Remotely no son empleo publicado en
   Canarias: son puestos remotos cuyo ámbito declarado permite trabajar desde aquí.
   La ficha muestra ese ámbito tal cual.
@@ -212,7 +214,7 @@ Reglas principales (`scripts/lib/classify.mjs`):
 | Cabildo de Tenerife | Convocatorias de empleo público abiertas | Portal `tenerife.es/convocatorias-de-empleo-publico` (listado + enlace a la sede) |
 | BOP de Santa Cruz de Tenerife | Anuncios de empleo de la administración local | Sumario diario `bopsantacruzdetenerife.es/bopsc2/sumario.php` (ISO-8859-1) + PDF del boletín |
 | Cabildo Emplea | Ofertas de empresa en Tenerife (y alguna administración) | Listado paginado `cabildoemplea.es/categoria/ofertas-de-empleo?pag=N` + ficha de cada anuncio |
-| Tecnoempleo | Empleo TIC de la provincia de Santa Cruz de Tenerife | Listado paginado `tecnoempleo.com/ofertas-trabajo/sta.-cruz-de-tenerife?pagina=N` (la tarjeta trae empresa, fecha, modalidad y extracto) |
+| Tecnoempleo | Empleo TIC de las provincias de Santa Cruz de Tenerife y Las Palmas (esta con ámbito «Canarias») | Listado paginado `tecnoempleo.com/ofertas-trabajo/{sta.-cruz-de-tenerife,las-palmas}?pagina=N` (la tarjeta trae empresa, fecha, modalidad y extracto) |
 | Remotive | Empleo remoto TIC | API pública `remotive.com/api/remote-jobs` (JSON, sin clave), filtrada por categoría y ámbito |
 | We Work Remotely | Empleo remoto de programación | RSS `weworkremotely.com/categories/remote-programming-jobs.rss`, filtrado por `<region>` |
 | A mano | Lo que añade el dueño | `data/manual/offers.json`, escrito por `scripts/add-offer.mjs` |
@@ -266,7 +268,7 @@ scripts/
   lib/cabildo.mjs       adaptador Cabildo de Tenerife
   lib/bop.mjs           adaptador BOP de Santa Cruz de Tenerife
   lib/emplea.mjs        adaptador Cabildo Emplea (privado, Tenerife)
-  lib/tecnoempleo.mjs   adaptador Tecnoempleo (TIC privado, S.C. de Tenerife)
+  lib/tecnoempleo.mjs   adaptador Tecnoempleo (TIC privado, las dos provincias)
   lib/remotive.mjs      adaptador de la API de Remotive (remoto)
   lib/wwr.mjs           adaptador del RSS de We Work Remotely (remoto)
   lib/manual.mjs        ofertas añadidas a mano
