@@ -159,14 +159,20 @@ GET https://weworkremotely.com/categories/remote-programming-jobs.rss
 - El feed de EU Remote Jobs (`euremotejobs.com/feed`) es el **blog**, no ofertas:
   no se usa.
 
-## Tecnoempleo (TIC privado, Santa Cruz de Tenerife) - comprobado el 2026-11-23
+## Tecnoempleo (TIC privado, Canarias) - comprobado el 2026-11-23 y el 2026-12-08
 
 ```
 GET https://www.tecnoempleo.com/ofertas-trabajo/sta.-cruz-de-tenerife?pagina=N
+GET https://www.tecnoempleo.com/ofertas-trabajo/las-palmas?pagina=N
 ```
 
 - Portal exclusivo de informática y telecomunicaciones; pr=272 es la provincia de
   Santa Cruz de Tenerife. **315 ofertas** el 23/11, 30 por página.
+- Desde el 7 dic se lee también la provincia de Las Palmas (Gran Canaria,
+  Lanzarote y Fuerteventura) con ámbito `canarias`. Comprobado el 8 dic: **292
+  ofertas en 10 páginas** (la 11 da 404: es el final del listado). En la ingesta
+  completa una oferta publicada en las dos provincias no se repite: se queda con
+  la primera leída (Tenerife).
 - **Ojo con el mantenimiento**: el 23/11 por la mañana devolvía 503 con una
   página de mantenimiento (no es un bloqueo). Por la tarde volvió; si un día falla,
   no tocar el adaptador hasta comprobar que no es eso.
@@ -178,6 +184,14 @@ GET https://www.tecnoempleo.com/ofertas-trabajo/sta.-cruz-de-tenerife?pagina=N
   `span.hidden-md-down` (extracto + etiquetas `badge bg-gray-500`).
 - **No hace falta pedir las fichas**: con eso se indexa la oferta entera salvo
   requisitos y plazo, que quedan en el anuncio enlazado.
+
+## Fuentes descartadas por robots.txt
+
+| Fuente | Motivo |
+| --- | --- |
+| BOP de Las Palmas | `Disallow: /` para todos los agentes. |
+| Cabildo de Gran Canaria | Su robots.txt prohíbe a los agentes de Claude. |
+| Universidad de La Laguna | Su robots.txt prohíbe a los agentes de Claude. |
 
 ## Portales que no se rastrean
 
