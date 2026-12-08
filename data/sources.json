@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:15:10.223Z",
+  "generatedAt": "2026-12-08T13:47:56.594Z",
   "sources": [
     {
       "id": "boe",
@@ -59,11 +59,11 @@
     {
       "id": "tecnoempleo",
       "label": "Tecnoempleo",
-      "longLabel": "Tecnoempleo · informática y telecomunicaciones en Santa Cruz de Tenerife",
+      "longLabel": "Tecnoempleo · informática y telecomunicaciones en Canarias",
       "url": "https://www.tecnoempleo.com/ofertas-trabajo/sta.-cruz-de-tenerife",
-      "api": "https://www.tecnoempleo.com/ofertas-trabajo/sta.-cruz-de-tenerife?pagina=N",
-      "scope": "Santa Cruz de Tenerife · sector TIC",
-      "what": "Ofertas de empleo de informática y telecomunicaciones publicadas para la provincia de Santa Cruz de Tenerife.",
+      "api": "https://www.tecnoempleo.com/ofertas-trabajo/{provincia}?pagina=N",
+      "scope": "Provincias de Santa Cruz de Tenerife y Las Palmas · sector TIC",
+      "what": "Ofertas de empleo de informática y telecomunicaciones publicadas para las dos provincias canarias.",
       "method": "HTML del listado paginado (?pagina=N); la tarjeta trae empresa, fecha, modalidad y extracto",
       "caveat": "El portal no publica plazo de solicitud: las ofertas aparecen mientras están activas y se enlaza a cada una. La fecha es la de publicación que muestra la tarjeta. Al ser un portal exclusivo del sector, la clasificación TIC viene del propio portal y no de un análisis del texto."
     },
@@ -134,19 +134,19 @@
     }
   ],
   "report": {
-    "generatedAt": "2026-12-07T18:15:10.223Z",
+    "generatedAt": "2026-12-08T13:47:56.594Z",
     "window": {
       "days": 90,
-      "from": "2026-09-09",
-      "to": "2026-12-07"
+      "from": "2026-09-10",
+      "to": "2026-12-08"
     },
     "sources": {
       "boe": {
         "ok": true,
-        "ms": 7808,
+        "ms": 19707,
         "days": 77,
         "daysWithoutBulletin": 13,
-        "items": 2543,
+        "items": 2557,
         "itCandidates": 8,
         "textFetched": 19,
         "errors": [],
@@ -154,18 +154,18 @@
       },
       "boc": {
         "ok": true,
-        "ms": 1092,
-        "bulletins": 54,
-        "items": 879,
+        "ms": 8388,
+        "bulletins": 53,
+        "items": 861,
         "itCandidates": 4,
-        "textFetched": 204,
+        "textFetched": 200,
         "errors": [],
-        "daysWithoutBulletin": 36,
+        "daysWithoutBulletin": 37,
         "offers": 4
       },
       "cabildo": {
         "ok": true,
-        "ms": 14,
+        "ms": 82,
         "items": 32,
         "itCandidates": 4,
         "errors": [],
@@ -173,17 +173,17 @@
       },
       "bop": {
         "ok": true,
-        "ms": 270,
-        "days": 41,
-        "daysWithoutBulletin": 49,
-        "items": 1486,
-        "employmentItems": 254,
+        "ms": 2382,
+        "days": 40,
+        "daysWithoutBulletin": 50,
+        "items": 1447,
+        "employmentItems": 247,
         "offers": 2,
         "errors": []
       },
       "emplea": {
         "ok": true,
-        "ms": 2163,
+        "ms": 2243,
         "items": 144,
         "pages": 13,
         "details": 144,
@@ -193,7 +193,7 @@
       },
       "remotive": {
         "ok": true,
-        "ms": 15,
+        "ms": 18,
         "items": 15,
         "kept": 5,
         "errors": [],
@@ -201,17 +201,21 @@
       },
       "tecnoempleo": {
         "ok": true,
-        "ms": 2506,
-        "items": 309,
-        "pages": 11,
+        "ms": 6308,
+        "items": 401,
+        "pages": 19,
         "errors": [
           "https://www.tecnoempleo.com/ofertas-trabajo/sta.-cruz-de-tenerife?pagina=12: HTTP 404 en https://www.tecnoempleo.com/ofertas-trabajo/sta.-cruz-de-tenerife?pagina=12"
         ],
-        "offers": 309
+        "byProvince": {
+          "sta.-cruz-de-tenerife": 309,
+          "las-palmas": 92
+        },
+        "offers": 401
       },
       "wwr": {
         "ok": true,
-        "ms": 24,
+        "ms": 17,
         "items": 25,
         "kept": 21,
         "errors": [],
@@ -229,7 +233,7 @@
     "errors": []
   },
   "cache": {
-    "hits": 539,
-    "misses": 77
+    "hits": 533,
+    "misses": 86
   }
 }
