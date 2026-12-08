@@ -18,7 +18,7 @@ empaquetan/sirven como estáticos.
 ```bash
 npm install
 npm run ingest     # red; escribe data/ y public/data/corpus.json (90 días)
-npm test           # 74 pruebas; no usa red
+npm test           # 81 pruebas; no usa red
 npm run test:live  # red; comprueba las fuentes reales
 npm run build      # tsc + vite -> dist/
 npm run preview    # sirve dist/ (necesario para el verificador)
