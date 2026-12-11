@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:50:27.600Z",
+  "generatedAt": "2026-12-11T15:31:30.689Z",
   "sources": [
     {
       "id": "boe",
@@ -134,19 +134,19 @@
     }
   ],
   "report": {
-    "generatedAt": "2026-12-10T15:50:27.600Z",
+    "generatedAt": "2026-12-11T15:31:30.689Z",
     "window": {
       "days": 90,
-      "from": "2026-09-12",
-      "to": "2026-12-10"
+      "from": "2026-09-13",
+      "to": "2026-12-11"
     },
     "sources": {
       "boe": {
         "ok": true,
-        "ms": 9272,
+        "ms": 14368,
         "days": 77,
         "daysWithoutBulletin": 13,
-        "items": 2551,
+        "items": 2540,
         "itCandidates": 8,
         "textFetched": 19,
         "errors": [],
@@ -154,7 +154,7 @@
       },
       "boc": {
         "ok": true,
-        "ms": 979,
+        "ms": 1429,
         "bulletins": 51,
         "items": 833,
         "itCandidates": 4,
@@ -165,7 +165,7 @@
       },
       "cabildo": {
         "ok": true,
-        "ms": 18,
+        "ms": 64,
         "items": 32,
         "itCandidates": 4,
         "errors": [],
@@ -173,17 +173,17 @@
       },
       "bop": {
         "ok": true,
-        "ms": 551,
-        "days": 40,
-        "daysWithoutBulletin": 50,
-        "items": 1442,
-        "employmentItems": 244,
+        "ms": 2431,
+        "days": 41,
+        "daysWithoutBulletin": 49,
+        "items": 1464,
+        "employmentItems": 249,
         "offers": 1,
         "errors": []
       },
       "emplea": {
         "ok": true,
-        "ms": 2113,
+        "ms": 2260,
         "items": 144,
         "pages": 13,
         "details": 144,
@@ -193,7 +193,7 @@
       },
       "remotive": {
         "ok": true,
-        "ms": 15,
+        "ms": 13,
         "items": 15,
         "kept": 5,
         "errors": [],
@@ -201,7 +201,7 @@
       },
       "tecnoempleo": {
         "ok": true,
-        "ms": 4076,
+        "ms": 4778,
         "items": 401,
         "pages": 19,
         "errors": [
@@ -215,7 +215,7 @@
       },
       "wwr": {
         "ok": true,
-        "ms": 23,
+        "ms": 28,
         "items": 25,
         "kept": 21,
         "errors": [],
