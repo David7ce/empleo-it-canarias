@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-12T01:29:18.011Z",
+  "generatedAt": "2026-12-12T14:29:32.211Z",
   "window": {
     "days": 90,
     "from": "2026-09-14",
     "to": "2026-12-12"
   },
-  "count": 4920,
+  "count": 4939,
   "fields": [
     "id",
     "source",
@@ -25416,6 +25416,196 @@
       "2026-12-11",
       null,
       "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26072"
+    ],
+    [
+      "boe:BOE-A-2026-26122",
+      "boe",
+      "BOE-A-2026-26122",
+      "Resolución de 8 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para acceso, por promoción interna, al Cuerpo Superior de Técnicos de Instituciones Penitenciarias, especialidad de Juristas y Psicólogos/Psicólogas.",
+      "Ministerio del Interior",
+      "2026-12-12",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26122"
+    ],
+    [
+      "boe:BOE-A-2026-26123",
+      "boe",
+      "BOE-A-2026-26123",
+      "Resolución de 8 de diciembre de 2026, de la Subsecretaría, por la que se convoca proceso selectivo para ingreso, por el sistema general de acceso libre, en el Cuerpo Superior de Técnicos de Instituciones Penitenciarias, especialidad de Juristas y Psicólogos/Psicólogas.",
+      "Ministerio del Interior",
+      "2026-12-12",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26123"
+    ],
+    [
+      "boe:BOE-A-2026-26124",
+      "boe",
+      "BOE-A-2026-26124",
+      "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
+      "Ministerio del Interior",
+      "2026-12-12",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26124"
+    ],
+    [
+      "boe:BOE-A-2026-26125",
+      "boe",
+      "BOE-A-2026-26125",
+      "Resolución de 10 de diciembre de 2026, de la Subsecretaría, por la que se corrigen errores en la de 19 de octubre de 2026, por la que se publica la relación definitiva de personas admitidas y excluidas del proceso selectivo para ingreso, por el sistema general de acceso libre y por promoción interna, como personal laboral fijo en los grupos profesionales M3, M2, M1, E2 y E1, sujetos al IV Convenio colectivo único para el personal laboral de la Administración General del Estado, convocado por Resolución de 3 de julio de 2026.",
+      "Ministerio del Interior",
+      "2026-12-12",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26125"
+    ],
+    [
+      "boe:BOE-A-2026-26126",
+      "boe",
+      "BOE-A-2026-26126",
+      "Resolución de 2 de diciembre de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo en el Instituto Nacional de Seguridad y Salud en el Trabajo.",
+      "Ministerio de Trabajo y Economía Social",
+      "2026-12-12",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26126"
+    ],
+    [
+      "boe:BOE-A-2026-26127",
+      "boe",
+      "BOE-A-2026-26127",
+      "Resolución de 4 de diciembre de 2026, de la Subsecretaría, por la que se publica la relación de personas aprobadas en la fase de oposición de los procesos selectivos para ingreso, por el sistema general de acceso libre y promoción interna, en el Cuerpo Superior de Técnicos Comerciales y Economistas del Estado, convocados por Resolución de 22 de diciembre de 2025.",
+      "Ministerio de Economía, Comercio y Empresa",
+      "2026-12-12",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26127"
+    ],
+    [
+      "boe:BOE-A-2026-26128",
+      "boe",
+      "BOE-A-2026-26128",
+      "Resolución de 1 de diciembre de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
+      "Ministerio de Inclusión, Seguridad Social y Migraciones",
+      "2026-12-12",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26128"
+    ],
+    [
+      "boe:BOE-A-2026-26129",
+      "boe",
+      "BOE-A-2026-26129",
+      "Resolución de 11 de diciembre de 2026, de la Dirección General de la Función Pública, por la que se corrigen errores en la de 4 de diciembre de 2026, en relación con el concurso unitario de provisión de puestos de trabajo reservados a personal funcionario de administración local con habilitación de carácter nacional para el año 2026.",
+      "Ministerio para la Transformación Digital y de la Función Pública",
+      "2026-12-12",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26129"
+    ],
+    [
+      "boe:BOE-A-2026-26130",
+      "boe",
+      "BOE-A-2026-26130",
+      "Resolución de 26 de octubre de 2026, del Ayuntamiento de Pedreguer (Alicante/Alacant), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-12-12",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26130"
+    ],
+    [
+      "boe:BOE-A-2026-26131",
+      "boe",
+      "BOE-A-2026-26131",
+      "Resolución de 23 de noviembre de 2026, del Ayuntamiento de Verín (Ourense), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-12-12",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26131"
+    ],
+    [
+      "boe:BOE-A-2026-26132",
+      "boe",
+      "BOE-A-2026-26132",
+      "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Mazcuerras (Cantabria), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-12-12",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26132"
+    ],
+    [
+      "boe:BOE-A-2026-26133",
+      "boe",
+      "BOE-A-2026-26133",
+      "Resolución de 3 de diciembre de 2026, del Ayuntamiento de Molina de Segura (Murcia), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-12-12",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26133"
+    ],
+    [
+      "boe:BOE-A-2026-26134",
+      "boe",
+      "BOE-A-2026-26134",
+      "Resolución de 4 de diciembre de 2026, del Ayuntamiento de Las Palmas de Gran Canaria (Las Palmas), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-12-12",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26134"
+    ],
+    [
+      "boe:BOE-A-2026-26135",
+      "boe",
+      "BOE-A-2026-26135",
+      "Resolución de 4 de diciembre de 2026, del Ayuntamiento de Motril (Granada), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-12-12",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26135"
+    ],
+    [
+      "boe:BOE-A-2026-26136",
+      "boe",
+      "BOE-A-2026-26136",
+      "Resolución de 4 de diciembre de 2026, del Ayuntamiento de Motril (Granada), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-12-12",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26136"
+    ],
+    [
+      "boe:BOE-A-2026-26137",
+      "boe",
+      "BOE-A-2026-26137",
+      "Resolución de 4 de diciembre de 2026, de la Mancomunidad de Islantilla (Huelva), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-12-12",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26137"
+    ],
+    [
+      "boe:BOE-A-2026-26138",
+      "boe",
+      "BOE-A-2026-26138",
+      "Resolución de 4 de diciembre de 2026, de la Mancomunidad de Islantilla (Huelva), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-12-12",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26138"
+    ],
+    [
+      "boe:BOE-A-2026-26139",
+      "boe",
+      "BOE-A-2026-26139",
+      "Resolución de 4 de diciembre de 2026, de la Mancomunidad de Islantilla (Huelva), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-12-12",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26139"
+    ],
+    [
+      "boe:BOE-A-2026-26140",
+      "boe",
+      "BOE-A-2026-26140",
+      "Resolución de 2 de noviembre de 2026, de la Universitat de València, por la que se convocan pruebas selectivas de acceso, por el sistema general de acceso libre, a la Escala Técnica Superior de Ingeniería, Infraestructuras e Instalaciones.",
+      "Universidades",
+      "2026-12-12",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26140"
     ],
     [
       "boc:BOC-A-2026-184-3239",

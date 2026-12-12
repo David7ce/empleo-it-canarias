@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T01:29:18.011Z",
+  "generatedAt": "2026-12-12T14:29:32.211Z",
   "sources": [
     {
       "id": "boe",
@@ -134,7 +134,7 @@
     }
   ],
   "report": {
-    "generatedAt": "2026-12-12T01:29:18.011Z",
+    "generatedAt": "2026-12-12T14:29:32.211Z",
     "window": {
       "days": 90,
       "from": "2026-09-14",
@@ -143,10 +143,10 @@
     "sources": {
       "boe": {
         "ok": true,
-        "ms": 10973,
-        "days": 77,
-        "daysWithoutBulletin": 13,
-        "items": 2540,
+        "ms": 10579,
+        "days": 78,
+        "daysWithoutBulletin": 12,
+        "items": 2559,
         "itCandidates": 8,
         "textFetched": 19,
         "errors": [],
@@ -154,7 +154,7 @@
       },
       "boc": {
         "ok": true,
-        "ms": 1456,
+        "ms": 975,
         "bulletins": 51,
         "items": 833,
         "itCandidates": 4,
@@ -165,7 +165,7 @@
       },
       "cabildo": {
         "ok": true,
-        "ms": 24,
+        "ms": 34,
         "items": 32,
         "itCandidates": 4,
         "errors": [],
@@ -173,7 +173,7 @@
       },
       "bop": {
         "ok": true,
-        "ms": 882,
+        "ms": 306,
         "days": 41,
         "daysWithoutBulletin": 49,
         "items": 1464,
@@ -183,7 +183,7 @@
       },
       "emplea": {
         "ok": true,
-        "ms": 3576,
+        "ms": 2124,
         "items": 144,
         "pages": 13,
         "details": 144,
@@ -193,7 +193,7 @@
       },
       "remotive": {
         "ok": true,
-        "ms": 8,
+        "ms": 14,
         "items": 15,
         "kept": 5,
         "errors": [],
@@ -201,7 +201,7 @@
       },
       "tecnoempleo": {
         "ok": true,
-        "ms": 6766,
+        "ms": 4421,
         "items": 401,
         "pages": 19,
         "errors": [
@@ -215,7 +215,7 @@
       },
       "wwr": {
         "ok": true,
-        "ms": 40,
+        "ms": 13,
         "items": 25,
         "kept": 21,
         "errors": [],
@@ -223,7 +223,7 @@
       },
       "manual": {
         "ok": true,
-        "ms": 2,
+        "ms": 0,
         "items": 0,
         "itCandidates": 0,
         "errors": [],
@@ -233,7 +233,7 @@
     "errors": []
   },
   "cache": {
-    "hits": 527,
+    "hits": 528,
     "misses": 78
   }
 }
