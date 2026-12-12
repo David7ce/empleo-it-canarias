@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:31:30.689Z",
+  "generatedAt": "2026-12-12T01:29:18.011Z",
   "sources": [
     {
       "id": "boe",
@@ -134,16 +134,16 @@
     }
   ],
   "report": {
-    "generatedAt": "2026-12-11T15:31:30.689Z",
+    "generatedAt": "2026-12-12T01:29:18.011Z",
     "window": {
       "days": 90,
-      "from": "2026-09-13",
-      "to": "2026-12-11"
+      "from": "2026-09-14",
+      "to": "2026-12-12"
     },
     "sources": {
       "boe": {
         "ok": true,
-        "ms": 14368,
+        "ms": 10973,
         "days": 77,
         "daysWithoutBulletin": 13,
         "items": 2540,
@@ -154,7 +154,7 @@
       },
       "boc": {
         "ok": true,
-        "ms": 1429,
+        "ms": 1456,
         "bulletins": 51,
         "items": 833,
         "itCandidates": 4,
@@ -165,7 +165,7 @@
       },
       "cabildo": {
         "ok": true,
-        "ms": 64,
+        "ms": 24,
         "items": 32,
         "itCandidates": 4,
         "errors": [],
@@ -173,7 +173,7 @@
       },
       "bop": {
         "ok": true,
-        "ms": 2431,
+        "ms": 882,
         "days": 41,
         "daysWithoutBulletin": 49,
         "items": 1464,
@@ -183,7 +183,7 @@
       },
       "emplea": {
         "ok": true,
-        "ms": 2260,
+        "ms": 3576,
         "items": 144,
         "pages": 13,
         "details": 144,
@@ -193,7 +193,7 @@
       },
       "remotive": {
         "ok": true,
-        "ms": 13,
+        "ms": 8,
         "items": 15,
         "kept": 5,
         "errors": [],
@@ -201,7 +201,7 @@
       },
       "tecnoempleo": {
         "ok": true,
-        "ms": 4778,
+        "ms": 6766,
         "items": 401,
         "pages": 19,
         "errors": [
@@ -215,7 +215,7 @@
       },
       "wwr": {
         "ok": true,
-        "ms": 28,
+        "ms": 40,
         "items": 25,
         "kept": 21,
         "errors": [],
@@ -223,7 +223,7 @@
       },
       "manual": {
         "ok": true,
-        "ms": 1,
+        "ms": 2,
         "items": 0,
         "itCandidates": 0,
         "errors": [],
