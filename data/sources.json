@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T14:29:32.211Z",
+  "generatedAt": "2026-12-13T14:09:53.536Z",
   "sources": [
     {
       "id": "boe",
@@ -134,19 +134,19 @@
     }
   ],
   "report": {
-    "generatedAt": "2026-12-12T14:29:32.211Z",
+    "generatedAt": "2026-12-13T14:09:53.536Z",
     "window": {
       "days": 90,
-      "from": "2026-09-14",
-      "to": "2026-12-12"
+      "from": "2026-09-15",
+      "to": "2026-12-13"
     },
     "sources": {
       "boe": {
         "ok": true,
-        "ms": 10579,
-        "days": 78,
-        "daysWithoutBulletin": 12,
-        "items": 2559,
+        "ms": 9189,
+        "days": 77,
+        "daysWithoutBulletin": 13,
+        "items": 2522,
         "itCandidates": 8,
         "textFetched": 19,
         "errors": [],
@@ -154,18 +154,18 @@
       },
       "boc": {
         "ok": true,
-        "ms": 975,
-        "bulletins": 51,
-        "items": 833,
+        "ms": 1152,
+        "bulletins": 50,
+        "items": 819,
         "itCandidates": 4,
-        "textFetched": 188,
+        "textFetched": 186,
         "errors": [],
-        "daysWithoutBulletin": 39,
+        "daysWithoutBulletin": 40,
         "offers": 4
       },
       "cabildo": {
         "ok": true,
-        "ms": 34,
+        "ms": 22,
         "items": 32,
         "itCandidates": 4,
         "errors": [],
@@ -173,17 +173,17 @@
       },
       "bop": {
         "ok": true,
-        "ms": 306,
-        "days": 41,
-        "daysWithoutBulletin": 49,
-        "items": 1464,
-        "employmentItems": 249,
+        "ms": 761,
+        "days": 40,
+        "daysWithoutBulletin": 50,
+        "items": 1439,
+        "employmentItems": 245,
         "offers": 1,
         "errors": []
       },
       "emplea": {
         "ok": true,
-        "ms": 2124,
+        "ms": 2533,
         "items": 144,
         "pages": 13,
         "details": 144,
@@ -201,7 +201,7 @@
       },
       "tecnoempleo": {
         "ok": true,
-        "ms": 4421,
+        "ms": 4086,
         "items": 401,
         "pages": 19,
         "errors": [
@@ -215,7 +215,7 @@
       },
       "wwr": {
         "ok": true,
-        "ms": 13,
+        "ms": 28,
         "items": 25,
         "kept": 21,
         "errors": [],
@@ -223,7 +223,7 @@
       },
       "manual": {
         "ok": true,
-        "ms": 0,
+        "ms": 1,
         "items": 0,
         "itCandidates": 0,
         "errors": [],
@@ -233,7 +233,7 @@
     "errors": []
   },
   "cache": {
-    "hits": 528,
+    "hits": 524,
     "misses": 78
   }
 }
