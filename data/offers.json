@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T00:11:02.329Z",
+  "generatedAt": "2026-12-14T18:13:09.578Z",
   "window": {
     "days": 90,
     "from": "2026-09-16",
@@ -7,7 +7,7 @@
   },
   "counts": {
     "offers": 445,
-    "corpus": 4942,
+    "corpus": 4967,
     "bySource": {
       "emplea": 1,
       "tecnoempleo": 401,

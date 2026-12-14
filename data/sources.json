@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T00:11:02.329Z",
+  "generatedAt": "2026-12-14T18:13:09.578Z",
   "sources": [
     {
       "id": "boe",
@@ -134,7 +134,7 @@
     }
   ],
   "report": {
-    "generatedAt": "2026-12-14T00:11:02.329Z",
+    "generatedAt": "2026-12-14T18:13:09.578Z",
     "window": {
       "days": 90,
       "from": "2026-09-16",
@@ -143,10 +143,10 @@
     "sources": {
       "boe": {
         "ok": true,
-        "ms": 8672,
-        "days": 76,
-        "daysWithoutBulletin": 14,
-        "items": 2489,
+        "ms": 5894,
+        "days": 77,
+        "daysWithoutBulletin": 13,
+        "items": 2514,
         "itCandidates": 8,
         "textFetched": 19,
         "errors": [],
@@ -154,7 +154,7 @@
       },
       "boc": {
         "ok": true,
-        "ms": 1015,
+        "ms": 910,
         "bulletins": 49,
         "items": 811,
         "itCandidates": 4,
@@ -165,7 +165,7 @@
       },
       "cabildo": {
         "ok": true,
-        "ms": 20,
+        "ms": 18,
         "items": 32,
         "itCandidates": 4,
         "errors": [],
@@ -173,7 +173,7 @@
       },
       "bop": {
         "ok": true,
-        "ms": 525,
+        "ms": 266,
         "days": 41,
         "daysWithoutBulletin": 49,
         "items": 1457,
@@ -183,7 +183,7 @@
       },
       "emplea": {
         "ok": true,
-        "ms": 2193,
+        "ms": 2097,
         "items": 144,
         "pages": 13,
         "details": 144,
@@ -193,7 +193,7 @@
       },
       "remotive": {
         "ok": true,
-        "ms": 14,
+        "ms": 15,
         "items": 15,
         "kept": 5,
         "errors": [],
@@ -201,7 +201,7 @@
       },
       "tecnoempleo": {
         "ok": true,
-        "ms": 4044,
+        "ms": 4087,
         "items": 401,
         "pages": 19,
         "errors": [
@@ -215,7 +215,7 @@
       },
       "wwr": {
         "ok": true,
-        "ms": 30,
+        "ms": 29,
         "items": 25,
         "kept": 21,
         "errors": [],
@@ -233,7 +233,7 @@
     "errors": []
   },
   "cache": {
-    "hits": 523,
+    "hits": 524,
     "misses": 77
   }
 }

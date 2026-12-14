@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-14T00:11:02.329Z",
+  "generatedAt": "2026-12-14T18:13:09.578Z",
   "window": {
     "days": 90,
     "from": "2026-09-16",
     "to": "2026-12-14"
   },
-  "count": 4942,
+  "count": 4967,
   "fields": [
     "id",
     "source",
@@ -24906,6 +24906,256 @@
       "2026-12-12",
       null,
       "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26140"
+    ],
+    [
+      "boe:BOE-A-2026-26190",
+      "boe",
+      "BOE-A-2026-26190",
+      "Resolución de 4 de diciembre de 2026, del Consejo de Seguridad Nuclear, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
+      "Consejo de Seguridad Nuclear",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26190"
+    ],
+    [
+      "boe:BOE-A-2026-26191",
+      "boe",
+      "BOE-A-2026-26191",
+      "Resolución de 2 de diciembre de 2026, de la Dirección General de Justicia, de la Consellería de Presidencia, Justicia y Deportes, por la que se convoca concurso para la provisión de puesto de trabajo en el Instituto de Medicina Legal y Ciencias Forenses de Galicia.",
+      "Comunidad Autónoma de Galicia",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26191"
+    ],
+    [
+      "boe:BOE-A-2026-26192",
+      "boe",
+      "BOE-A-2026-26192",
+      "Resolución de 2 de diciembre de 2026, del Ayuntamiento de Madrid, referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26192"
+    ],
+    [
+      "boe:BOE-A-2026-26193",
+      "boe",
+      "BOE-A-2026-26193",
+      "Resolución de 3 de diciembre de 2026, del Ayuntamiento de Bétera (Valencia/València), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26193"
+    ],
+    [
+      "boe:BOE-A-2026-26194",
+      "boe",
+      "BOE-A-2026-26194",
+      "Resolución de 3 de diciembre de 2026, del Ayuntamiento de Bétera (Valencia/València), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26194"
+    ],
+    [
+      "boe:BOE-A-2026-26195",
+      "boe",
+      "BOE-A-2026-26195",
+      "Resolución de 4 de diciembre de 2026, de la Mancomunidad de Islantilla (Huelva), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26195"
+    ],
+    [
+      "boe:BOE-A-2026-26196",
+      "boe",
+      "BOE-A-2026-26196",
+      "Resolución de 4 de diciembre de 2026, de la Diputación Provincial de Guadalajara, referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26196"
+    ],
+    [
+      "boe:BOE-A-2026-26197",
+      "boe",
+      "BOE-A-2026-26197",
+      "Resolución de 7 de diciembre de 2026, del Ayuntamiento de Astigarraga (Gipuzkoa), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26197"
+    ],
+    [
+      "boe:BOE-A-2026-26198",
+      "boe",
+      "BOE-A-2026-26198",
+      "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Vilagrassa (Lleida), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26198"
+    ],
+    [
+      "boe:BOE-A-2026-26199",
+      "boe",
+      "BOE-A-2026-26199",
+      "Resolución de 9 de diciembre de 2026, del Ayuntamiento de San Fernando de Henares (Madrid), referente a la convocatoria para proveer varias plazas.",
+      "Administración Local",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26199"
+    ],
+    [
+      "boe:BOE-A-2026-26200",
+      "boe",
+      "BOE-A-2026-26200",
+      "Resolución de 9 de diciembre de 2026, del Ayuntamiento de La Roda (Albacete), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26200"
+    ],
+    [
+      "boe:BOE-A-2026-26201",
+      "boe",
+      "BOE-A-2026-26201",
+      "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Aretxabaleta (Gipuzkoa), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26201"
+    ],
+    [
+      "boe:BOE-A-2026-26202",
+      "boe",
+      "BOE-A-2026-26202",
+      "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Oleiros (A Coruña), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26202"
+    ],
+    [
+      "boe:BOE-A-2026-26203",
+      "boe",
+      "BOE-A-2026-26203",
+      "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Ontígola (Toledo), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26203"
+    ],
+    [
+      "boe:BOE-A-2026-26204",
+      "boe",
+      "BOE-A-2026-26204",
+      "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Bilbao (Bizkaia), Organismo Autónomo Local Viviendas Municipales de Bilbao, referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26204"
+    ],
+    [
+      "boe:BOE-A-2026-26205",
+      "boe",
+      "BOE-A-2026-26205",
+      "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Nava de la Asunción (Segovia), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26205"
+    ],
+    [
+      "boe:BOE-A-2026-26206",
+      "boe",
+      "BOE-A-2026-26206",
+      "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Sabiñánigo (Huesca), referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26206"
+    ],
+    [
+      "boe:BOE-A-2026-26207",
+      "boe",
+      "BOE-A-2026-26207",
+      "Resolución de 9 de diciembre de 2026, del Ayuntamiento de Palencia, referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26207"
+    ],
+    [
+      "boe:BOE-A-2026-26208",
+      "boe",
+      "BOE-A-2026-26208",
+      "Resolución de 6 de diciembre de 2026, del Ayuntamiento de Alcalá del Valle (Cádiz), de corrección de errores de la de 26 de noviembre de 2026, referente a la convocatoria para proveer una plaza.",
+      "Administración Local",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26208"
+    ],
+    [
+      "boe:BOE-A-2026-26209",
+      "boe",
+      "BOE-A-2026-26209",
+      "Resolución de 30 de noviembre de 2026, de la Universidad de Málaga, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "Universidades",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26209"
+    ],
+    [
+      "boe:BOE-A-2026-26210",
+      "boe",
+      "BOE-A-2026-26210",
+      "Resolución de 1 de diciembre de 2026, de la Universidad de Vigo, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "Universidades",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26210"
+    ],
+    [
+      "boe:BOE-A-2026-26211",
+      "boe",
+      "BOE-A-2026-26211",
+      "Resolución de 3 de diciembre de 2026, de la Universidad de Zaragoza, por la que se convoca concurso de acceso a plaza de cuerpos docentes universitarios.",
+      "Universidades",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26211"
+    ],
+    [
+      "boe:BOE-A-2026-26212",
+      "boe",
+      "BOE-A-2026-26212",
+      "Resolución de 3 de diciembre de 2026, de la Universidad de Zaragoza, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "Universidades",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26212"
+    ],
+    [
+      "boe:BOE-A-2026-26213",
+      "boe",
+      "BOE-A-2026-26213",
+      "Resolución de 3 de diciembre de 2026, de la Universidad de Zaragoza, por la que se convoca concurso de acceso a plazas de cuerpos docentes universitarios.",
+      "Universidades",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26213"
+    ],
+    [
+      "boe:BOE-A-2026-26214",
+      "boe",
+      "BOE-A-2026-26214",
+      "Resolución de 7 de diciembre de 2026, de la Universidad de Girona, por la que se corrigen errores en la de 20 de noviembre de 2026, por la que se convoca concurso para la provisión de plazas de cuerpos docentes universitarios.",
+      "Universidades",
+      "2026-12-14",
+      null,
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-26214"
     ],
     [
       "boc:BOC-A-2026-186-3261",
