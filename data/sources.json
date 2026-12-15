@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T18:17:22.161Z",
+  "generatedAt": "2026-12-15T17:45:57.283Z",
   "sources": [
     {
       "id": "boe",
@@ -134,38 +134,38 @@
     }
   ],
   "report": {
-    "generatedAt": "2026-12-14T18:17:22.161Z",
+    "generatedAt": "2026-12-15T17:45:57.283Z",
     "window": {
       "days": 90,
-      "from": "2026-09-16",
-      "to": "2026-12-14"
+      "from": "2026-09-17",
+      "to": "2026-12-15"
     },
     "sources": {
       "boe": {
         "ok": true,
-        "ms": 8336,
+        "ms": 5372,
         "days": 77,
         "daysWithoutBulletin": 13,
-        "items": 2514,
+        "items": 2529,
         "itCandidates": 8,
-        "textFetched": 19,
+        "textFetched": 20,
         "errors": [],
         "offers": 8
       },
       "boc": {
         "ok": true,
-        "ms": 853,
-        "bulletins": 49,
-        "items": 811,
+        "ms": 895,
+        "bulletins": 48,
+        "items": 802,
         "itCandidates": 4,
-        "textFetched": 186,
+        "textFetched": 181,
         "errors": [],
-        "daysWithoutBulletin": 41,
+        "daysWithoutBulletin": 42,
         "offers": 4
       },
       "cabildo": {
         "ok": true,
-        "ms": 45,
+        "ms": 16,
         "items": 32,
         "itCandidates": 4,
         "errors": [],
@@ -173,17 +173,17 @@
       },
       "bop": {
         "ok": true,
-        "ms": 231,
-        "days": 41,
-        "daysWithoutBulletin": 49,
-        "items": 1457,
-        "employmentItems": 248,
+        "ms": 562,
+        "days": 40,
+        "daysWithoutBulletin": 50,
+        "items": 1407,
+        "employmentItems": 244,
         "offers": 1,
         "errors": []
       },
       "emplea": {
         "ok": true,
-        "ms": 2251,
+        "ms": 2089,
         "items": 144,
         "pages": 13,
         "details": 144,
@@ -193,7 +193,7 @@
       },
       "remotive": {
         "ok": true,
-        "ms": 30,
+        "ms": 15,
         "items": 15,
         "kept": 5,
         "errors": [],
@@ -201,7 +201,7 @@
       },
       "tecnoempleo": {
         "ok": true,
-        "ms": 4136,
+        "ms": 4053,
         "items": 401,
         "pages": 19,
         "errors": [
@@ -215,7 +215,7 @@
       },
       "wwr": {
         "ok": true,
-        "ms": 29,
+        "ms": 28,
         "items": 25,
         "kept": 21,
         "errors": [],
@@ -233,7 +233,7 @@
     "errors": []
   },
   "cache": {
-    "hits": 524,
-    "misses": 77
+    "hits": 517,
+    "misses": 79
   }
 }
