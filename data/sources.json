@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T18:52:54.720Z",
+  "generatedAt": "2026-12-16T18:54:33.615Z",
   "sources": [
     {
       "id": "boe",
@@ -134,7 +134,7 @@
     }
   ],
   "report": {
-    "generatedAt": "2026-12-16T18:52:54.720Z",
+    "generatedAt": "2026-12-16T18:54:33.615Z",
     "window": {
       "days": 90,
       "from": "2026-09-18",
@@ -143,7 +143,7 @@
     "sources": {
       "boe": {
         "ok": true,
-        "ms": 4986,
+        "ms": 15614,
         "days": 77,
         "daysWithoutBulletin": 13,
         "items": 2510,
@@ -154,18 +154,18 @@
       },
       "boc": {
         "ok": true,
-        "ms": 839,
-        "bulletins": 47,
-        "items": 794,
-        "itCandidates": 4,
-        "textFetched": 181,
+        "ms": 64082,
+        "bulletins": 65,
+        "items": 1151,
+        "itCandidates": 9,
+        "textFetched": 282,
         "errors": [],
-        "daysWithoutBulletin": 43,
-        "offers": 4
+        "daysWithoutBulletin": 25,
+        "offers": 9
       },
       "cabildo": {
         "ok": true,
-        "ms": 34,
+        "ms": 1829,
         "items": 32,
         "itCandidates": 4,
         "errors": [],
@@ -173,7 +173,7 @@
       },
       "bop": {
         "ok": true,
-        "ms": 540,
+        "ms": 27069,
         "days": 41,
         "daysWithoutBulletin": 49,
         "items": 1437,
@@ -183,43 +183,43 @@
       },
       "emplea": {
         "ok": true,
-        "ms": 2096,
-        "items": 144,
-        "pages": 13,
-        "details": 144,
-        "itCandidates": 1,
-        "errors": [],
-        "offers": 1
-      },
-      "remotive": {
-        "ok": true,
-        "ms": 18,
-        "items": 15,
-        "kept": 5,
+        "ms": 57470,
+        "items": 117,
+        "pages": 10,
+        "details": 117,
+        "itCandidates": 5,
         "errors": [],
         "offers": 5
       },
+      "remotive": {
+        "ok": true,
+        "ms": 63,
+        "items": 12,
+        "kept": 2,
+        "errors": [],
+        "offers": 2
+      },
       "tecnoempleo": {
         "ok": true,
-        "ms": 4249,
-        "items": 401,
-        "pages": 19,
+        "ms": 7044,
+        "items": 298,
+        "pages": 11,
         "errors": [
-          "https://www.tecnoempleo.com/ofertas-trabajo/sta.-cruz-de-tenerife?pagina=12: HTTP 404 en https://www.tecnoempleo.com/ofertas-trabajo/sta.-cruz-de-tenerife?pagina=12"
+          "https://www.tecnoempleo.com/ofertas-trabajo/sta.-cruz-de-tenerife?pagina=11: HTTP 404 en https://www.tecnoempleo.com/ofertas-trabajo/sta.-cruz-de-tenerife?pagina=11"
         ],
         "byProvince": {
-          "sta.-cruz-de-tenerife": 309,
-          "las-palmas": 92
+          "sta.-cruz-de-tenerife": 298,
+          "las-palmas": 0
         },
-        "offers": 401
+        "offers": 298
       },
       "wwr": {
         "ok": true,
-        "ms": 18,
+        "ms": 60,
         "items": 25,
-        "kept": 21,
+        "kept": 16,
         "errors": [],
-        "offers": 21
+        "offers": 16
       },
       "manual": {
         "ok": true,
@@ -233,7 +233,7 @@
     "errors": []
   },
   "cache": {
-    "hits": 517,
-    "misses": 78
+    "hits": 0,
+    "misses": 676
   }
 }
