@@ -129,6 +129,9 @@ export async function collectTecnoempleo({
 
   for (const province of provinces) {
     const before = seen.size;
+    // Las ofertas en remoto salen en las dos provincias: una página entera ya
+    // vista en la otra no es el final. Solo lo es la que repite esta provincia.
+    const own = new Set();
     // Un fallo en una provincia no se lleva las demás.
     for (let page = 1; page <= maxPages; page += 1) {
       const url = provinceUrl(province, page);
@@ -136,15 +139,18 @@ export async function collectTecnoempleo({
       try {
         html = await cache.get(url, () => fetchPage(url));
       } catch (error) {
+        if (page > 1 && error.status === 404) break; // pasada la última página
         stats.errors.push(`${url}: ${error.message}`);
         break;
       }
       stats.pages += 1;
       const parsed = parseTecnoempleoPage(html);
+      const repeated = parsed.every((item) => own.has(item.id));
+      for (const item of parsed) own.add(item.id);
       const items = parsed.filter((item) => !seen.has(item.id));
       for (const item of items) seen.add(item.id);
       for (const item of items) offers.push(...toRecords(item, province, today, corpus));
-      if (parsed.length < 10 || !items.length) break; // última página, o una que repite
+      if (parsed.length < 10 || repeated) break; // última página, o una que repite
       await pause();
     }
     stats.byProvince[province.slug] = seen.size - before;

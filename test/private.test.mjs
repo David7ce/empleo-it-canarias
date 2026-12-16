@@ -230,4 +230,19 @@ describe('Tecnoempleo por provincias', () => {
     expect(offers.length).toBeGreaterThan(0);
     expect(offers[0]).toMatchObject({ scope: 'canarias', place: 'Provincia de Las Palmas' });
   });
+
+  it('keeps reading a province past a page already listed in the other one, and ends quietly on the 404', async () => {
+    const { collectTecnoempleo, TECNOEMPLEO_PROVINCES } = await import('../scripts/lib/tecnoempleo.mjs');
+    const shared = fixture('tecnoempleo-list.html').repeat(4); // 12 cards: a full page
+    const local = shared.replace(/<a name="rf-/g, '<a name="rf-fff');
+    const cache = { get: (url, load) => load() };
+    const fetchPage = async (url) => {
+      if (url.endsWith('pagina=2') && url.includes('las-palmas')) return local;
+      if (url.includes('pagina=')) throw Object.assign(new Error('HTTP 404'), { status: 404 });
+      return shared;
+    };
+    const { stats } = await collectTecnoempleo({ cache, fetchPage, pause: async () => {}, provinces: TECNOEMPLEO_PROVINCES });
+    expect(stats.byProvince['las-palmas']).toBe(3);
+    expect(stats.errors).toEqual([]);
+  });
 });
