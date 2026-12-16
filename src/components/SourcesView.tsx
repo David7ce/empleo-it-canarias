@@ -110,7 +110,7 @@ export function SourcesView({ sources }: Props) {
           <code>{`npm run ingest     # descarga BOE, BOC, Cabildo y BOP (últimos ${report.window.days} días)
 npm run build      # genera dist/ con los datos dentro
 npm run preview    # ábrela en el navegador
-npm run task:install  # tarea diaria de Windows (08:00)`}</code>
+# En la web publicada, GitHub Actions lo repite cada día`}</code>
         </pre>
         <dl className="report-grid">
           <div>
