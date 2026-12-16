@@ -22,7 +22,7 @@ npm test           # 81 pruebas; no usa red
 npm run test:live  # red; comprueba las fuentes reales
 npm run build      # tsc + vite -> dist/
 npm run preview    # sirve dist/ (necesario para el verificador)
-npm run task:install  # tarea diaria de Windows (npm run refresh: ingesta, build y commit+push de los datos)
+# En producción: .github/workflows/pages.yml ingesta a diario y publica en GitHub Pages
 node scripts/add-offer.mjs --title "…" --url "https://…"   # oferta a mano
 node scripts/sync-companies.mjs [ruta-al-clon]             # data/companies.json desde el clon
 ```

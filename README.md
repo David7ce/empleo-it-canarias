@@ -77,19 +77,14 @@ npm run build      # genera dist/ con los datos dentro
 npm run preview    # sirve dist/ (aquí el verificador puede cargar el corpus)
 npm test           # pruebas de clasificación, plazos, BOP, exportación y empresas (74, sin red)
 npm run test:live  # comprueba que las cuatro fuentes siguen respondiendo
-npm run task:install  # tarea diaria de Windows que ejecuta npm run refresh
 
 # Directorio de empresas TIC (lista externa, CC0): relee el clon y escribe data/companies.json
 node scripts/sync-companies.mjs [ruta-al-clon]
 ```
 
-`npm run task:install` registra una tarea en el usuario actual (sin
-administrador) que corre `npm run refresh` cada día a las 08:00 y, además, al
-iniciar sesión (5 minutos después, para que haya red), y deja el registro en
-`logs/refresh.log`. El disparador de inicio de sesión cubre los días en que el
-equipo está apagado a las 08:00. Opciones del script: `-Hour`/`-Minute`,
-`-LogonDelayMinutes` y `-NoLogon` (solo el diario). Se quita con
-`npm run task:remove`.
+La web está en <https://david7ce.github.io/empleo-it-canarias/>. El flujo
+`.github/workflows/pages.yml` ingesta los datos cada día (07:00 UTC, también a mano
+con `gh workflow run pages`), hace commit y publica en GitHub Pages.
 
 `npm run refresh` termina con `scripts/commit-data.mjs --push`: hace commit solo
 de los tres ficheros generados (`data/offers.json`, `data/sources.json`,
@@ -256,7 +251,6 @@ de empleo, su web y sus redes.
 scripts/
   ingest.mjs            orquesta la descarga y escribe data/
   live-check.mjs        comprobación opcional de las cuatro fuentes reales
-  install-task.ps1      tarea diaria de Windows (npm run refresh)
   sync-companies.mjs    lee el clon de tech-companies-canarias y escribe data/companies.json
   lib/text.mjs          normalización, fechas, días hábiles
   lib/holidays.mjs      festivos de Canarias y Tenerife, por año y con fuente

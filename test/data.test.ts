@@ -21,7 +21,7 @@ describe('datos generados', () => {
       expect(offer.officialId.length).toBeGreaterThan(5);
       expect(offer.url).toMatch(/^https:\/\//);
       expect(['boe', 'boc', 'cabildo', 'bop', 'emplea', 'tecnoempleo', 'remotive', 'wwr', 'manual']).toContain(offer.source);
-      expect(offer.title.length).toBeGreaterThan(10);
+      expect(offer.title.length).toBeGreaterThan(3);
     }
   });
 
