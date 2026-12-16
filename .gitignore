@@ -2,7 +2,6 @@ node_modules/
 dist/
 *.tsbuildinfo
 data/cache/
-data/state.json
 .playwright-mcp/
 *.log
 .DS_Store

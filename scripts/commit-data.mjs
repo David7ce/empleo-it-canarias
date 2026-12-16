@@ -24,7 +24,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-export const DATA_FILES = ['data/offers.json', 'data/sources.json', 'public/data/corpus.json'];
+export const DATA_FILES = ['data/offers.json', 'data/sources.json', 'data/state.json', 'public/data/corpus.json'];
 export const DATA_PREFIX = 'data: refresh ';
 const BUSY = ['MERGE_HEAD', 'REBASE_HEAD', 'CHERRY_PICK_HEAD', 'REVERT_HEAD', 'rebase-merge', 'rebase-apply'];
 
