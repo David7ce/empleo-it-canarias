@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T14:50:30.537Z",
+  "generatedAt": "2026-12-23T14:41:49.353Z",
   "sources": [
     {
       "id": "boe",
@@ -134,38 +134,38 @@
     }
   ],
   "report": {
-    "generatedAt": "2026-12-22T14:50:30.537Z",
+    "generatedAt": "2026-12-23T14:41:49.353Z",
     "window": {
       "days": 90,
-      "from": "2026-09-24",
-      "to": "2026-12-22"
+      "from": "2026-09-25",
+      "to": "2026-12-23"
     },
     "sources": {
       "boe": {
         "ok": true,
-        "ms": 17705,
+        "ms": 12409,
         "days": 77,
         "daysWithoutBulletin": 13,
-        "items": 2551,
+        "items": 2543,
         "itCandidates": 9,
-        "textFetched": 20,
+        "textFetched": 19,
         "errors": [],
         "offers": 9
       },
       "boc": {
         "ok": true,
-        "ms": 85268,
+        "ms": 60404,
         "bulletins": 65,
-        "items": 1191,
+        "items": 1203,
         "itCandidates": 9,
-        "textFetched": 295,
+        "textFetched": 294,
         "errors": [],
         "daysWithoutBulletin": 25,
         "offers": 9
       },
       "cabildo": {
         "ok": true,
-        "ms": 13875,
+        "ms": 2230,
         "items": 32,
         "itCandidates": 4,
         "errors": [],
@@ -173,47 +173,47 @@
       },
       "bop": {
         "ok": true,
-        "ms": 31718,
-        "days": 40,
-        "daysWithoutBulletin": 50,
-        "items": 1387,
-        "employmentItems": 246,
+        "ms": 27691,
+        "days": 41,
+        "daysWithoutBulletin": 49,
+        "items": 1422,
+        "employmentItems": 253,
         "offers": 1,
         "errors": []
       },
       "emplea": {
         "ok": true,
-        "ms": 69191,
-        "items": 123,
+        "ms": 59792,
+        "items": 124,
         "pages": 11,
-        "details": 123,
-        "itCandidates": 6,
+        "details": 124,
+        "itCandidates": 5,
         "errors": [],
-        "offers": 6
+        "offers": 5
       },
       "remotive": {
         "ok": true,
-        "ms": 131,
-        "items": 13,
+        "ms": 107,
+        "items": 12,
         "kept": 3,
         "errors": [],
         "offers": 3
       },
       "tecnoempleo": {
         "ok": true,
-        "ms": 14496,
-        "items": 298,
+        "ms": 12586,
+        "items": 286,
         "pages": 20,
         "errors": [],
         "byProvince": {
-          "sta.-cruz-de-tenerife": 295,
+          "sta.-cruz-de-tenerife": 283,
           "las-palmas": 3
         },
-        "offers": 298
+        "offers": 286
       },
       "wwr": {
         "ok": true,
-        "ms": 135,
+        "ms": 104,
         "items": 25,
         "kept": 20,
         "errors": [],
@@ -232,6 +232,6 @@
   },
   "cache": {
     "hits": 0,
-    "misses": 705
+    "misses": 704
   }
 }
