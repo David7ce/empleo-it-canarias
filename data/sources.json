@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T14:42:26.554Z",
+  "generatedAt": "2026-12-25T14:35:03.376Z",
   "sources": [
     {
       "id": "boe",
@@ -134,19 +134,19 @@
     }
   ],
   "report": {
-    "generatedAt": "2026-12-24T14:42:26.554Z",
+    "generatedAt": "2026-12-25T14:35:03.376Z",
     "window": {
       "days": 90,
-      "from": "2026-09-26",
-      "to": "2026-12-24"
+      "from": "2026-09-27",
+      "to": "2026-12-25"
     },
     "sources": {
       "boe": {
         "ok": true,
-        "ms": 12266,
+        "ms": 15162,
         "days": 77,
         "daysWithoutBulletin": 13,
-        "items": 2548,
+        "items": 2547,
         "itCandidates": 9,
         "textFetched": 19,
         "errors": [],
@@ -154,7 +154,7 @@
       },
       "boc": {
         "ok": true,
-        "ms": 63367,
+        "ms": 57681,
         "bulletins": 65,
         "items": 1224,
         "itCandidates": 9,
@@ -165,7 +165,7 @@
       },
       "cabildo": {
         "ok": true,
-        "ms": 2162,
+        "ms": 2141,
         "items": 32,
         "itCandidates": 4,
         "errors": [],
@@ -173,27 +173,27 @@
       },
       "bop": {
         "ok": true,
-        "ms": 43807,
-        "days": 40,
-        "daysWithoutBulletin": 50,
-        "items": 1385,
-        "employmentItems": 244,
+        "ms": 11135,
+        "days": 41,
+        "daysWithoutBulletin": 49,
+        "items": 1414,
+        "employmentItems": 251,
         "offers": 1,
         "errors": []
       },
       "emplea": {
         "ok": true,
-        "ms": 59388,
-        "items": 122,
-        "pages": 11,
-        "details": 122,
-        "itCandidates": 4,
+        "ms": 50564,
+        "items": 107,
+        "pages": 10,
+        "details": 107,
+        "itCandidates": 3,
         "errors": [],
-        "offers": 4
+        "offers": 3
       },
       "remotive": {
         "ok": true,
-        "ms": 104,
+        "ms": 118,
         "items": 12,
         "kept": 3,
         "errors": [],
@@ -201,7 +201,7 @@
       },
       "tecnoempleo": {
         "ok": true,
-        "ms": 11715,
+        "ms": 12132,
         "items": 288,
         "pages": 20,
         "errors": [],
@@ -213,15 +213,15 @@
       },
       "wwr": {
         "ok": true,
-        "ms": 92,
+        "ms": 86,
         "items": 25,
-        "kept": 19,
+        "kept": 17,
         "errors": [],
-        "offers": 19
+        "offers": 17
       },
       "manual": {
         "ok": true,
-        "ms": 0,
+        "ms": 1,
         "items": 0,
         "itCandidates": 0,
         "errors": [],
@@ -232,6 +232,6 @@
   },
   "cache": {
     "hits": 0,
-    "misses": 710
+    "misses": 694
   }
 }
