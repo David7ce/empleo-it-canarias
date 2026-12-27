@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-26T13:59:41.852Z",
+  "generatedAt": "2026-12-27T14:17:11.309Z",
   "window": {
     "days": 90,
-    "from": "2026-09-28",
-    "to": "2026-12-26"
+    "from": "2026-09-29",
+    "to": "2026-12-27"
   },
   "count": 6000,
   "fields": [
@@ -17,6 +17,96 @@
     "url"
   ],
   "items": [
+    [
+      "tecnoempleo:TEC-2c3018a78291c3a40440",
+      "tecnoempleo",
+      "TEC-2c3018a78291c3a40440",
+      "Pega Business Analyst Senior",
+      "PANEL Sistemas Informáticos",
+      "2026-12-27",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/pega-business-analyst-senior-panel-sistemas-inform/agile-jira/rf-2c3018a78291c3a40440"
+    ],
+    [
+      "tecnoempleo:TEC-eaf6161d725b839e0946",
+      "tecnoempleo",
+      "TEC-eaf6161d725b839e0946",
+      "Business Analyst CCR | Remoto España",
+      "PANEL Sistemas Informáticos",
+      "2026-12-27",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/business-analyst-ccr-remoto-espana-panel-sistemas-/imm-limits-management/rf-eaf6161d725b839e0946"
+    ],
+    [
+      "tecnoempleo:TEC-b9e613f512a2a3c4ff4e",
+      "tecnoempleo",
+      "TEC-b9e613f512a2a3c4ff4e",
+      "Product Manager producto digital",
+      "PANEL Sistemas Informáticos",
+      "2026-12-27",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/product-manager-producto-digital-panel-sistemas-in/product-management-prod/rf-b9e613f512a2a3c4ff4e"
+    ],
+    [
+      "tecnoempleo:TEC-402a11c8a2fb13417944",
+      "tecnoempleo",
+      "TEC-402a11c8a2fb13417944",
+      "Data Engineer | Databricks, Python, SQL y Postgre",
+      "PANEL Sistemas Informáticos",
+      "2026-12-27",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/data-engineer-databricks-python-sql-postgre-panel-/postgresql-oracle/rf-402a11c8a2fb13417944"
+    ],
+    [
+      "tecnoempleo:TEC-92fe1e03725e1367074f",
+      "tecnoempleo",
+      "TEC-92fe1e03725e1367074f",
+      "Enterprise Architect",
+      "PANEL Sistemas Informáticos",
+      "2026-12-27",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/enterprise-architect-panel-sistemas-informaticos/enterprise-architecture-t/rf-92fe1e03725e1367074f"
+    ],
+    [
+      "tecnoempleo:TEC-bf021d9ac223f34b174a",
+      "tecnoempleo",
+      "TEC-bf021d9ac223f34b174a",
+      "Cloud Engineer / Cloud Architect GCP",
+      "PANEL Sistemas Informáticos",
+      "2026-12-27",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/cloud-engineer-cloud-architect-gcp-panel-sistemas-/google-cloud-platform-t/rf-bf021d9ac223f34b174a"
+    ],
+    [
+      "tecnoempleo:TEC-d4e81f45523743bd704f",
+      "tecnoempleo",
+      "TEC-d4e81f45523743bd704f",
+      "Ejecutiva/o de Cuentas - Agencia MKT",
+      "Social You",
+      "2026-12-27",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/ejecutiva-o-cuentas-agencia-mkt-social-you/marketing-seo/rf-d4e81f45523743bd704f"
+    ],
+    [
+      "tecnoempleo:TEC-e8221932e2fb53c63f45",
+      "tecnoempleo",
+      "TEC-e8221932e2fb53c63f45",
+      "Data Sciencist Fintech",
+      "Social You",
+      "2026-12-27",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/data-sciencist-fintech-social-you/python-ml/rf-e8221932e2fb53c63f45"
+    ],
+    [
+      "tecnoempleo:TEC-d2711d3b92f2b3f29f4b",
+      "tecnoempleo",
+      "TEC-d2711d3b92f2b3f29f4b",
+      "Key Manager",
+      "PANEL Sistemas Informáticos",
+      "2026-12-27",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/key-manager-panel-sistemas-informaticos/hsm-kms/rf-d2711d3b92f2b3f29f4b"
+    ],
     [
       "boe:BOE-A-2026-27243",
       "boe",
@@ -248,24 +338,104 @@
       "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-27265"
     ],
     [
-      "tecnoempleo:TEC-402a11c8a2fb13417944",
+      "tecnoempleo:TEC-2c5a1c6982f013688e48",
       "tecnoempleo",
-      "TEC-402a11c8a2fb13417944",
-      "Data Engineer | Databricks, Python, SQL y Postgre",
-      "PANEL Sistemas Informáticos",
+      "TEC-2c5a1c6982f013688e48",
+      "ADMINISTRADOR/A DE SEGURIDAD DE REDES",
+      "CAS TRAINING",
       "2026-12-26",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/data-engineer-databricks-python-sql-postgre-panel-/postgresql-oracle/rf-402a11c8a2fb13417944"
+      "2026-12-27",
+      "https://www.tecnoempleo.com/administrador-seguridad-redes-cas-training/palo-alto-networks/rf-2c5a1c6982f013688e48"
     ],
     [
-      "tecnoempleo:TEC-d2711d3b92f2b3f29f4b",
+      "tecnoempleo:TEC-09f7199fa25733c2f747",
       "tecnoempleo",
-      "TEC-d2711d3b92f2b3f29f4b",
-      "Key Manager",
-      "PANEL Sistemas Informáticos",
+      "TEC-09f7199fa25733c2f747",
+      "Desarrollador/a Golang (Go)",
+      "Digital Talent Agency",
       "2026-12-26",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/desarrollador-golang-go-digital-talent-agency/apis-restful-grpc/rf-09f7199fa25733c2f747"
+    ],
+    [
+      "tecnoempleo:TEC-bddd1ae5029e93b2d146",
+      "tecnoempleo",
+      "TEC-bddd1ae5029e93b2d146",
+      "Senior / Arquitecto/a de Seguridad de Redes",
+      "Digital Talent Agency",
       "2026-12-26",
-      "https://www.tecnoempleo.com/key-manager-panel-sistemas-informaticos/hsm-kms/rf-d2711d3b92f2b3f29f4b"
+      "2026-12-27",
+      "https://www.tecnoempleo.com/senior-arquitecto-seguridad-redes-digital-talent-a/palo-alto-networks-pris/rf-bddd1ae5029e93b2d146"
+    ],
+    [
+      "tecnoempleo:TEC-f0c31922f2dac3d57943",
+      "tecnoempleo",
+      "TEC-f0c31922f2dac3d57943",
+      "Arquitecto/a de Proteccion de Activos Seguridad IT",
+      "Digital Talent Agency",
+      "2026-12-26",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/arquitecto-proteccion-activos-seguridad-it-digital/ciberseguridad-palo-alt/rf-f0c31922f2dac3d57943"
+    ],
+    [
+      "tecnoempleo:TEC-6ae813afc2d803f98d41",
+      "tecnoempleo",
+      "TEC-6ae813afc2d803f98d41",
+      "DevOps Technician (Public Cloud AWS ). Inglés",
+      "Grupo NS",
+      "2026-12-26",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/devops-technician-public-cloud-aws-ingles-grupo-ns/devops/rf-6ae813afc2d803f98d41"
+    ],
+    [
+      "tecnoempleo:TEC-74c912ff42b593e49242",
+      "tecnoempleo",
+      "TEC-74c912ff42b593e49242",
+      "Analista Funcional Senior SAP TRM",
+      "Arelance",
+      "2026-12-26",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/analista-funcional-senior-sap-trm-arelance/sap-trm-sap-fscm-trm/rf-74c912ff42b593e49242"
+    ],
+    [
+      "tecnoempleo:TEC-09661ecce20523a18d4a",
+      "tecnoempleo",
+      "TEC-09661ecce20523a18d4a",
+      "Expert Investigacion Operativa y Optimizacion",
+      "Grupo Digital",
+      "2026-12-26",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/expert-investigacion-operativa-optimizacion-grupo-/ibm-ilog-cplex/rf-09661ecce20523a18d4a"
+    ],
+    [
+      "tecnoempleo:TEC-fb8912e1b267e392cb44",
+      "tecnoempleo",
+      "TEC-fb8912e1b267e392cb44",
+      "Arquitecto/a OpenShift",
+      "CAS TRAINING",
+      "2026-12-26",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/arquitecto-openshift-cas-training/red-hat-kubernetes/rf-fb8912e1b267e392cb44"
+    ],
+    [
+      "tecnoempleo:TEC-23971006f28f233cb647",
+      "tecnoempleo",
+      "TEC-23971006f28f233cb647",
+      "Technical Lead - Cloud",
+      "Baoss",
+      "2026-12-26",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/technical-lead-cloud-baoss/kubernetes-docker/rf-23971006f28f233cb647"
+    ],
+    [
+      "tecnoempleo:TEC-dd2e140be2bfe38a614d",
+      "tecnoempleo",
+      "TEC-dd2e140be2bfe38a614d",
+      "Responsable GRC (Cliente Final)",
+      "Michael Page",
+      "2026-12-26",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/responsable-grc-cliente-final-michael-page/grc/rf-dd2e140be2bfe38a614d"
     ],
     [
       "boe:BOE-A-2026-27157",
@@ -644,38 +814,8 @@
       "Administrador/a Senior Middleware",
       "Grupo NS",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/administrador-senior-middleware-grupo-ns/oracle-websphere/rf-f6a41fe2326e4307844c"
-    ],
-    [
-      "tecnoempleo:TEC-09661ecce20523a18d4a",
-      "tecnoempleo",
-      "TEC-09661ecce20523a18d4a",
-      "Expert Investigacion Operativa y Optimizacion",
-      "Grupo Digital",
-      "2026-12-25",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/expert-investigacion-operativa-optimizacion-grupo-/ibm-ilog-cplex/rf-09661ecce20523a18d4a"
-    ],
-    [
-      "tecnoempleo:TEC-fb8912e1b267e392cb44",
-      "tecnoempleo",
-      "TEC-fb8912e1b267e392cb44",
-      "Arquitecto/a OpenShift",
-      "CAS TRAINING",
-      "2026-12-25",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/arquitecto-openshift-cas-training/red-hat-kubernetes/rf-fb8912e1b267e392cb44"
-    ],
-    [
-      "tecnoempleo:TEC-23971006f28f233cb647",
-      "tecnoempleo",
-      "TEC-23971006f28f233cb647",
-      "Technical Lead - Cloud",
-      "Baoss",
-      "2026-12-25",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/technical-lead-cloud-baoss/kubernetes-docker/rf-23971006f28f233cb647"
     ],
     [
       "tecnoempleo:TEC-e89e13e2b210634aca4a",
@@ -684,7 +824,7 @@
       "Arquitecto/a OpenShift",
       "Serem",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/arquitecto-openshift-serem/kubernetes-devops/rf-e89e13e2b210634aca4a"
     ],
     [
@@ -694,7 +834,7 @@
       "Backend Developer PHP / TypeScript",
       "Codery",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/backend-developer-php-typescript-codery/javascript-api-rest/rf-e29c1f1d12be7341a542"
     ],
     [
@@ -704,7 +844,7 @@
       "Release Manager",
       "UST",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/release-manager-ust/github-actions-aws/rf-ff4b1a695234f30d054f"
     ],
     [
@@ -714,7 +854,7 @@
       "Perfil Desarrollo ServiceNow",
       "Digital Talent Agency",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/perfil-desarrollo-servicenow-digital-talent-agency/javascript-scripting/rf-277e1a2a62ddd38ea047"
     ],
     [
@@ -724,7 +864,7 @@
       "Consultor/a SAP PM / EAM",
       "Baoss",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-sap-pm-eam-baoss/sap-pm/rf-0a4f1661020f03ba6c40"
     ],
     [
@@ -734,7 +874,7 @@
       "Data Engineer (Python - PySpark - AWS)",
       "Arelance",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/data-engineer-python-pyspark-aws-arelance/etl-big-data/rf-d3b3166f82e763c7564c"
     ],
     [
@@ -744,18 +884,8 @@
       "Administrador de Sistemas Middleware",
       "Serem",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/administrador-sistemas-middleware-serem/oracle-microsoft/rf-1a3b165bc20233681340"
-    ],
-    [
-      "tecnoempleo:TEC-2c3018a78291c3a40440",
-      "tecnoempleo",
-      "TEC-2c3018a78291c3a40440",
-      "Pega Business Analyst Senior",
-      "PANEL Sistemas Informáticos",
-      "2026-12-25",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/pega-business-analyst-senior-panel-sistemas-inform/agile-jira/rf-2c3018a78291c3a40440"
     ],
     [
       "tecnoempleo:TEC-c6411f7772e6239f0341",
@@ -764,18 +894,8 @@
       "Project Manager - Calypso",
       "Baoss",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/project-manager-calypso-baoss/sql/rf-c6411f7772e6239f0341"
-    ],
-    [
-      "tecnoempleo:TEC-d4e81f45523743bd704f",
-      "tecnoempleo",
-      "TEC-d4e81f45523743bd704f",
-      "Ejecutiva/o de Cuentas - Agencia MKT",
-      "Social You",
-      "2026-12-25",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/ejecutiva-o-cuentas-agencia-mkt-social-you/marketing-seo/rf-d4e81f45523743bd704f"
     ],
     [
       "tecnoempleo:TEC-ff5b19aec2e0c341fe48",
@@ -784,7 +904,7 @@
       "Programador/a Jr COBOL AS/400",
       "Serem",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/programador-jr-cobol-400-serem/ibm-as-400/rf-ff5b19aec2e0c341fe48"
     ],
     [
@@ -794,18 +914,8 @@
       "Senior Java AEM Developer",
       "Serem",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/senior-java-aem-developer-serem/java/rf-eaeb121182aa4335ea4f"
-    ],
-    [
-      "tecnoempleo:TEC-e62a1de4025be3201049",
-      "tecnoempleo",
-      "TEC-e62a1de4025be3201049",
-      "Senior DevOps Engineer",
-      "Baoss",
-      "2026-12-25",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/senior-devops-engineer-baoss/azure-devops-github-enterprise/rf-e62a1de4025be3201049"
     ],
     [
       "tecnoempleo:TEC-db6c191d22def370254a",
@@ -814,8 +924,18 @@
       "Analista Funcional IT - Sector Seguros",
       "Serem",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/analista-funcional-it-sector-seguros-serem/analista-funcional/rf-db6c191d22def370254a"
+    ],
+    [
+      "tecnoempleo:TEC-e62a1de4025be3201049",
+      "tecnoempleo",
+      "TEC-e62a1de4025be3201049",
+      "Senior DevOps Engineer",
+      "Baoss",
+      "2026-12-25",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/senior-devops-engineer-baoss/azure-devops-github-enterprise/rf-e62a1de4025be3201049"
     ],
     [
       "tecnoempleo:TEC-515f1c3912bac374b448",
@@ -824,7 +944,7 @@
       "Desarrollador Salesforce",
       "Serem",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/desarrollador-salesforce-serem/apex-lightning-web-components/rf-515f1c3912bac374b448"
     ],
     [
@@ -834,7 +954,7 @@
       "Desarrollador/a PowerBuilder + PL/SQL Oracle",
       "PSS",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/desarrollador-powerbuilder-pl-sql-oracle-pss/pl-sql-net/rf-b070138ba25893805b41"
     ],
     [
@@ -844,7 +964,7 @@
       "Desarrollador/a Frontend Cells",
       "Serem",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/desarrollador-frontend-cells-serem/web-components-lit/rf-6fb215e7029333fb4d4d"
     ],
     [
@@ -854,7 +974,7 @@
       "Consultor/a SAP SuccessFactors Employee Central",
       "EXDESIS",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-sap-successfactors-employee-central-exde/employee-central-ec/rf-cf0911e872bf6345bc4c"
     ],
     [
@@ -864,7 +984,7 @@
       "Desarrolladores de Software – C# / .NET y/o Java",
       "Seltime",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/desarrolladores-software-c-net-y-o-java-seltime/c-kubernetes/rf-c3e71eea024343a02e41"
     ],
     [
@@ -874,7 +994,7 @@
       "QA Engineer / Tester Funcional (WebdriverIO)",
       "Arelance",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/qa-engineer-tester-funcional-webdriverio-arelance/webdriverio/rf-c5ab1a1bd2b683409149"
     ],
     [
@@ -884,7 +1004,7 @@
       "Consultor/a Senior SAP BPC y SAP BW/4HANA",
       "Baoss",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-senior-sap-bpc-sap-bw-4hana-baoss/sap-bpc/rf-f4fe1dd25286930b8049"
     ],
     [
@@ -894,7 +1014,7 @@
       "Desarrolladores Full Stack - React / Node.js",
       "Seltime",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/desarrolladores-full-stack-react-nodejs-seltime/drupal/rf-69c6116ed2fc931ef643"
     ],
     [
@@ -904,7 +1024,7 @@
       "Senior AI Engineer",
       "Serem",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/senior-ai-engineer-serem/ia-llms/rf-c7261e0d52abd3041f40"
     ],
     [
@@ -914,7 +1034,7 @@
       "Desarrollador/a scala",
       "CAS TRAINING",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/desarrollador-scala-cas-training/big-data-aws/rf-71f5161882cf6339c64d"
     ],
     [
@@ -924,7 +1044,7 @@
       "Frontend Developer (Cells & TypeScript)",
       "Arelance",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/frontend-developer-cells-typescript-arelance/lit-web-components/rf-ebdc19682243c3f53742"
     ],
     [
@@ -934,7 +1054,7 @@
       "Data Engineer DBT",
       "Baoss",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/data-engineer-dbt-baoss/azure-aws/rf-a7b61e33e23c03438d4e"
     ],
     [
@@ -944,18 +1064,18 @@
       "SAP Solutions Architect - SAP BTP / S/4HANA / HCM",
       "Baoss",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/sap-solutions-architect-sap-btp-s-4hana-hcm-baoss/sap-btp-sap-s-4hana/rf-00ab157bd274332b3a41"
     ],
     [
-      "tecnoempleo:TEC-bf021d9ac223f34b174a",
+      "tecnoempleo:TEC-c94d1364224973ee1849",
       "tecnoempleo",
-      "TEC-bf021d9ac223f34b174a",
-      "Cloud Engineer / Cloud Architect GCP",
-      "PANEL Sistemas Informáticos",
+      "TEC-c94d1364224973ee1849",
+      "Service Security Manager",
+      "UST",
       "2026-12-25",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/cloud-engineer-cloud-architect-gcp-panel-sistemas-/google-cloud-platform-t/rf-bf021d9ac223f34b174a"
+      "2026-12-27",
+      "https://www.tecnoempleo.com/service-security-manager-ust/mssp-soc/rf-c94d1364224973ee1849"
     ],
     [
       "tecnoempleo:TEC-c57117a272bea391844b",
@@ -964,7 +1084,7 @@
       "eLearning Lead",
       "HAYS",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/elearning-lead-hays/scorm-xapi/rf-c57117a272bea391844b"
     ],
     [
@@ -974,18 +1094,8 @@
       "Senior Java Engineer - Distributed System",
       "UST",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/senior-java-engineer-distributed-system-ust/apis-sdlc/rf-6be2150a62f883c7a944"
-    ],
-    [
-      "tecnoempleo:TEC-6ae813afc2d803f98d41",
-      "tecnoempleo",
-      "TEC-6ae813afc2d803f98d41",
-      "DevOps Technician (Public Cloud AWS ). Inglés",
-      "Grupo NS",
-      "2026-12-25",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/devops-technician-public-cloud-aws-ingles-grupo-ns/devops/rf-6ae813afc2d803f98d41"
     ],
     [
       "tecnoempleo:TEC-5fb213c2c25563f2ea43",
@@ -994,58 +1104,8 @@
       "Business Developer Agencia Digital",
       "Michael Page",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/business-developer-agencia-digital-michael-page/marketing/rf-5fb213c2c25563f2ea43"
-    ],
-    [
-      "tecnoempleo:TEC-bddd1ae5029e93b2d146",
-      "tecnoempleo",
-      "TEC-bddd1ae5029e93b2d146",
-      "Senior / Arquitecto/a de Seguridad de Redes",
-      "Digital Talent Agency",
-      "2026-12-25",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/senior-arquitecto-seguridad-redes-digital-talent-a/palo-alto-networks-pris/rf-bddd1ae5029e93b2d146"
-    ],
-    [
-      "tecnoempleo:TEC-f0c31922f2dac3d57943",
-      "tecnoempleo",
-      "TEC-f0c31922f2dac3d57943",
-      "Arquitecto/a de Proteccion de Activos Seguridad IT",
-      "Digital Talent Agency",
-      "2026-12-25",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/arquitecto-proteccion-activos-seguridad-it-digital/ciberseguridad-palo-alt/rf-f0c31922f2dac3d57943"
-    ],
-    [
-      "tecnoempleo:TEC-c94d1364224973ee1849",
-      "tecnoempleo",
-      "TEC-c94d1364224973ee1849",
-      "Service Security Manager",
-      "UST",
-      "2026-12-25",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/service-security-manager-ust/mssp-soc/rf-c94d1364224973ee1849"
-    ],
-    [
-      "tecnoempleo:TEC-63141e2aa21773147f42",
-      "tecnoempleo",
-      "TEC-63141e2aa21773147f42",
-      "AI Engineer / Generative AI Expert",
-      "Digital Talent Agency",
-      "2026-12-25",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/ai-engineer-generative-ai-expert-digital-talent-ag/llm-rag/rf-63141e2aa21773147f42"
-    ],
-    [
-      "tecnoempleo:TEC-b81f107862b373e2514f",
-      "tecnoempleo",
-      "TEC-b81f107862b373e2514f",
-      "PHP Developer",
-      "HAYS",
-      "2026-12-25",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/php-developer-hays/laravel-codeigniter/rf-b81f107862b373e2514f"
     ],
     [
       "tecnoempleo:TEC-14d61b6b026673d89d4d",
@@ -1054,8 +1114,18 @@
       "Consultor/a Senior de Banca y Tecnologia",
       "Grupo Digital",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-senior-banca-tecnologia-grupo-digital/azure-aws/rf-14d61b6b026673d89d4d"
+    ],
+    [
+      "tecnoempleo:TEC-63141e2aa21773147f42",
+      "tecnoempleo",
+      "TEC-63141e2aa21773147f42",
+      "AI Engineer / Generative AI Expert",
+      "Digital Talent Agency",
+      "2026-12-25",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/ai-engineer-generative-ai-expert-digital-talent-ag/llm-rag/rf-63141e2aa21773147f42"
     ],
     [
       "tecnoempleo:TEC-7f601ff2d2f5e343e347",
@@ -1064,8 +1134,18 @@
       "SCRIPTING & AUTOMATION SME",
       "HAYS",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/scripting-automation-sme-hays/xwiki-lms/rf-7f601ff2d2f5e343e347"
+    ],
+    [
+      "tecnoempleo:TEC-b81f107862b373e2514f",
+      "tecnoempleo",
+      "TEC-b81f107862b373e2514f",
+      "PHP Developer",
+      "HAYS",
+      "2026-12-25",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/php-developer-hays/laravel-codeigniter/rf-b81f107862b373e2514f"
     ],
     [
       "tecnoempleo:TEC-5717184f324c53991846",
@@ -1074,7 +1154,7 @@
       "Cyber Security Engineer (m/f/d)",
       "Empresa no indicada",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/cyber-security-engineer-m-f-d/ciberseguridad/rf-5717184f324c53991846"
     ],
     [
@@ -1084,18 +1164,8 @@
       "Full Stack Developer",
       "Serem",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/full-stack-developer-serem/java-spring-boot/rf-a4641c5ed22d83bf6c40"
-    ],
-    [
-      "tecnoempleo:TEC-74c912ff42b593e49242",
-      "tecnoempleo",
-      "TEC-74c912ff42b593e49242",
-      "Analista Funcional Senior SAP TRM",
-      "Arelance",
-      "2026-12-25",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/analista-funcional-senior-sap-trm-arelance/sap-trm-sap-fscm-trm/rf-74c912ff42b593e49242"
     ],
     [
       "tecnoempleo:TEC-38cf1b7ed21193c53744",
@@ -1104,7 +1174,7 @@
       "Head of Data & AI Governance (gn)",
       "Empresa no indicada",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/head-of-data-ai-governance-gn/data/rf-38cf1b7ed21193c53744"
     ],
     [
@@ -1114,7 +1184,7 @@
       "Desarrollador/a Oracle APEX",
       "PANEL Sistemas Informáticos",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/desarrollador-oracle-apex-panel-sistemas-informati/pl-sql-sql/rf-ea781ea882a1639ee646"
     ],
     [
@@ -1124,18 +1194,8 @@
       "Data Engineer Palantir- Remoto España",
       "PANEL Sistemas Informáticos",
       "2026-12-25",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/data-engineer-palantir-remoto-espana-panel-sistema/palantir-foundry-palant/rf-915b1a185239d37ee24e"
-    ],
-    [
-      "tecnoempleo:TEC-eaf6161d725b839e0946",
-      "tecnoempleo",
-      "TEC-eaf6161d725b839e0946",
-      "Business Analyst CCR | Remoto España",
-      "PANEL Sistemas Informáticos",
-      "2026-12-25",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/business-analyst-ccr-remoto-espana-panel-sistemas-/imm-limits-management/rf-eaf6161d725b839e0946"
     ],
     [
       "boe:BOE-A-2026-27054",
@@ -1904,7 +1964,7 @@
       "Vigilante de seguridad",
       "Prosegur",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24632/vigilante-de-seguridad-97"
     ],
     [
@@ -1914,7 +1974,7 @@
       "Encargado/a mecánico",
       "Sampol",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24631/encargado-a-mecanico"
     ],
     [
@@ -1924,7 +1984,7 @@
       "Técnico/a de mantenimiento",
       "Servatur Hotels & Resorts",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24630/tecnico-a-de-mantenimiento-113"
     ],
     [
@@ -1934,7 +1994,7 @@
       "Cajero/a",
       "Lidl",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24629/cajero-a-59"
     ],
     [
@@ -1944,7 +2004,7 @@
       "Promotor/a",
       "Grupo Eulen",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24628/promotor-a-25"
     ],
     [
@@ -1954,7 +2014,7 @@
       "Enfermero/a",
       "Hospiten",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24627/enfermero-a-243"
     ],
     [
@@ -1964,7 +2024,7 @@
       "Tubero/a industrial",
       "Veolia",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24626/tubero7a-industrial"
     ],
     [
@@ -1974,7 +2034,7 @@
       "Jefe/a de buque",
       "Tenerife Shipyards",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24625/jefe-a-de-buque"
     ],
     [
@@ -1984,7 +2044,7 @@
       "Montador/a",
       "Dormitorum",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24624/montador-a-2"
     ],
     [
@@ -1994,7 +2054,7 @@
       "Ayudante de servicios técnicos",
       "Dreamplace Hotels & Resorts",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24623/ayudante-de-servicios-tecnicos"
     ],
     [
@@ -2004,7 +2064,7 @@
       "Agente de reservas hoteleras",
       "Hovima Hotels",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24622/agente-de-reservas-hoteleras"
     ],
     [
@@ -2014,7 +2074,7 @@
       "Cuidador/a",
       "Fundación Hospitalarias Tenerife",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24621/cuidador-a-51"
     ],
     [
@@ -2024,7 +2084,7 @@
       "Vendedor/a",
       "Sabor a España",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24620/vendedor-a-578"
     ],
     [
@@ -2034,7 +2094,7 @@
       "Personal de cocina",
       "Landmar Hoteles",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24619/personal-de-cocina-29"
     ],
     [
@@ -2044,7 +2104,7 @@
       "Subgobernancia de pisos",
       "Landmar Hoteles",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24618/subgobernancia-de-pisos"
     ],
     [
@@ -2054,7 +2114,7 @@
       "Fisioterapeuta",
       "Gerovitae La Guancha S.A. Centro Sociosanitario",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24616/fisioterapeuta-81"
     ],
     [
@@ -2064,7 +2124,7 @@
       "Enfermero/a",
       "Gerovitae La Guancha S.A. Centro Sociosanitario",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24615/enfermero-a-242"
     ],
     [
@@ -2074,18 +2134,8 @@
       "Gerocultor/a",
       "Gerovitae La Guancha S.A. Centro Sociosanitario",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24617/gerocultor-a-37"
-    ],
-    [
-      "tecnoempleo:TEC-b9e613f512a2a3c4ff4e",
-      "tecnoempleo",
-      "TEC-b9e613f512a2a3c4ff4e",
-      "Product Manager producto digital",
-      "PANEL Sistemas Informáticos",
-      "2026-12-24",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/product-manager-producto-digital-panel-sistemas-in/product-management-prod/rf-b9e613f512a2a3c4ff4e"
     ],
     [
       "tecnoempleo:TEC-754c13706242132ba04f",
@@ -2094,7 +2144,7 @@
       "SAP CAR Consultant (Customer Activity Repository)",
       "Serem",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/sap-car-consultant-customer-activity-repository-se/hana/rf-754c13706242132ba04f"
     ],
     [
@@ -2104,7 +2154,7 @@
       "Tester QA",
       "Baoss",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/tester-qa-baoss/calidad-funcional-testing-funcional/rf-415c1c41024853d5974b"
     ],
     [
@@ -2114,7 +2164,7 @@
       "Desarrollador/a Murex Datamart",
       "Arelance",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/desarrollador-murex-datamart-arelance/datamart/rf-8b481aa3929103932c4d"
     ],
     [
@@ -2124,7 +2174,7 @@
       "Desarrollador Python",
       "Social You",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/desarrollador-python-social-you/fastapi-postgresql/rf-09771b37a25f53474441"
     ],
     [
@@ -2134,18 +2184,8 @@
       "SEM Specialist",
       "Social You",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/sem-specialist-social-you/ppc-pmax/rf-d15a10a032abd3364548"
-    ],
-    [
-      "tecnoempleo:TEC-e8221932e2fb53c63f45",
-      "tecnoempleo",
-      "TEC-e8221932e2fb53c63f45",
-      "Data Sciencist Fintech",
-      "Social You",
-      "2026-12-24",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/data-sciencist-fintech-social-you/python-ml/rf-e8221932e2fb53c63f45"
     ],
     [
       "tecnoempleo:TEC-db641e95a28163d8394c",
@@ -2154,7 +2194,7 @@
       "QA Engineer Guidewire & Integrations",
       "Social You",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/qa-engineer-guidewire-integrations-social-you/rest-soap/rf-db641e95a28163d8394c"
     ],
     [
@@ -2164,7 +2204,7 @@
       "Consultor/a Funcional Senior SAP TRM",
       "EXDESIS",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-funcional-senior-sap-trm-exdesis/sap-trm-sap-fscm/rf-f6451f58e2d483539a4b"
     ],
     [
@@ -2174,7 +2214,7 @@
       "Consultor/a Funcional-Técnico/a Dynamics 365",
       "PANEL Sistemas Informáticos",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-funcional-tecnico-dynamics-365-panel-sis/dynamics-365-customer-i/rf-69eb16c532fb2321f445"
     ],
     [
@@ -2184,18 +2224,8 @@
       "Programadores SAP IS-U / CM",
       "Second Window",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/programadores-sap-is-u-cm-second-window/sap-is-u-cm/rf-baa11a7442fd13b62c4b"
-    ],
-    [
-      "tecnoempleo:TEC-2c5a1c6982f013688e48",
-      "tecnoempleo",
-      "TEC-2c5a1c6982f013688e48",
-      "ADMINISTRADOR/A DE SEGURIDAD DE REDES",
-      "CAS TRAINING",
-      "2026-12-24",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/administrador-seguridad-redes-cas-training/palo-alto-networks/rf-2c5a1c6982f013688e48"
     ],
     [
       "tecnoempleo:TEC-5243195f120d53517e41",
@@ -2204,7 +2234,7 @@
       "Analista CEGID PeopleNet (Meta4)",
       "Second Window",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/analista-cegid-peoplenet-meta4-second-window/cegid/rf-5243195f120d53517e41"
     ],
     [
@@ -2214,7 +2244,7 @@
       "Ingeniero/a de Plataformas (Kubernetes, OpenShift/",
       "PSS",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/ingeniero-plataformas-kubernetes-openshift-pss/aks-platform-engineering/rf-11c514d2423813815e4b"
     ],
     [
@@ -2224,7 +2254,7 @@
       "Técnico/a de Sistemas Webmethods",
       "Baoss",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/tecnico-sistemas-webmethods-baoss/webmethods/rf-4f881e4cd238d340cb4c"
     ],
     [
@@ -2234,7 +2264,7 @@
       "Analista Programador Dynamics 365 CRM",
       "Serem",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/analista-programador-dynamics-365-crm-serem/dynamics-365-d365/rf-dc7e1cfd62d283d5094d"
     ],
     [
@@ -2244,7 +2274,7 @@
       "Consultor/a Senior BMC Helix/BMC Remedy en remoto",
       "Digital Talent Agency",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-senior-bmc-helix-bmc-remedy-en-remoto-di/cmdb/rf-456a1d50f24323a1504c"
     ],
     [
@@ -2254,18 +2284,8 @@
       "Desarrollador/a Microsoft Power Platform",
       "Arelance",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/desarrollador-microsoft-power-platform-arelance/microsoft-power-platform-p/rf-6c6a1eeae24923aabe4d"
-    ],
-    [
-      "tecnoempleo:TEC-92fe1e03725e1367074f",
-      "tecnoempleo",
-      "TEC-92fe1e03725e1367074f",
-      "Enterprise Architect",
-      "PANEL Sistemas Informáticos",
-      "2026-12-24",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/enterprise-architect-panel-sistemas-informaticos/enterprise-architecture-t/rf-92fe1e03725e1367074f"
     ],
     [
       "tecnoempleo:TEC-72f913ced2a0f382424c",
@@ -2274,18 +2294,8 @@
       "Consultor SAP MM/PM Técn-Funcional",
       "Green Code S&S IT",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-sap-mm-pm-tecn-funcional-green-code-s-s-/abap-sap-mm/rf-72f913ced2a0f382424c"
-    ],
-    [
-      "tecnoempleo:TEC-186b1e22d277134dd04a",
-      "tecnoempleo",
-      "TEC-186b1e22d277134dd04a",
-      "Desarrollador/a Backend Java - AWS",
-      "Baoss",
-      "2026-12-24",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/desarrollador-backend-java-aws-baoss/springboot-jpa/rf-186b1e22d277134dd04a"
     ],
     [
       "tecnoempleo:TEC-5e8112b13229a3259d46",
@@ -2294,7 +2304,7 @@
       "Analista Desarrollador/a GIS",
       "Arelance",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/analista-desarrollador-gis-arelance/python-arcgis/rf-5e8112b13229a3259d46"
     ],
     [
@@ -2304,8 +2314,18 @@
       "FullStack Developers",
       "Seltime",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/fullstack-developers-seltime/java-angular/rf-313a1dc332208366774d"
+    ],
+    [
+      "tecnoempleo:TEC-186b1e22d277134dd04a",
+      "tecnoempleo",
+      "TEC-186b1e22d277134dd04a",
+      "Desarrollador/a Backend Java - AWS",
+      "Baoss",
+      "2026-12-24",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/desarrollador-backend-java-aws-baoss/springboot-jpa/rf-186b1e22d277134dd04a"
     ],
     [
       "tecnoempleo:TEC-c7351cd2420a63bc2946",
@@ -2314,18 +2334,18 @@
       "Analista Programador/a Dynamics 365 CRM",
       "Digital Talent Agency",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/analista-programador-dynamics-365-crm-digital-tale/dynamics365-dynamicscrm/rf-c7351cd2420a63bc2946"
     ],
     [
-      "tecnoempleo:TEC-e411108c82d313dee34b",
+      "tecnoempleo:TEC-de151e6452ec13d4294f",
       "tecnoempleo",
-      "TEC-e411108c82d313dee34b",
-      "IT Analista Funcional",
-      "Michael Page",
+      "TEC-de151e6452ec13d4294f",
+      "Tecnico/a DevOps CI/CD",
+      "Grupo Digital",
       "2026-12-24",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/it-analista-funcional-michael-page/oracle-sql/rf-e411108c82d313dee34b"
+      "2026-12-27",
+      "https://www.tecnoempleo.com/tecnico-devops-ci-cd-grupo-digital/ci-cd-java/rf-de151e6452ec13d4294f"
     ],
     [
       "tecnoempleo:TEC-52fc1949c2cf4346f14f",
@@ -2334,7 +2354,7 @@
       "Product Manager",
       "UST",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/product-manager-ust/agile-jira/rf-52fc1949c2cf4346f14f"
     ],
     [
@@ -2344,7 +2364,7 @@
       "Programador/a en Adobe Campaign Classic",
       "Grupo NS",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/programador-en-adobe-campaign-classic-grupo-ns/sql-html/rf-1f5e1657823d33e22647"
     ],
     [
@@ -2354,18 +2374,8 @@
       "Consultor/a SAP Ariba SLP",
       "Grupo Digital",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-sap-ariba-slp-grupo-digital/sap-ariba-slp-sap-ariba/rf-6c56167302eae32f534b"
-    ],
-    [
-      "tecnoempleo:TEC-02e7152cf25123a1f041",
-      "tecnoempleo",
-      "TEC-02e7152cf25123a1f041",
-      "WORKPLACE ENGINEER (Tech Solutions)",
-      "Michael Page",
-      "2026-12-24",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/workplace-engineer-tech-solutions-michael-page/windows-intune/rf-02e7152cf25123a1f041"
     ],
     [
       "tecnoempleo:TEC-b1e715ee228ba3f04546",
@@ -2374,18 +2384,18 @@
       "Grid code compliance",
       "HAYS",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/grid-code-compliance-hays/ingenieria/rf-b1e715ee228ba3f04546"
     ],
     [
-      "tecnoempleo:TEC-0ace1b18b2b62353af41",
+      "tecnoempleo:TEC-02e7152cf25123a1f041",
       "tecnoempleo",
-      "TEC-0ace1b18b2b62353af41",
-      "SAP IS U Billing Specialist",
-      "Grupo Digital",
+      "TEC-02e7152cf25123a1f041",
+      "WORKPLACE ENGINEER (Tech Solutions)",
+      "Michael Page",
       "2026-12-24",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/sap-is-u-billing-specialist-grupo-digital/sap-is-u-billing-group-billing/rf-0ace1b18b2b62353af41"
+      "2026-12-27",
+      "https://www.tecnoempleo.com/workplace-engineer-tech-solutions-michael-page/windows-intune/rf-02e7152cf25123a1f041"
     ],
     [
       "tecnoempleo:TEC-c78219434212d3c8614b",
@@ -2394,8 +2404,18 @@
       "Consultor/a Senior de Negocio (Teletrabajo)",
       "Grupo NS",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-senior-negocio-teletrabajo-grupo-ns/analisis-funcional-cdcj/rf-c78219434212d3c8614b"
+    ],
+    [
+      "tecnoempleo:TEC-0ace1b18b2b62353af41",
+      "tecnoempleo",
+      "TEC-0ace1b18b2b62353af41",
+      "SAP IS U Billing Specialist",
+      "Grupo Digital",
+      "2026-12-24",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/sap-is-u-billing-specialist-grupo-digital/sap-is-u-billing-group-billing/rf-0ace1b18b2b62353af41"
     ],
     [
       "tecnoempleo:TEC-4c8f123522b82364a343",
@@ -2404,7 +2424,7 @@
       "Solution Architect Security & IAM",
       "Grupo Digital",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/solution-architect-security-iam-grupo-digital/devops-ansible/rf-4c8f123522b82364a343"
     ],
     [
@@ -2414,7 +2434,7 @@
       "Cisco Network Engineer (Teletrabajo)",
       "Grupo NS",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/cisco-network-engineer-teletrabajo-grupo-ns/sd-wan-fortinet/rf-c8c6191bc2e37363f048"
     ],
     [
@@ -2424,7 +2444,7 @@
       "Consultor/a SAP SuccessFactors ECP (Remoto)",
       "Grupo Digital",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-sap-successfactors-ecp-remoto-grupo-digi/sap-success-factors-sap/rf-73901ff0e2a4333a7249"
     ],
     [
@@ -2434,28 +2454,8 @@
       "Social Media Listening",
       "HAYS",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/social-media-listening-hays/semrush-adobe-analytics/rf-76fc12fcb29cb3807c47"
-    ],
-    [
-      "tecnoempleo:TEC-de151e6452ec13d4294f",
-      "tecnoempleo",
-      "TEC-de151e6452ec13d4294f",
-      "Tecnico/a DevOps CI/CD",
-      "Grupo Digital",
-      "2026-12-24",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/tecnico-devops-ci-cd-grupo-digital/ci-cd-java/rf-de151e6452ec13d4294f"
-    ],
-    [
-      "tecnoempleo:TEC-09f7199fa25733c2f747",
-      "tecnoempleo",
-      "TEC-09f7199fa25733c2f747",
-      "Desarrollador/a Golang (Go)",
-      "Digital Talent Agency",
-      "2026-12-24",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/desarrollador-golang-go-digital-talent-agency/apis-restful-grpc/rf-09f7199fa25733c2f747"
     ],
     [
       "tecnoempleo:TEC-fe301cc7f2d8c3ef1449",
@@ -2464,8 +2464,18 @@
       "Ingeniero de Software Java",
       "Michael Page",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/ingeniero-software-java-michael-page/sql-pl-sql/rf-fe301cc7f2d8c3ef1449"
+    ],
+    [
+      "tecnoempleo:TEC-e411108c82d313dee34b",
+      "tecnoempleo",
+      "TEC-e411108c82d313dee34b",
+      "IT Analista Funcional",
+      "Michael Page",
+      "2026-12-24",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/it-analista-funcional-michael-page/oracle-sql/rf-e411108c82d313dee34b"
     ],
     [
       "tecnoempleo:TEC-9f22184902ee339d2e42",
@@ -2474,7 +2484,7 @@
       "Personalized Internet Assessor - Basque (Spain)",
       "TELUS International",
       "2026-12-24",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/personalized-internet-assessor-basque-spain-telus-/internet-research-artif/rf-9f22184902ee339d2e42"
     ],
     [
@@ -3164,7 +3174,7 @@
       "Trabajador/a social",
       "Cruz Roja",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24614/trabajador-a-social-96"
     ],
     [
@@ -3174,7 +3184,7 @@
       "Higienista bucodental",
       "Adeslas Dental",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24613/higienista-bucodental-113"
     ],
     [
@@ -3184,7 +3194,7 @@
       "Gerocultor/a",
       "Emera Tenerife",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24612/gerocultor-a-36"
     ],
     [
@@ -3194,7 +3204,7 @@
       "Enfermero/a",
       "Asepeyo",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24611/enfermero-a-241"
     ],
     [
@@ -3204,7 +3214,7 @@
       "Ayudante de camarero/a",
       "Dreamplace Hotels & Resorts",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24609/ayudante-de-camarero-a-493"
     ],
     [
@@ -3214,7 +3224,7 @@
       "Electricista y electromecánico/a",
       "Iberostar Group",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24608/electricista-y-electromecanico-a"
     ],
     [
@@ -3224,7 +3234,7 @@
       "Fisioterapeuta",
       "Ballesol",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24607/fisioterapeuta-80"
     ],
     [
@@ -3234,7 +3244,7 @@
       "Vigilante asistencia cajeros",
       "Prosegur",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24606/vigilante-asistencia-cajeros"
     ],
     [
@@ -3244,7 +3254,7 @@
       "Vigilante de tienda",
       "Prosegur",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24605/vigilante-de-tienda"
     ],
     [
@@ -3254,7 +3264,7 @@
       "Jefe/a de almacén",
       "Mahou San Miguel",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24604/jefe-a-de-almacen-15"
     ],
     [
@@ -3264,7 +3274,7 @@
       "Operario/a de almacén",
       "Mahou San Miguel",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24603/operario-a-de-almacen-32"
     ],
     [
@@ -3274,7 +3284,7 @@
       "Peluquero/a",
       "Loroparque",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24602/peluquero-a-10"
     ],
     [
@@ -3284,7 +3294,7 @@
       "Asesor/a comercial",
       "Impress",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24601/asesor-a-comercial-91"
     ],
     [
@@ -3294,7 +3304,7 @@
       "Jefe/a de almacén",
       "Grupo Cofares",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24600/jefe-a-de-almacen-14"
     ],
     [
@@ -3304,7 +3314,7 @@
       "Gestor/a de centro de contacto",
       "Suzuki",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24599/gestor-a-de-centro-de-contacto"
     ],
     [
@@ -3314,7 +3324,7 @@
       "Comercial de Calle",
       "DIGI",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24598/comercial-de-calle-salario-fijo-comisiones-sin-limite-contrato-indefinido-2"
     ],
     [
@@ -3324,38 +3334,8 @@
       "Conductor/a",
       "Metrotenerife",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24597/conductor-a-53"
-    ],
-    [
-      "emplea:EMP-24572",
-      "emplea",
-      "EMP-24572",
-      "Fisioterapeuta",
-      "ASOCIACIÓN ACTÚA",
-      "2026-12-23",
-      "2026-12-26",
-      "https://cabildoemplea.es/anuncio/24572/fisioterapeuta-79"
-    ],
-    [
-      "emplea:EMP-24576",
-      "emplea",
-      "EMP-24576",
-      "Peón/a de carpintería metálica y albañil",
-      "SINPROMI",
-      "2026-12-23",
-      "2026-12-26",
-      "https://cabildoemplea.es/anuncio/24576/peon-a-carpinteria-metalica-albanileria"
-    ],
-    [
-      "emplea:EMP-24578",
-      "emplea",
-      "EMP-24578",
-      "Jefe/a de obra civil",
-      "Nexo Canarias S.L.",
-      "2026-12-23",
-      "2026-12-26",
-      "https://cabildoemplea.es/anuncio/24578/jefe-a-de-obra-civil-4"
     ],
     [
       "tecnoempleo:TEC-83671eaa9292d3297543",
@@ -3364,7 +3344,7 @@
       "Senior Backend Developer",
       "Serem",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/senior-backend-developer-serem/java-jdk/rf-83671eaa9292d3297543"
     ],
     [
@@ -3374,7 +3354,7 @@
       "Consultor/a Senior SAP HCM",
       "Baoss",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-senior-sap-hcm-baoss/sap-hcm-abap/rf-691d1f732297b3935644"
     ],
     [
@@ -3384,7 +3364,7 @@
       "Administrador/a de Sistemas Windows/Linux",
       "CAS TRAINING",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/administrador-sistemas-windows-linux-cas-training/postgresql-redes/rf-ce8e1c5f82ea938bd64a"
     ],
     [
@@ -3394,7 +3374,7 @@
       "Analista Programador/a Dynamics 365",
       "CAS TRAINING",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/analista-programador-dynamics-365-cas-training/azure-net/rf-acdd103652f0b352b245"
     ],
     [
@@ -3404,7 +3384,7 @@
       "Consultor/a SAP HCM - Nómina",
       "Serem",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-sap-hcm-nomina-serem/sap-hcm/rf-e2481372223be309414b"
     ],
     [
@@ -3414,7 +3394,7 @@
       "Technical Lead Java",
       "Baoss",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/technical-lead-java-baoss/kafka-streams-spring/rf-59f91911c2d10384704f"
     ],
     [
@@ -3424,7 +3404,7 @@
       "Programador/a - Natural Adabas",
       "Baoss",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/programador-natural-adabas-baoss/jcl/rf-945116841243f351a14b"
     ],
     [
@@ -3434,7 +3414,7 @@
       "Ingeniero/a DevOps",
       "Arelance",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/ingeniero-devops-arelance/github-github-actions/rf-3d6e13907271636d364e"
     ],
     [
@@ -3444,7 +3424,7 @@
       "Senior Full Stack Developer",
       "Baoss",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/senior-full-stack-developer-baoss/control-m-kafka/rf-564e18e592cc430ce04c"
     ],
     [
@@ -3454,28 +3434,8 @@
       "AI & Test Automation Engineer",
       "CAS TRAINING",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/ai-test-automation-engineer-cas-training/qa-python/rf-d5471a64a23853ef964e"
-    ],
-    [
-      "tecnoempleo:TEC-daa011e402ce6373bb46",
-      "tecnoempleo",
-      "TEC-daa011e402ce6373bb46",
-      "Analista IBM Sterling GMM",
-      "Serem",
-      "2026-12-23",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/analista-ibm-sterling-gmm-serem/ibm-sterling-gmm-ibm-gmm/rf-daa011e402ce6373bb46"
-    ],
-    [
-      "tecnoempleo:TEC-fb3d157d52f2d386064b",
-      "tecnoempleo",
-      "TEC-fb3d157d52f2d386064b",
-      "ServiceNow Developer",
-      "Serem",
-      "2026-12-23",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/servicenow-developer-serem/itsm/rf-fb3d157d52f2d386064b"
     ],
     [
       "tecnoempleo:TEC-7e8d199c32265379ec47",
@@ -3484,8 +3444,28 @@
       "Project Manager / Application Manager",
       "Serem",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/project-manager-application-manager-serem/servicenow-itsm/rf-7e8d199c32265379ec47"
+    ],
+    [
+      "tecnoempleo:TEC-fb3d157d52f2d386064b",
+      "tecnoempleo",
+      "TEC-fb3d157d52f2d386064b",
+      "ServiceNow Developer",
+      "Serem",
+      "2026-12-23",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/servicenow-developer-serem/itsm/rf-fb3d157d52f2d386064b"
+    ],
+    [
+      "tecnoempleo:TEC-daa011e402ce6373bb46",
+      "tecnoempleo",
+      "TEC-daa011e402ce6373bb46",
+      "Analista IBM Sterling GMM",
+      "Serem",
+      "2026-12-23",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/analista-ibm-sterling-gmm-serem/ibm-sterling-gmm-ibm-gmm/rf-daa011e402ce6373bb46"
     ],
     [
       "tecnoempleo:TEC-1d441ea3a2c053e00544",
@@ -3494,7 +3474,7 @@
       "Consultor SAP HCM",
       "CAS TRAINING",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-sap-hcm-cas-training/sap-hcm-abap/rf-1d441ea3a2c053e00544"
     ],
     [
@@ -3504,18 +3484,18 @@
       "Programador/a Servicenow",
       "Serem",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/programador-servicenow-serem/itsm-javascript/rf-ffbf109ab2d56306124f"
     ],
     [
-      "tecnoempleo:TEC-7979117da2aba36d2344",
+      "tecnoempleo:TEC-acde1ec342b7a3b9784e",
       "tecnoempleo",
-      "TEC-7979117da2aba36d2344",
-      "Consultor/a SR SAP CO",
-      "Grupo Digital",
+      "TEC-acde1ec342b7a3b9784e",
+      "AVEVA PI System",
+      "HAYS",
       "2026-12-23",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/consultor-sr-sap-co-grupo-digital/sap-co-sap-s-4hana/rf-7979117da2aba36d2344"
+      "2026-12-27",
+      "https://www.tecnoempleo.com/aveva-pi-system-hays/aveva/rf-acde1ec342b7a3b9784e"
     ],
     [
       "tecnoempleo:TEC-1b8811a7a29fa36e7140",
@@ -3524,7 +3504,7 @@
       "Administrador de Azure Cloud",
       "Michael Page",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/administrador-azure-cloud-michael-page/azure-cloud-kubernetes/rf-1b8811a7a29fa36e7140"
     ],
     [
@@ -3534,18 +3514,8 @@
       "Freelance Ciber/redes",
       "HAYS",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/freelance-ciber-redes-hays/fortinet-fortisiem/rf-2686175ea2ff4356934e"
-    ],
-    [
-      "tecnoempleo:TEC-11f81921f298e3c8cc4d",
-      "tecnoempleo",
-      "TEC-11f81921f298e3c8cc4d",
-      "Consultor/a SAP SuccessFactors Learning",
-      "Grupo Digital",
-      "2026-12-23",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/consultor-sap-successfactors-learning-grupo-digita/s-4hana-success-factors/rf-11f81921f298e3c8cc4d"
     ],
     [
       "tecnoempleo:TEC-2649182c8237d339e94f",
@@ -3554,38 +3524,18 @@
       "Business Analyst - Receivables & Factory",
       "UST",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/business-analyst-receivables-factory-ust/jira-agile/rf-2649182c8237d339e94f"
     ],
     [
-      "tecnoempleo:TEC-956d1123b28613002640",
+      "tecnoempleo:TEC-7979117da2aba36d2344",
       "tecnoempleo",
-      "TEC-956d1123b28613002640",
-      "Jefe de Proyecto Software (Sanidad)",
-      "Michael Page",
+      "TEC-7979117da2aba36d2344",
+      "Consultor/a SR SAP CO",
+      "Grupo Digital",
       "2026-12-23",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/jefe-proyecto-software-sanidad-michael-page/java-spring/rf-956d1123b28613002640"
-    ],
-    [
-      "tecnoempleo:TEC-acde1ec342b7a3b9784e",
-      "tecnoempleo",
-      "TEC-acde1ec342b7a3b9784e",
-      "AVEVA PI System",
-      "HAYS",
-      "2026-12-23",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/aveva-pi-system-hays/aveva/rf-acde1ec342b7a3b9784e"
-    ],
-    [
-      "tecnoempleo:TEC-1fc31657728503f19144",
-      "tecnoempleo",
-      "TEC-1fc31657728503f19144",
-      "Analista Funcional /Técnico",
-      "Michael Page",
-      "2026-12-23",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/analista-funcional-tecnico-michael-page/java-spring/rf-1fc31657728503f19144"
+      "2026-12-27",
+      "https://www.tecnoempleo.com/consultor-sr-sap-co-grupo-digital/sap-co-sap-s-4hana/rf-7979117da2aba36d2344"
     ],
     [
       "tecnoempleo:TEC-6ca7143f126b63c07f44",
@@ -3594,8 +3544,38 @@
       "Python Backend Developer Senior | AWS Serverless",
       "Grupo Digital",
       "2026-12-23",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/python-backend-developer-senior-aws-serverless-gru/aws-serverless-mysql/rf-6ca7143f126b63c07f44"
+    ],
+    [
+      "tecnoempleo:TEC-1fc31657728503f19144",
+      "tecnoempleo",
+      "TEC-1fc31657728503f19144",
+      "Analista Funcional /Técnico",
+      "Michael Page",
+      "2026-12-23",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/analista-funcional-tecnico-michael-page/java-spring/rf-1fc31657728503f19144"
+    ],
+    [
+      "tecnoempleo:TEC-956d1123b28613002640",
+      "tecnoempleo",
+      "TEC-956d1123b28613002640",
+      "Jefe de Proyecto Software (Sanidad)",
+      "Michael Page",
+      "2026-12-23",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/jefe-proyecto-software-sanidad-michael-page/java-spring/rf-956d1123b28613002640"
+    ],
+    [
+      "tecnoempleo:TEC-11f81921f298e3c8cc4d",
+      "tecnoempleo",
+      "TEC-11f81921f298e3c8cc4d",
+      "Consultor/a SAP SuccessFactors Learning",
+      "Grupo Digital",
+      "2026-12-23",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/consultor-sap-successfactors-learning-grupo-digita/s-4hana-success-factors/rf-11f81921f298e3c8cc4d"
     ],
     [
       "tecnoempleo:TEC-3832163842b35390b34a",
@@ -4338,13 +4318,43 @@
       "https://www.gobiernodecanarias.org/boc/2026/256/4510.html"
     ],
     [
+      "emplea:EMP-24572",
+      "emplea",
+      "EMP-24572",
+      "Fisioterapeuta",
+      "ASOCIACIÓN ACTÚA",
+      "2026-12-22",
+      "2026-12-27",
+      "https://cabildoemplea.es/anuncio/24572/fisioterapeuta-79"
+    ],
+    [
+      "emplea:EMP-24576",
+      "emplea",
+      "EMP-24576",
+      "Peón/a de carpintería metálica y albañil",
+      "SINPROMI",
+      "2026-12-22",
+      "2026-12-27",
+      "https://cabildoemplea.es/anuncio/24576/peon-a-carpinteria-metalica-albanileria"
+    ],
+    [
+      "emplea:EMP-24578",
+      "emplea",
+      "EMP-24578",
+      "Jefe/a de obra civil",
+      "Nexo Canarias S.L.",
+      "2026-12-22",
+      "2026-12-27",
+      "https://cabildoemplea.es/anuncio/24578/jefe-a-de-obra-civil-4"
+    ],
+    [
       "emplea:EMP-24596",
       "emplea",
       "EMP-24596",
       "Dependiente/a",
       "Ale-Hop",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24596/dependiente-a-656"
     ],
     [
@@ -4354,7 +4364,7 @@
       "Agente comercial",
       "Aquaservice",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24595/agente-comercial-24"
     ],
     [
@@ -4364,7 +4374,7 @@
       "Vigilante de seguridad",
       "ILUNION",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24594/vigilante-de-seguridad-96"
     ],
     [
@@ -4374,7 +4384,7 @@
       "Técnico/a depilación láser",
       "Laserum",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24593/tecnico-a-depilacion-laser"
     ],
     [
@@ -4384,7 +4394,7 @@
       "Asesor/a comercial",
       "Vitaldent",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24592/asesor-a-comercial-90"
     ],
     [
@@ -4394,7 +4404,7 @@
       "Acompañante escolar",
       "Alsa",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24591/acompanante-escolar-15"
     ],
     [
@@ -4404,7 +4414,7 @@
       "Vendedor/a",
       "Grupo Número 1",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24590/vendedor-a-577"
     ],
     [
@@ -4414,7 +4424,7 @@
       "Subdirector/a",
       "Ale-Hop",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24585/subdirector-a-11"
     ],
     [
@@ -4424,7 +4434,7 @@
       "Camarero/a de pisos",
       "Coral Hotels",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24584/camarero-a-de-pisos-493"
     ],
     [
@@ -4434,7 +4444,7 @@
       "Técnico/a de recursos humanos",
       "Plenergy",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24583/tecnico-a-de-recursos-humanos-41"
     ],
     [
@@ -4444,7 +4454,7 @@
       "Cajero/a",
       "Conforama",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24582/cajero-a-58"
     ],
     [
@@ -4454,7 +4464,7 @@
       "Mozo/a de almacén",
       "Conforama",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24581/mozo-a-de-almacen-131"
     ],
     [
@@ -4464,7 +4474,7 @@
       "Ayudante de cocina",
       "Spring Hotels Group",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24580/ayudante-de-cocina-522"
     ],
     [
@@ -4474,7 +4484,7 @@
       "Técnico/a contable",
       "Tenerife Shipyards",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24579/tecnico-contable"
     ],
     [
@@ -4484,7 +4494,7 @@
       "Enfermero/a",
       "Quirónprevención",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24577/enfermero-a-240"
     ],
     [
@@ -4494,7 +4504,7 @@
       "Recepcionista",
       "Precise Hotels",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24575/recepcionista-318"
     ],
     [
@@ -4504,7 +4514,7 @@
       "Camarero/a",
       "Barceló Hotel Group",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24573/camarero-a-376"
     ],
     [
@@ -4514,7 +4524,7 @@
       "Pega Certified SSA (CSSA) / CSA",
       "PANEL Sistemas Informáticos",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/pega-certified-ssa-cssa-csa-panel-sistemas-informa/pega-platform-pega-ssa/rf-b1c910eaa2a513cb814d"
     ],
     [
@@ -4524,7 +4534,7 @@
       "Desarrollador/a Java con C/C++",
       "Arelance",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/desarrollador-java-con-c-c-arelance/c-pro-c/rf-63ea12ff02af33722343"
     ],
     [
@@ -4534,7 +4544,7 @@
       "Team Leader Seguros",
       "Baoss",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/team-leader-seguros-baoss/agile/rf-e04a150b522df3e5a34b"
     ],
     [
@@ -4544,7 +4554,7 @@
       "Senior ServiceNow Developer (CSA + CIS)",
       "CAS TRAINING",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/senior-servicenow-developer-csa-cis-cas-training/servicenow/rf-672a19922253a355454c"
     ],
     [
@@ -4554,7 +4564,7 @@
       "Especialista en Ciberseguridad",
       "Baoss",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/especialista-en-ciberseguridad-baoss/devsecops-ci-cd/rf-ecaf1b0a52c1d3f63849"
     ],
     [
@@ -4564,98 +4574,8 @@
       "Consultor/a SAP CO",
       "Baoss",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-sap-co-baoss/sap-co-sap-ps/rf-566f165372c253d40d40"
-    ],
-    [
-      "tecnoempleo:TEC-5f7917bf32554339e847",
-      "tecnoempleo",
-      "TEC-5f7917bf32554339e847",
-      "SAP HANA Cloud Data Modeler",
-      "Grupo Digital",
-      "2026-12-22",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/sap-hana-cloud-data-modeler-grupo-digital/s4-hana-data-modeler/rf-5f7917bf32554339e847"
-    ],
-    [
-      "tecnoempleo:TEC-c6b114dab2d653bcf046",
-      "tecnoempleo",
-      "TEC-c6b114dab2d653bcf046",
-      "Especialista BMC Helix / CMDB",
-      "Grupo Digital",
-      "2026-12-22",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/especialista-bmc-helix-cmdb-grupo-digital/bmc/rf-c6b114dab2d653bcf046"
-    ],
-    [
-      "tecnoempleo:TEC-3a6a1f4012d08372184b",
-      "tecnoempleo",
-      "TEC-3a6a1f4012d08372184b",
-      "Grid Models and Simulation Engineer",
-      "HAYS",
-      "2026-12-22",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/grid-models-and-simulation-engineer-hays/rms-emt/rf-3a6a1f4012d08372184b"
-    ],
-    [
-      "tecnoempleo:TEC-8c321fc5f27583cbdc47",
-      "tecnoempleo",
-      "TEC-8c321fc5f27583cbdc47",
-      "Arquitecto/a de Redes e Infraestructura",
-      "Grupo Digital",
-      "2026-12-22",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/arquitecto-redes-e-infraestructura-grupo-digital/azure-cloud/rf-8c321fc5f27583cbdc47"
-    ],
-    [
-      "tecnoempleo:TEC-7dff151ed2da832fbf4e",
-      "tecnoempleo",
-      "TEC-7dff151ed2da832fbf4e",
-      "Senior AI / Generative AI Engineer (Remoto)",
-      "Grupo Digital",
-      "2026-12-22",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/senior-ai-generative-ai-engineer-remoto-grupo-digi/llm-rag/rf-7dff151ed2da832fbf4e"
-    ],
-    [
-      "tecnoempleo:TEC-f75d11daf20903b1054f",
-      "tecnoempleo",
-      "TEC-f75d11daf20903b1054f",
-      "Salesforce Life Science Cloud Architect",
-      "Michael Page",
-      "2026-12-22",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/salesforce-life-science-cloud-architect-michael-pa/apex-lightning-web-comp/rf-f75d11daf20903b1054f"
-    ],
-    [
-      "tecnoempleo:TEC-d7d11e52f257e383f549",
-      "tecnoempleo",
-      "TEC-d7d11e52f257e383f549",
-      "Data Engineer (Snowflake)",
-      "UST",
-      "2026-12-22",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/data-engineer-snowflake-ust/sql-python/rf-d7d11e52f257e383f549"
-    ],
-    [
-      "tecnoempleo:TEC-6aaf11b722beb3f17441",
-      "tecnoempleo",
-      "TEC-6aaf11b722beb3f17441",
-      "Ingeniero/a DevOps AWS & Kubernetes",
-      "Grupo Digital",
-      "2026-12-22",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/ingeniero-devops-aws-kubernetes-grupo-digital/devops/rf-6aaf11b722beb3f17441"
-    ],
-    [
-      "tecnoempleo:TEC-1ae817abc2ef730bd646",
-      "tecnoempleo",
-      "TEC-1ae817abc2ef730bd646",
-      "iOS Developer (Remoto)",
-      "Michael Page",
-      "2026-12-22",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/ios-developer-remoto-michael-page/swift-objective-c/rf-1ae817abc2ef730bd646"
     ],
     [
       "tecnoempleo:TEC-fb68121bb2ead307c646",
@@ -4664,8 +4584,78 @@
       "Desarrollador Python",
       "HAYS",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/desarrollador-python-hays/apis-git/rf-fb68121bb2ead307c646"
+    ],
+    [
+      "tecnoempleo:TEC-c6b114dab2d653bcf046",
+      "tecnoempleo",
+      "TEC-c6b114dab2d653bcf046",
+      "Especialista BMC Helix / CMDB",
+      "Grupo Digital",
+      "2026-12-22",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/especialista-bmc-helix-cmdb-grupo-digital/bmc/rf-c6b114dab2d653bcf046"
+    ],
+    [
+      "tecnoempleo:TEC-7e9c1508923bd3ba1d42",
+      "tecnoempleo",
+      "TEC-7e9c1508923bd3ba1d42",
+      "Consultor/a SAP HCM Nomina (Temporal)",
+      "Grupo Digital",
+      "2026-12-22",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/consultor-sap-hcm-nomina-temporal-grupo-digital/sap-hcm-sap-ecc/rf-7e9c1508923bd3ba1d42"
+    ],
+    [
+      "tecnoempleo:TEC-f75d11daf20903b1054f",
+      "tecnoempleo",
+      "TEC-f75d11daf20903b1054f",
+      "Salesforce Life Science Cloud Architect",
+      "Michael Page",
+      "2026-12-22",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/salesforce-life-science-cloud-architect-michael-pa/apex-lightning-web-comp/rf-f75d11daf20903b1054f"
+    ],
+    [
+      "tecnoempleo:TEC-3a6a1f4012d08372184b",
+      "tecnoempleo",
+      "TEC-3a6a1f4012d08372184b",
+      "Grid Models and Simulation Engineer",
+      "HAYS",
+      "2026-12-22",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/grid-models-and-simulation-engineer-hays/rms-emt/rf-3a6a1f4012d08372184b"
+    ],
+    [
+      "tecnoempleo:TEC-d7d11e52f257e383f549",
+      "tecnoempleo",
+      "TEC-d7d11e52f257e383f549",
+      "Data Engineer (Snowflake)",
+      "UST",
+      "2026-12-22",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/data-engineer-snowflake-ust/sql-python/rf-d7d11e52f257e383f549"
+    ],
+    [
+      "tecnoempleo:TEC-7dff151ed2da832fbf4e",
+      "tecnoempleo",
+      "TEC-7dff151ed2da832fbf4e",
+      "Senior AI / Generative AI Engineer (Remoto)",
+      "Grupo Digital",
+      "2026-12-22",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/senior-ai-generative-ai-engineer-remoto-grupo-digi/llm-rag/rf-7dff151ed2da832fbf4e"
+    ],
+    [
+      "tecnoempleo:TEC-1ae817abc2ef730bd646",
+      "tecnoempleo",
+      "TEC-1ae817abc2ef730bd646",
+      "iOS Developer (Remoto)",
+      "Michael Page",
+      "2026-12-22",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/ios-developer-remoto-michael-page/swift-objective-c/rf-1ae817abc2ef730bd646"
     ],
     [
       "tecnoempleo:TEC-b6941440d2e8d37fe14a",
@@ -4674,7 +4664,7 @@
       "Programador/a Java",
       "HAYS",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/programador-java-hays/java/rf-b6941440d2e8d37fe14a"
     ],
     [
@@ -4684,18 +4674,38 @@
       "SAP HCM Consultant",
       "Michael Page",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/sap-hcm-consultant-michael-page/sap-hcm-payroll-employee-central-payroll/rf-bda01948f234b3595a4f"
     ],
     [
-      "tecnoempleo:TEC-7e9c1508923bd3ba1d42",
+      "tecnoempleo:TEC-5f7917bf32554339e847",
       "tecnoempleo",
-      "TEC-7e9c1508923bd3ba1d42",
-      "Consultor/a SAP HCM Nomina (Temporal)",
+      "TEC-5f7917bf32554339e847",
+      "SAP HANA Cloud Data Modeler",
       "Grupo Digital",
       "2026-12-22",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/consultor-sap-hcm-nomina-temporal-grupo-digital/sap-hcm-sap-ecc/rf-7e9c1508923bd3ba1d42"
+      "2026-12-27",
+      "https://www.tecnoempleo.com/sap-hana-cloud-data-modeler-grupo-digital/s4-hana-data-modeler/rf-5f7917bf32554339e847"
+    ],
+    [
+      "tecnoempleo:TEC-8c321fc5f27583cbdc47",
+      "tecnoempleo",
+      "TEC-8c321fc5f27583cbdc47",
+      "Arquitecto/a de Redes e Infraestructura",
+      "Grupo Digital",
+      "2026-12-22",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/arquitecto-redes-e-infraestructura-grupo-digital/azure-cloud/rf-8c321fc5f27583cbdc47"
+    ],
+    [
+      "tecnoempleo:TEC-6aaf11b722beb3f17441",
+      "tecnoempleo",
+      "TEC-6aaf11b722beb3f17441",
+      "Ingeniero/a DevOps AWS & Kubernetes",
+      "Grupo Digital",
+      "2026-12-22",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/ingeniero-devops-aws-kubernetes-grupo-digital/devops/rf-6aaf11b722beb3f17441"
     ],
     [
       "tecnoempleo:TEC-dddc14dda25543b49741",
@@ -4704,7 +4714,7 @@
       "Consultor/a SAP Basis Senior (ECC, SAP R)",
       "Digital Talent Agency",
       "2026-12-22",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-sap-basis-senior-ecc-sap-r-digital-talen/sapbasis-s4hana/rf-dddc14dda25543b49741"
     ],
     [
@@ -5464,7 +5474,7 @@
       "Limpiador/a (con certificado de discapacidad)",
       "Ale-Hop",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24571/limpiador-a-con-certificado-de-discapacidad-10"
     ],
     [
@@ -5474,7 +5484,7 @@
       "Diseñador/a gráfico/a",
       "AimHarder",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24570/disenador-a-grafico-a-30"
     ],
     [
@@ -5484,7 +5494,7 @@
       "Técnico/a de integración social",
       "Atelsam Salud Mental",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24569/tecnico-a-de-integracion-social-8"
     ],
     [
@@ -5494,7 +5504,7 @@
       "Jefe/a sector de obras",
       "Veolia",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24568/jefe-a-sector-de-obras"
     ],
     [
@@ -5504,7 +5514,7 @@
       "Cocinero/a",
       "Servatur Hotels & Resorts",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24567/cocinero-a-519"
     ],
     [
@@ -5514,7 +5524,7 @@
       "Oficial de obra civil",
       "SACYR",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24566/oficial-de-obra-civil-2"
     ],
     [
@@ -5524,7 +5534,7 @@
       "Electricista electromecánico/a",
       "Iberostar Group",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24565/electricista-electromecanico-a-4"
     ],
     [
@@ -5534,7 +5544,7 @@
       "Ayudante de cocina",
       "Iberostar Group",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24564/ayudante-de-cocina-520"
     ],
     [
@@ -5544,7 +5554,7 @@
       "Técnico/a de mantenimiento",
       "Iberostar Group",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24563/tecnico-a-de-mantenimiento-112"
     ],
     [
@@ -5554,7 +5564,7 @@
       "Segundo/a jefe/a de sala",
       "Landmar Hoteles",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24562/segundo-a-jefe-a-de-sala-2"
     ],
     [
@@ -5564,7 +5574,7 @@
       "Colaborador/a mozo/a de almacén",
       "IKEA",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24561/colaborador-a-mozo-a-de-almacen"
     ],
     [
@@ -5574,7 +5584,7 @@
       "Agente de ventas de alquiler",
       "Domingo Alonso Group",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24560/agente-de-ventas-de-alquiler-10"
     ],
     [
@@ -5584,7 +5594,7 @@
       "Técnico/a en ciberseguridad",
       "TECH",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24559/tecnico-a-en-ciberseguridad"
     ],
     [
@@ -5594,7 +5604,7 @@
       "Ayudante de camarero/a",
       "Barceló Hotel Group",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24558/ayudante-de-camarero-a-491"
     ],
     [
@@ -5604,7 +5614,7 @@
       "Ayudante de recepción",
       "Barceló Hotel Group",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24557/ayudante-de-recepcion-129"
     ],
     [
@@ -5614,7 +5624,7 @@
       "Senior Cloud Architect AWS",
       "Arelance",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/senior-cloud-architect-aws-arelance/terraform/rf-5f4317a8222fa3070e42"
     ],
     [
@@ -5624,7 +5634,7 @@
       "Consultor/a SAP especialista O2C",
       "Arelance",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-sap-especialista-o2c-arelance/sap-o2c-sap-mm/rf-7ba617c7b22d93e15044"
     ],
     [
@@ -5634,7 +5644,7 @@
       "Arquitecto/a de Automatización de Redes/Cisco NSO",
       "Serem",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/arquitecto-automatizacion-redes-cisco-nso-serem/cisco-nso-hld-lld/rf-c8fb197f023943b49e4d"
     ],
     [
@@ -5644,7 +5654,7 @@
       "Mulesoft Developer. Teletrabajo",
       "Second Window",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/mulesoft-developer-teletrabajo-second-window/anypoint-platform-apis/rf-0caf1183027e33ab304e"
     ],
     [
@@ -5654,7 +5664,7 @@
       "Analista / Tester Funcional",
       "EXDESIS",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/analista-tester-funcional-exdesis/qa-testing-funcional/rf-c7db177852f5a36b5341"
     ],
     [
@@ -5664,48 +5674,8 @@
       "QA Automation Engineer",
       "EXDESIS",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/qa-automation-engineer-exdesis/qa-automation-test-automation/rf-77501776f2dbb3659e44"
-    ],
-    [
-      "tecnoempleo:TEC-74291132e21ae3415c49",
-      "tecnoempleo",
-      "TEC-74291132e21ae3415c49",
-      "Network Engineer (Teletrabajo)",
-      "Grupo NS",
-      "2026-12-21",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/network-engineer-teletrabajo-grupo-ns/f5-infoblox/rf-74291132e21ae3415c49"
-    ],
-    [
-      "tecnoempleo:TEC-d14814c5b23ed354484f",
-      "tecnoempleo",
-      "TEC-d14814c5b23ed354484f",
-      "Desarrollador/a WMB (WebSphere Message Broker)",
-      "Grupo Digital",
-      "2026-12-21",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/desarrollador-wmb-websphere-message-broker-grupo-d/middleware/rf-d14814c5b23ed354484f"
-    ],
-    [
-      "tecnoempleo:TEC-116e191552e0a3fc1145",
-      "tecnoempleo",
-      "TEC-116e191552e0a3fc1145",
-      "Analista Programador/a Java",
-      "Grupo Digital",
-      "2026-12-21",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/analista-programador-java-grupo-digital/java/rf-116e191552e0a3fc1145"
-    ],
-    [
-      "tecnoempleo:TEC-a3d51d3fa271b3b3b64c",
-      "tecnoempleo",
-      "TEC-a3d51d3fa271b3b3b64c",
-      "Senior Power BI Developer Freelance",
-      "Michael Page",
-      "2026-12-21",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/senior-power-bi-developer-freelance-michael-page/power-bi-snowflake/rf-a3d51d3fa271b3b3b64c"
     ],
     [
       "tecnoempleo:TEC-2cc61858c239437bd446",
@@ -5714,28 +5684,18 @@
       "Administrador/a de Sistemas Middleware",
       "Grupo Digital",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/administrador-sistemas-middleware-grupo-digital/oracle-weblogic-apache-htt/rf-2cc61858c239437bd446"
     ],
     [
-      "tecnoempleo:TEC-1da01983e2fd1316ac4f",
+      "tecnoempleo:TEC-a3d51d3fa271b3b3b64c",
       "tecnoempleo",
-      "TEC-1da01983e2fd1316ac4f",
-      "Consultor/a SAP SuccessFactors (ECP) Temporal",
-      "Grupo Digital",
+      "TEC-a3d51d3fa271b3b3b64c",
+      "Senior Power BI Developer Freelance",
+      "Michael Page",
       "2026-12-21",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/consultor-sap-successfactors-ecp-temporal-grupo-di/sap-succesfactors-emplo/rf-1da01983e2fd1316ac4f"
-    ],
-    [
-      "tecnoempleo:TEC-0bdf12de823403add440",
-      "tecnoempleo",
-      "TEC-0bdf12de823403add440",
-      "Senior Full Stack Engineer - Java / React",
-      "UST",
-      "2026-12-21",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/senior-full-stack-engineer-java-react-ust/spring-boot-aws/rf-0bdf12de823403add440"
+      "2026-12-27",
+      "https://www.tecnoempleo.com/senior-power-bi-developer-freelance-michael-page/power-bi-snowflake/rf-a3d51d3fa271b3b3b64c"
     ],
     [
       "tecnoempleo:TEC-304b18fde265c397bd45",
@@ -5744,8 +5704,58 @@
       "Senior Full Stack Engineer | Java / React",
       "UST",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/senior-full-stack-engineer-java-react-ust/spring-boot-aws/rf-304b18fde265c397bd45"
+    ],
+    [
+      "tecnoempleo:TEC-0bdf12de823403add440",
+      "tecnoempleo",
+      "TEC-0bdf12de823403add440",
+      "Senior Full Stack Engineer - Java / React",
+      "UST",
+      "2026-12-21",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/senior-full-stack-engineer-java-react-ust/spring-boot-aws/rf-0bdf12de823403add440"
+    ],
+    [
+      "tecnoempleo:TEC-1da01983e2fd1316ac4f",
+      "tecnoempleo",
+      "TEC-1da01983e2fd1316ac4f",
+      "Consultor/a SAP SuccessFactors (ECP) Temporal",
+      "Grupo Digital",
+      "2026-12-21",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/consultor-sap-successfactors-ecp-temporal-grupo-di/sap-succesfactors-emplo/rf-1da01983e2fd1316ac4f"
+    ],
+    [
+      "tecnoempleo:TEC-116e191552e0a3fc1145",
+      "tecnoempleo",
+      "TEC-116e191552e0a3fc1145",
+      "Analista Programador/a Java",
+      "Grupo Digital",
+      "2026-12-21",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/analista-programador-java-grupo-digital/java/rf-116e191552e0a3fc1145"
+    ],
+    [
+      "tecnoempleo:TEC-d14814c5b23ed354484f",
+      "tecnoempleo",
+      "TEC-d14814c5b23ed354484f",
+      "Desarrollador/a WMB (WebSphere Message Broker)",
+      "Grupo Digital",
+      "2026-12-21",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/desarrollador-wmb-websphere-message-broker-grupo-d/middleware/rf-d14814c5b23ed354484f"
+    ],
+    [
+      "tecnoempleo:TEC-74291132e21ae3415c49",
+      "tecnoempleo",
+      "TEC-74291132e21ae3415c49",
+      "Network Engineer (Teletrabajo)",
+      "Grupo NS",
+      "2026-12-21",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/network-engineer-teletrabajo-grupo-ns/f5-infoblox/rf-74291132e21ae3415c49"
     ],
     [
       "tecnoempleo:TEC-11721f6ea22613b4084f",
@@ -5754,7 +5764,7 @@
       "Service Manager SAP S/4HANA",
       "Digital Talent Agency",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/service-manager-sap-s-4hana-digital-talent-agency/s4hana-sapbasis/rf-11721f6ea22613b4084f"
     ],
     [
@@ -5764,7 +5774,7 @@
       "Consultor/a Senior SAP Basis S/4HANA",
       "Digital Talent Agency",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-senior-sap-basis-s-4hana-digital-talent-/sapbasis-s4hana/rf-2fd2126dc202c3a97349"
     ],
     [
@@ -5774,7 +5784,7 @@
       "Basque Speaker - Internet Assessor",
       "TELUS International",
       "2026-12-21",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/basque-speaker-internet-assessor-telus-internation/browser-seo/rf-c8561b2d728233b77042"
     ],
     [
@@ -6664,7 +6674,7 @@
       "Ayudante de animación",
       "Dreamplace Hotels & Resorts",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24556/ayudante-de-animacion-51"
     ],
     [
@@ -6674,7 +6684,7 @@
       "Colaborador/a de ventas",
       "IKEA",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24555/colaborador-a-de-ventas-22"
     ],
     [
@@ -6684,7 +6694,7 @@
       "Personal de apoyo en la elaboración de sushi",
       "Hana Group",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24554/personal-de-apoyo-en-la-elaboracion-de-sushi"
     ],
     [
@@ -6694,7 +6704,7 @@
       "Asistente/a de ventas",
       "Mango",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24553/asistente-a-de-ventas-163"
     ],
     [
@@ -6704,7 +6714,7 @@
       "Profesor/a de plástica y tecnología",
       "Salesianos La Cuesta",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24552/profesor-a-de-plastica-y-tecnologia"
     ],
     [
@@ -6714,7 +6724,7 @@
       "Mecánico/a oficial de primera",
       "SCANIA",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24551/mecanico-a-oficial-de-primera-5"
     ],
     [
@@ -6724,7 +6734,7 @@
       "Personal de spa",
       "Landmar Hoteles",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24550/personal-de-spa"
     ],
     [
@@ -6734,7 +6744,7 @@
       "Técnico/a de sistemas e infraestructuras",
       "DISA",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24549/tecnico-a-de-sistemas-e-infraestructuras-5"
     ],
     [
@@ -6744,7 +6754,7 @@
       "Vendedor/a",
       "Sabor a España",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24548/vendedor-a-576"
     ],
     [
@@ -6754,7 +6764,7 @@
       "Preparador/a de pedidos",
       "Hiperdino",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24547/preparador-a-de-pedidos-23"
     ],
     [
@@ -6764,7 +6774,7 @@
       "Auxiliar de enfermería",
       "Hospiten",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24546/auxiliar-de-enfermeria-101"
     ],
     [
@@ -6774,7 +6784,7 @@
       "Óptico/a optometrista",
       "Multiópticas",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24545/optico-a-optometrista-42"
     ],
     [
@@ -6784,7 +6794,7 @@
       "Dependiente/a",
       "Grupo Número 1",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24543/dependiente-a-655"
     ],
     [
@@ -6794,7 +6804,7 @@
       "Cuidador/a",
       "Atelsam Salud Mental",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24542/cuidador-a-50"
     ],
     [
@@ -6804,7 +6814,7 @@
       "Médico/a ecografista",
       "Hospital Parque Tenerife",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24541/medico-a-ecografista"
     ],
     [
@@ -6814,7 +6824,7 @@
       "Senior React Full-stack Developer",
       "Lemon.io",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138"
     ],
     [
@@ -6824,7 +6834,7 @@
       "Analista Programador/a Natural / Adabas | JCL",
       "Serem",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/analista-programador-natural-adabas-jcl-serem/adabas-jcl/rf-44c41fc072eba3ab6e40"
     ],
     [
@@ -6834,7 +6844,7 @@
       "ServiceDesk con francés",
       "Serem",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/servicedesk-con-frances-serem/ticketing/rf-cbc01e4f62601345134a"
     ],
     [
@@ -6844,7 +6854,7 @@
       "Data Engineer IBM DataStage",
       "Baoss",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/data-engineer-ibm-datastage-baoss/ibm-datastage-3-cp4d/rf-04fd1613c2fdc3988e43"
     ],
     [
@@ -6854,7 +6864,7 @@
       "Ingeniero/a de Sistemas e Infraestructura",
       "CAS TRAINING",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/ingeniero-sistemas-e-infraestructura-cas-training/postgresql-mysql/rf-6fd118aef2048381c74c"
     ],
     [
@@ -6864,7 +6874,7 @@
       "Senior FullStack Angular/NodeJS",
       "Grupo Sermicro",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/senior-fullstack-angular-nodejs-remoto/node-angular-mongodb/rf-8e97169512c123aa2b4d"
     ],
     [
@@ -6874,7 +6884,7 @@
       "CMO fraccional (Director/a de Marketing)",
       "Grade",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/cmo-fraccional-director-marketing-grade/marketing-digital-b2b/rf-84ce13415200b3958547"
     ],
     [
@@ -6884,7 +6894,7 @@
       "Desarrollador/a Angular Java Claude Code",
       "CAS TRAINING",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/desarrollador-angular-java-claude-code-cas-trainin/springboot-ia/rf-6a7e1d0ee29083dad948"
     ],
     [
@@ -6894,18 +6904,8 @@
       "Responsable de cuentas IT",
       "LÃBERIT",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/responsable-cuentas-it-l-berit/crm/rf-cd931518622263830f48"
-    ],
-    [
-      "tecnoempleo:TEC-ae151e9b02ef83114441",
-      "tecnoempleo",
-      "TEC-ae151e9b02ef83114441",
-      "QA Funcional, manual",
-      "UST",
-      "2026-12-18",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/qa-funcional-manual-ust/jira-xray/rf-ae151e9b02ef83114441"
     ],
     [
       "tecnoempleo:TEC-91371bba72de93c16b41",
@@ -6914,8 +6914,18 @@
       "Arquitecto Tecnico GIS",
       "HAYS",
       "2026-12-18",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/arquitecto-tecnico-gis-hays/arcgis-python/rf-91371bba72de93c16b41"
+    ],
+    [
+      "tecnoempleo:TEC-ae151e9b02ef83114441",
+      "tecnoempleo",
+      "TEC-ae151e9b02ef83114441",
+      "QA Funcional, manual",
+      "UST",
+      "2026-12-18",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/qa-funcional-manual-ust/jira-xray/rf-ae151e9b02ef83114441"
     ],
     [
       "tecnoempleo:TEC-81481c162213d3734840",
@@ -7544,7 +7554,7 @@
       "CYBERSECURITY ENGINEER - 100% REMOTO",
       "Crypto Fund Trader",
       "2026-12-17",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/cybersecurity-engineer-100-remoto-crypto-fund-trad/linux-ansible/rf-32ac1d4322737301274b"
     ],
     [
@@ -7554,7 +7564,7 @@
       "ServiceDesk con alemán",
       "Serem",
       "2026-12-17",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/servicedesk-con-aleman-serem/ticketing/rf-e77119eb22d2b368b747"
     ],
     [
@@ -7564,18 +7574,8 @@
       "Data Engineer - Industrial Data & AI",
       "Struct4",
       "2026-12-17",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/data-engineer-industrial-data-ai-struct4/python-sql/rf-305819ebb2048329ee4e"
-    ],
-    [
-      "tecnoempleo:TEC-7ce41419223153e7a240",
-      "tecnoempleo",
-      "TEC-7ce41419223153e7a240",
-      "Arquitecto/a de Infraestructuras IT",
-      "Grupo NS",
-      "2026-12-17",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/arquitecto-infraestructuras-it-grupo-ns/redhat-linux/rf-7ce41419223153e7a240"
     ],
     [
       "tecnoempleo:TEC-66a716641293b3f63b4a",
@@ -7584,18 +7584,18 @@
       "Consultor SAP FI/CO AA",
       "Michael Page",
       "2026-12-17",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-sap-fi-co-aa-michael-page/sap-fi-co-aa-sap-fi-aa/rf-66a716641293b3f63b4a"
     ],
     [
-      "tecnoempleo:TEC-5af51bbdb2a2c31ba04c",
+      "tecnoempleo:TEC-7ce41419223153e7a240",
       "tecnoempleo",
-      "TEC-5af51bbdb2a2c31ba04c",
-      "Senior Dynamics",
-      "HAYS",
+      "TEC-7ce41419223153e7a240",
+      "Arquitecto/a de Infraestructuras IT",
+      "Grupo NS",
       "2026-12-17",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/senior-dynamics-hays/dynamics-365-power-platform/rf-5af51bbdb2a2c31ba04c"
+      "2026-12-27",
+      "https://www.tecnoempleo.com/arquitecto-infraestructuras-it-grupo-ns/redhat-linux/rf-7ce41419223153e7a240"
     ],
     [
       "tecnoempleo:TEC-195e1433e2abe3956c49",
@@ -7604,8 +7604,18 @@
       "Administrador/a de Sistemas",
       "Michael Page",
       "2026-12-17",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/administrador-sistemas-michael-page/linux-windows-server/rf-195e1433e2abe3956c49"
+    ],
+    [
+      "tecnoempleo:TEC-5af51bbdb2a2c31ba04c",
+      "tecnoempleo",
+      "TEC-5af51bbdb2a2c31ba04c",
+      "Senior Dynamics",
+      "HAYS",
+      "2026-12-17",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/senior-dynamics-hays/dynamics-365-power-platform/rf-5af51bbdb2a2c31ba04c"
     ],
     [
       "emplea:EMP-24538",
@@ -8374,7 +8384,7 @@
       "Murex Datamart Developer",
       "Baoss",
       "2026-12-16",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/murex-datamart-developer-baoss/sql-shell-script/rf-e2fd199f62bb93c83d46"
     ],
     [
@@ -8384,7 +8394,7 @@
       "Administrador/a Tuxedo",
       "Baoss",
       "2026-12-16",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/administrador-tuxedo-baoss/oracle/rf-1ffa1b3c0249038c8243"
     ],
     [
@@ -8394,28 +8404,8 @@
       "QA Tester (Junior / Middle / Senior)",
       "Grupo Digital",
       "2026-12-16",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/qa-tester-junior-middle-senior-grupo-digital/testing-swift/rf-8d801315121e5386bd41"
-    ],
-    [
-      "tecnoempleo:TEC-2f32134c621113afba41",
-      "tecnoempleo",
-      "TEC-2f32134c621113afba41",
-      "Gestor Observabilidad",
-      "Grupo Digital",
-      "2026-12-16",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/gestor-observabilidad-grupo-digital/servicenow/rf-2f32134c621113afba41"
-    ],
-    [
-      "tecnoempleo:TEC-0cad141c124663b9c44e",
-      "tecnoempleo",
-      "TEC-0cad141c124663b9c44e",
-      "Consultor SAP GRC",
-      "Michael Page",
-      "2026-12-16",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/consultor-sap-grc-michael-page/sap-grc/rf-0cad141c124663b9c44e"
     ],
     [
       "tecnoempleo:TEC-6f6a15efe23a835db443",
@@ -8424,8 +8414,28 @@
       "Arquitecto/a Amdocs",
       "Grupo Digital",
       "2026-12-16",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/arquitecto-amdocs-grupo-digital/java-mulesoft/rf-6f6a15efe23a835db443"
+    ],
+    [
+      "tecnoempleo:TEC-0cad141c124663b9c44e",
+      "tecnoempleo",
+      "TEC-0cad141c124663b9c44e",
+      "Consultor SAP GRC",
+      "Michael Page",
+      "2026-12-16",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/consultor-sap-grc-michael-page/sap-grc/rf-0cad141c124663b9c44e"
+    ],
+    [
+      "tecnoempleo:TEC-2f32134c621113afba41",
+      "tecnoempleo",
+      "TEC-2f32134c621113afba41",
+      "Gestor Observabilidad",
+      "Grupo Digital",
+      "2026-12-16",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/gestor-observabilidad-grupo-digital/servicenow/rf-2f32134c621113afba41"
     ],
     [
       "tecnoempleo:TEC-fac91a78f276f386744d",
@@ -8434,7 +8444,7 @@
       "Big Data Developer",
       "Baoss",
       "2026-12-16",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/big-data-developer-baoss/big-data-cloud/rf-fac91a78f276f386744d"
     ],
     [
@@ -8444,7 +8454,7 @@
       "Orquestador de IA (creador de productos con IA)",
       "circuscompany",
       "2026-12-16",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/orquestador-ia-creador-productos-con-ia-circuscomp/ia-generativa-agentes-i/rf-855110012207b3dc1649"
     ],
     [
@@ -9624,7 +9634,7 @@
       "Business Analyst",
       "Baoss",
       "2026-12-15",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/business-analyst-baoss/uat-sql/rf-0b971b37124f134b7a41"
     ],
     [
@@ -9634,7 +9644,7 @@
       "Java developer",
       "UST",
       "2026-12-15",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/java-developer-ust/api-sdlc/rf-d5de1f4272ae93fb324b"
     ],
     [
@@ -9644,7 +9654,7 @@
       "Consultor/a SAP FICA (CFM) Remoto",
       "Grupo Digital",
       "2026-12-15",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-sap-fica-cfm-remoto-grupo-digital/abap/rf-d0fc1274128583037d47"
     ],
     [
@@ -10384,7 +10394,7 @@
       "AI Consultant (Cloud & Generative AI)",
       "Arelance",
       "2026-12-14",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/ai-consultant-cloud-generative-ai-arelance/python-rag/rf-8b3010e0b2d843b4894b"
     ],
     [
@@ -10394,7 +10404,7 @@
       "Full Stack Developer",
       "Baoss",
       "2026-12-14",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/full-stack-developer-baoss/java-angular/rf-5c771d6f12a013271945"
     ],
     [
@@ -10404,7 +10414,7 @@
       "Analista programador/a Medios Pago Procesamiento",
       "PANEL Sistemas Informáticos",
       "2026-12-14",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/analista-programador-medios-pago-procesamiento-pan/cobol-ims/rf-4f371fb6a2c9d37c8d4b"
     ],
     [
@@ -10414,7 +10424,7 @@
       "Programadores y Analistas Java",
       "Arelance",
       "2026-12-14",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/programadores-analistas-java-arelance/sql-git/rf-501612818262f3595e47"
     ],
     [
@@ -10424,7 +10434,7 @@
       "Desarrollador Java / Microservicios",
       "Arelance",
       "2026-12-14",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/desarrollador-java-microservicios-arelance/spring-git/rf-dc421cdf122153731244"
     ],
     [
@@ -10434,7 +10444,7 @@
       "Desarrollador/a Senior/Migración de Aplicaciones",
       "Baoss",
       "2026-12-14",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/desarrollador-senior-migracion-aplicaciones-baoss/c-cloud/rf-6c931158029143fe3747"
     ],
     [
@@ -10444,18 +10454,8 @@
       "Desarrollador/a Senior Oracle APEX",
       "Baoss",
       "2026-12-14",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/desarrollador-senior-oracle-apex-baoss/oracle-apex-sql/rf-e04f141d22aea3cac040"
-    ],
-    [
-      "tecnoempleo:TEC-9dfb1da072ac33b50b48",
-      "tecnoempleo",
-      "TEC-9dfb1da072ac33b50b48",
-      "Senior IBM FileNet Technical Consultant / SME",
-      "Grupo Digital",
-      "2026-12-14",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/senior-ibm-filenet-technical-consultant-sme-grupo-/ibm-filenet/rf-9dfb1da072ac33b50b48"
     ],
     [
       "tecnoempleo:TEC-29681614d2e83317104a",
@@ -10464,18 +10464,8 @@
       "Consultor/a SAP S/4HANA IIS & MM (Remoto)",
       "Grupo Digital",
       "2026-12-14",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-sap-s-4hana-iis-mm-remoto-grupo-digital/sap-iis-sap-mm/rf-29681614d2e83317104a"
-    ],
-    [
-      "tecnoempleo:TEC-102e1679a24b038be043",
-      "tecnoempleo",
-      "TEC-102e1679a24b038be043",
-      "Arquitecto/a AIOps",
-      "Michael Page",
-      "2026-12-14",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/arquitecto-aiops-michael-page/cloud/rf-102e1679a24b038be043"
     ],
     [
       "tecnoempleo:TEC-3ad91e3162cec3280549",
@@ -10484,8 +10474,28 @@
       "Analista Funcional",
       "HAYS",
       "2026-12-14",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/analista-funcional-hays/react-python/rf-3ad91e3162cec3280549"
+    ],
+    [
+      "tecnoempleo:TEC-102e1679a24b038be043",
+      "tecnoempleo",
+      "TEC-102e1679a24b038be043",
+      "Arquitecto/a AIOps",
+      "Michael Page",
+      "2026-12-14",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/arquitecto-aiops-michael-page/cloud/rf-102e1679a24b038be043"
+    ],
+    [
+      "tecnoempleo:TEC-9dfb1da072ac33b50b48",
+      "tecnoempleo",
+      "TEC-9dfb1da072ac33b50b48",
+      "Senior IBM FileNet Technical Consultant / SME",
+      "Grupo Digital",
+      "2026-12-14",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/senior-ibm-filenet-technical-consultant-sme-grupo-/ibm-filenet/rf-9dfb1da072ac33b50b48"
     ],
     [
       "emplea:EMP-24482",
@@ -11634,7 +11644,7 @@
       "Senior Developer Golang",
       "Baoss",
       "2026-12-11",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/senior-developer-golang-baoss/github-actions-docker/rf-d0fd19348245a34b8f4a"
     ],
     [
@@ -11644,7 +11654,7 @@
       "Administrador/a BBDD Oracle",
       "Serem",
       "2026-12-11",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/administrador-bbdd-oracle-serem/sql-rman/rf-7c29133ea219333be44d"
     ],
     [
@@ -11654,7 +11664,7 @@
       "Consultor/a SAP CO",
       "Serem",
       "2026-12-11",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-sap-co-serem/sap-co-sap-ps/rf-4d671732f25ef349174c"
     ],
     [
@@ -11664,7 +11674,7 @@
       "Analista Programador/a Cobol",
       "Baoss",
       "2026-12-11",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/analista-programador-cobol-baoss/mainframe/rf-dc661fb4625c13b8e841"
     ],
     [
@@ -11674,7 +11684,7 @@
       "AI Agents Engineer PYTHON",
       "CAS TRAINING",
       "2026-12-11",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/ai-agents-engineer-python-cas-training/ia-agents-rag/rf-2c8f1c0dc2be53689d4f"
     ],
     [
@@ -11684,7 +11694,7 @@
       "Data Engineer Databricks & AWS",
       "Baoss",
       "2026-12-11",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/data-engineer-databricks-aws-baoss/medallion-etl/rf-8eb711e3629213c0fe4e"
     ],
     [
@@ -11694,7 +11704,7 @@
       "AI Research Scientist (PhD)",
       "HAYS",
       "2026-12-11",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/ai-research-scientist-phd-hays/inteligencia-artificial-machine-learning/rf-46f01dc24225e32ec84a"
     ],
     [
@@ -11704,7 +11714,7 @@
       "Desarrollador Node.js / Angular / Cloud Native",
       "PANEL Sistemas Informáticos",
       "2026-12-11",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/desarrollador-nodejs-angular-cloud-native-panel-si/expressjs-typescript/rf-d6801f1c5236832bb741"
     ],
     [
@@ -11714,18 +11724,8 @@
       "Helpdesk N1 - Euskera e Inglés",
       "Sosmatic",
       "2026-12-11",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/helpdesk-n1-euskera-e-ingles-sosmatic/soporte-telecomunicaciones/rf-814c15abb215b3bc234d"
-    ],
-    [
-      "tecnoempleo:TEC-59591dc58292f30f5246",
-      "tecnoempleo",
-      "TEC-59591dc58292f30f5246",
-      "Senior Golang Developer",
-      "Baoss",
-      "2026-12-11",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/senior-golang-developer-baoss/github-docker/rf-59591dc58292f30f5246"
     ],
     [
       "tecnoempleo:TEC-04711124e2bcb3ccb944",
@@ -11734,8 +11734,18 @@
       "Business Analyst Camunda 8",
       "EXDESIS",
       "2026-12-11",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/business-analyst-camunda-8-exdesis/camunda-8/rf-04711124e2bcb3ccb944"
+    ],
+    [
+      "tecnoempleo:TEC-59591dc58292f30f5246",
+      "tecnoempleo",
+      "TEC-59591dc58292f30f5246",
+      "Senior Golang Developer",
+      "Baoss",
+      "2026-12-11",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/senior-golang-developer-baoss/github-docker/rf-59591dc58292f30f5246"
     ],
     [
       "tecnoempleo:TEC-af7b1817f2f113571946",
@@ -11744,7 +11754,7 @@
       "Analista ABAP (PM)",
       "Arelance",
       "2026-12-11",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/analista-abap-pm-arelance/sap-pm/rf-af7b1817f2f113571946"
     ],
     [
@@ -11754,7 +11764,7 @@
       "Analista Funcional Aplicación SAT",
       "PANEL Sistemas Informáticos",
       "2026-12-11",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/analista-funcional-aplicacion-sat-panel-sistemas-i/ims-cobol/rf-9852139da2da33532b41"
     ],
     [
@@ -11764,7 +11774,7 @@
       "Desarrollador/a java Spring Boot WebFlux",
       "CAS TRAINING",
       "2026-12-11",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/desarrollador-java-spring-boot-webflux-cas-trainin/springboot-sql/rf-f0421c850276e301564b"
     ],
     [
@@ -11774,7 +11784,7 @@
       "Ingeniero/a Pruebas con inglés",
       "Arelance",
       "2026-12-11",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/ingeniero-pruebas-con-ingles-arelance/qa-tester/rf-372d16ac42d4b30aaf4a"
     ],
     [
@@ -11784,18 +11794,18 @@
       "DevOps Engineer",
       "PANEL Sistemas Informáticos",
       "2026-12-11",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/devops-engineer-panel-sistemas-informaticos/linux-docker/rf-ca371855d2694356244f"
     ],
     [
-      "tecnoempleo:TEC-25181d71c2ec43886f45",
+      "tecnoempleo:TEC-a9c318bdd277832a3e41",
       "tecnoempleo",
-      "TEC-25181d71c2ec43886f45",
-      "Administrador de Virtualización",
+      "TEC-a9c318bdd277832a3e41",
+      "Engineering Manager Purchase 100% Remoto",
       "Michael Page",
       "2026-12-11",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/administrador-virtualizacion-michael-page/vmware-vsan/rf-25181d71c2ec43886f45"
+      "2026-12-27",
+      "https://www.tecnoempleo.com/engineering-manager-purchase-100-remoto-michael-pa/java-spring-boot/rf-a9c318bdd277832a3e41"
     ],
     [
       "tecnoempleo:TEC-dfb712247213831e4548",
@@ -11804,7 +11814,7 @@
       "SAP GRC Consultant",
       "Michael Page",
       "2026-12-11",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/sap-grc-consultant-michael-page/sap-grc/rf-dfb712247213831e4548"
     ],
     [
@@ -11814,18 +11824,18 @@
       "Tecnico/a DevSecOps Junior 7:30 15:30h",
       "Grupo Digital",
       "2026-12-11",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/tecnico-devsecops-junior-7-30-15-30h-grupo-digital/ci-cd-scripting/rf-b71912852251c34e3749"
     ],
     [
-      "tecnoempleo:TEC-a9c318bdd277832a3e41",
+      "tecnoempleo:TEC-25181d71c2ec43886f45",
       "tecnoempleo",
-      "TEC-a9c318bdd277832a3e41",
-      "Engineering Manager Purchase 100% Remoto",
+      "TEC-25181d71c2ec43886f45",
+      "Administrador de Virtualización",
       "Michael Page",
       "2026-12-11",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/engineering-manager-purchase-100-remoto-michael-pa/java-spring-boot/rf-a9c318bdd277832a3e41"
+      "2026-12-27",
+      "https://www.tecnoempleo.com/administrador-virtualizacion-michael-page/vmware-vsan/rf-25181d71c2ec43886f45"
     ],
     [
       "tecnoempleo:TEC-784816aa120d33699d4e",
@@ -11834,7 +11844,7 @@
       "Técnico/a de Redes",
       "Michael Page",
       "2026-12-11",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/tecnico-redes-michael-page/lan-wan/rf-784816aa120d33699d4e"
     ],
     [
@@ -13764,7 +13774,7 @@
       "Helpdesk L1 - Fines de semana | 100% remoto",
       "Sosmatic",
       "2026-12-09",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/helpdesk-l1-fines-semana-100-remoto-sosmatic/active-directory-vpn/rf-69111e08d21da33b3f4f"
     ],
     [
@@ -14374,7 +14384,7 @@
       "Full Stack Angular/NodeJS",
       "Grupo Sermicro",
       "2026-12-08",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/full-stack-angular-nodejs-remoto/angular-nodejs-mongodb/rf-6690152202cb93bdd642"
     ],
     [
@@ -14384,7 +14394,7 @@
       "Fullstack Developer",
       "Grupo Sermicro",
       "2026-12-08",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/fullstack-developer-grupo-sermicro/nodejs-typescript/rf-6bc8130a3237e339c342"
     ],
     [
@@ -14394,7 +14404,7 @@
       "Formador/a Tecnica y Consultor/a de Adopcion Cloud",
       "Grupo Digital",
       "2026-12-08",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/formador-tecnica-consultor-adopcion-cloud-grupo-di/devops/rf-807d1f6ac2db13448c4f"
     ],
     [
@@ -15194,7 +15204,7 @@
       "Tier III Service Desk Engineer",
       "Unio Digital",
       "2026-12-07",
-      "2026-12-26",
+      "2026-12-27",
       "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045"
     ],
     [
@@ -16114,7 +16124,7 @@
       "Operador/a Mainframe (Teletrabajo)",
       "Grupo NS",
       "2026-12-04",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/operador-mainframe-teletrabajo-grupo-ns/cobol-cics/rf-fbc91bcf22ead3f49a45"
     ],
     [
@@ -16124,7 +16134,7 @@
       "Desarrollador/a jr Murex Datamart",
       "Grupo Digital",
       "2026-12-04",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/desarrollador-jr-murex-datamart-grupo-digital/murex/rf-58921ba5824113843140"
     ],
     [
@@ -16134,7 +16144,7 @@
       "Técnico/a de Virtualización VMware",
       "Michael Page",
       "2026-12-04",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/tecnico-virtualizacion-vmware-michael-page/vmware/rf-8da214e282eb8306d74c"
     ],
     [
@@ -16144,7 +16154,7 @@
       "QA Automation Engineer",
       "HAYS",
       "2026-12-04",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/qa-automation-engineer-hays/java-spring-boot/rf-43c2134052ccc3dada42"
     ],
     [
@@ -16154,18 +16164,8 @@
       "SAP ABAP Senior",
       "Arelance",
       "2026-12-04",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/sap-abap-senior-arelance/hana-s-4-hana/rf-2669101ad27173c5a045"
-    ],
-    [
-      "tecnoempleo:TEC-3d621e9dd202534cd041",
-      "tecnoempleo",
-      "TEC-3d621e9dd202534cd041",
-      "Helpdesk / jornada parcial (Teleoperador) Gallego",
-      "Sosmatic",
-      "2026-12-04",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/helpdesk-jornada-parcial-teleoperador-gallego-sosm/soporte-ticketing/rf-3d621e9dd202534cd041"
     ],
     [
       "tecnoempleo:TEC-47681fe6f26a93c45f4c",
@@ -16174,8 +16174,18 @@
       "GenAI Engineer",
       "EPAM Systems",
       "2026-12-04",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/genai-engineer-epam-systems/google-cloud-platform-graph-algorithms/rf-47681fe6f26a93c45f4c"
+    ],
+    [
+      "tecnoempleo:TEC-3d621e9dd202534cd041",
+      "tecnoempleo",
+      "TEC-3d621e9dd202534cd041",
+      "Helpdesk / jornada parcial (Teleoperador) Gallego",
+      "Sosmatic",
+      "2026-12-04",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/helpdesk-jornada-parcial-teleoperador-gallego-sosm/soporte-ticketing/rf-3d621e9dd202534cd041"
     ],
     [
       "tecnoempleo:TEC-a9e2182a624843761947",
@@ -16184,7 +16194,7 @@
       "Full Stack(Java/Angular)",
       "Second Window",
       "2026-12-04",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/full-stack-java-angular-second-window/springboot/rf-a9e2182a624843761947"
     ],
     [
@@ -16194,7 +16204,7 @@
       "QA Analista Funcional",
       "Baoss",
       "2026-12-04",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/qa-analista-funcional-baoss/rally-jmeter/rf-5b5114d6c26a43f9bd46"
     ],
     [
@@ -16204,18 +16214,8 @@
       "Senior Java Backend Engineer",
       "Baoss",
       "2026-12-04",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/senior-java-backend-engineer-baoss/spring-boot-project-reactor/rf-36c9181d426933b31c43"
-    ],
-    [
-      "tecnoempleo:TEC-176e1d8c425ca33aa14f",
-      "tecnoempleo",
-      "TEC-176e1d8c425ca33aa14f",
-      "AWS Application Developer",
-      "UST",
-      "2026-12-04",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/aws-application-developer-ust/github-microsoft-entra/rf-176e1d8c425ca33aa14f"
     ],
     [
       "tecnoempleo:TEC-f76c14f28249c3a4ed40",
@@ -16224,28 +16224,18 @@
       "Consultor Banca ETL",
       "EXDESIS",
       "2026-12-04",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-banca-etl-exdesis/sql-server-db2/rf-f76c14f28249c3a4ed40"
     ],
     [
-      "tecnoempleo:TEC-c4861f99a23563061441",
+      "tecnoempleo:TEC-176e1d8c425ca33aa14f",
       "tecnoempleo",
-      "TEC-c4861f99a23563061441",
-      "Arquitecto/a Software (Temporal)",
-      "Grupo Digital",
+      "TEC-176e1d8c425ca33aa14f",
+      "AWS Application Developer",
+      "UST",
       "2026-12-04",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/arquitecto-software-temporal-grupo-digital/angular-node/rf-c4861f99a23563061441"
-    ],
-    [
-      "tecnoempleo:TEC-9ba2193e1267d3cffe46",
-      "tecnoempleo",
-      "TEC-9ba2193e1267d3cffe46",
-      "Senior Software Dev Engineer - AI Agents",
-      "Michael Page",
-      "2026-12-04",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/senior-software-dev-engineer-ai-agents-michael-pag/python-aws-bedrock/rf-9ba2193e1267d3cffe46"
+      "2026-12-27",
+      "https://www.tecnoempleo.com/aws-application-developer-ust/github-microsoft-entra/rf-176e1d8c425ca33aa14f"
     ],
     [
       "tecnoempleo:TEC-35f718faa22c33c72d40",
@@ -16254,18 +16244,8 @@
       "Programador/a ABAP (7:30 15:30)",
       "Grupo Digital",
       "2026-12-04",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/programador-abap-7-30-15-30-grupo-digital/abap/rf-35f718faa22c33c72d40"
-    ],
-    [
-      "tecnoempleo:TEC-debb1a5502a1c3c40648",
-      "tecnoempleo",
-      "TEC-debb1a5502a1c3c40648",
-      "Técnico de Sistemas Contact Center",
-      "Michael Page",
-      "2026-12-04",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/tecnico-sistemas-contact-center-michael-page/cisco-webex-voip/rf-debb1a5502a1c3c40648"
     ],
     [
       "tecnoempleo:TEC-f5e61ff132314342344d",
@@ -16274,18 +16254,8 @@
       "Consultor/a Funcional Senior - Business Central",
       "LÃBERIT",
       "2026-12-04",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-funcional-senior-business-central-l-beri/dynamics-365-business-c/rf-f5e61ff132314342344d"
-    ],
-    [
-      "tecnoempleo:TEC-94cf1a51029443eefd42",
-      "tecnoempleo",
-      "TEC-94cf1a51029443eefd42",
-      "DevOps Automation Engineer (Ansible)",
-      "Grupo Digital",
-      "2026-12-04",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/devops-automation-engineer-ansible-grupo-digital/openshift-jenkins/rf-94cf1a51029443eefd42"
     ],
     [
       "tecnoempleo:TEC-860413731228832ae94e",
@@ -16294,8 +16264,48 @@
       "Application & Integration Engineer JAVA",
       "Grupo Digital",
       "2026-12-04",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/application-integration-engineer-java-grupo-digita/ibm-itx-service-now/rf-860413731228832ae94e"
+    ],
+    [
+      "tecnoempleo:TEC-9ba2193e1267d3cffe46",
+      "tecnoempleo",
+      "TEC-9ba2193e1267d3cffe46",
+      "Senior Software Dev Engineer - AI Agents",
+      "Michael Page",
+      "2026-12-04",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/senior-software-dev-engineer-ai-agents-michael-pag/python-aws-bedrock/rf-9ba2193e1267d3cffe46"
+    ],
+    [
+      "tecnoempleo:TEC-debb1a5502a1c3c40648",
+      "tecnoempleo",
+      "TEC-debb1a5502a1c3c40648",
+      "Técnico de Sistemas Contact Center",
+      "Michael Page",
+      "2026-12-04",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/tecnico-sistemas-contact-center-michael-page/cisco-webex-voip/rf-debb1a5502a1c3c40648"
+    ],
+    [
+      "tecnoempleo:TEC-94cf1a51029443eefd42",
+      "tecnoempleo",
+      "TEC-94cf1a51029443eefd42",
+      "DevOps Automation Engineer (Ansible)",
+      "Grupo Digital",
+      "2026-12-04",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/devops-automation-engineer-ansible-grupo-digital/openshift-jenkins/rf-94cf1a51029443eefd42"
+    ],
+    [
+      "tecnoempleo:TEC-c4861f99a23563061441",
+      "tecnoempleo",
+      "TEC-c4861f99a23563061441",
+      "Arquitecto/a Software (Temporal)",
+      "Grupo Digital",
+      "2026-12-04",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/arquitecto-software-temporal-grupo-digital/angular-node/rf-c4861f99a23563061441"
     ],
     [
       "tecnoempleo:TEC-4a7d18d522ca3313ab4d",
@@ -16304,7 +16314,7 @@
       "ServiceDesk con Inglés",
       "Serem",
       "2026-12-04",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/servicedesk-con-ingles-serem/ticketing/rf-4a7d18d522ca3313ab4d"
     ],
     [
@@ -16314,7 +16324,7 @@
       "Consultor/a Funcional Business Central",
       "LÃBERIT",
       "2026-12-04",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-funcional-business-central-l-berit/dynamics-365-business-central/rf-20f6121302be83318645"
     ],
     [
@@ -17474,7 +17484,7 @@
       "Jefe/a de Proyecto TMS",
       "PANEL Sistemas Informáticos",
       "2026-12-02",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/jefe-proyecto-tms-panel-sistemas-informaticos/sap-tm-oracle-tms/rf-c6f1174992c8931fd14b"
     ],
     [
@@ -17484,7 +17494,7 @@
       "Java Developer 100% Remote",
       "UST",
       "2026-12-02",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/java-developer-100-remote-ust/rest-apis-microservices/rf-0b51141582932353b340"
     ],
     [
@@ -18354,7 +18364,7 @@
       "Carretillero/a",
       "Sesé",
       "2026-12-01",
-      "2026-12-26",
+      "2026-12-27",
       "https://cabildoemplea.es/anuncio/24350/carretillero-a-14"
     ],
     [
@@ -19004,8 +19014,78 @@
       "Full-Stack Developer",
       "Fluence International, Inc.",
       "2026-11-29",
-      "2026-12-26",
+      "2026-12-27",
       "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/glean-platform-security-engineer",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/glean-platform-security-engineer",
+      "Platform Security Engineer",
+      "Glean",
+      "2026-11-29",
+      "2026-12-27",
+      "https://weworkremotely.com/remote-jobs/glean-platform-security-engineer?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure",
+      "Staff Software Engineer, Cloud Infrastructure",
+      "Airbnb",
+      "2026-11-29",
+      "2026-12-27",
+      "https://weworkremotely.com/remote-jobs/airbnb-staff-software-engineer-cloud-infrastructure?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/airbnb-staff-data-scientist-martech-platform-ml-algos",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/airbnb-staff-data-scientist-martech-platform-ml-algos",
+      "Staff Data Scientist - Martech Platform (ML/Algos)",
+      "Airbnb",
+      "2026-11-29",
+      "2026-12-27",
+      "https://weworkremotely.com/remote-jobs/airbnb-staff-data-scientist-martech-platform-ml-algos?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/databricks-solutions-architect-banking-and-capital-markets-fins",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/databricks-solutions-architect-banking-and-capital-markets-fins",
+      "Solutions Architect - Banking and Capital Markets (FINS)",
+      "Databricks",
+      "2026-11-29",
+      "2026-12-27",
+      "https://weworkremotely.com/remote-jobs/databricks-solutions-architect-banking-and-capital-markets-fins?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3",
+      "Machine Learning Engineer (L3)",
+      "Twilio",
+      "2026-11-29",
+      "2026-12-27",
+      "https://weworkremotely.com/remote-jobs/twilio-machine-learning-engineer-l3?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/rubrik-job-board-services-engineering-leader-professional-services",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/rubrik-job-board-services-engineering-leader-professional-services",
+      "Services Engineering Leader, Professional Services",
+      "Rubrik Job Board",
+      "2026-11-29",
+      "2026-12-27",
+      "https://weworkremotely.com/remote-jobs/rubrik-job-board-services-engineering-leader-professional-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/okx-senior-ai-creative-innovator-paid-ads",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/okx-senior-ai-creative-innovator-paid-ads",
+      "Senior AI Creative Innovator (Paid Ads)",
+      "OKX",
+      "2026-11-29",
+      "2026-12-27",
+      "https://weworkremotely.com/remote-jobs/okx-senior-ai-creative-innovator-paid-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
     ],
     [
       "emplea:EMP-24050",
@@ -19298,13 +19378,73 @@
       "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-25064"
     ],
     [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/stripe-events-lead-product-financial-services",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/stripe-events-lead-product-financial-services",
+      "Events Lead, Product & Financial Services",
+      "Stripe",
+      "2026-11-28",
+      "2026-12-27",
+      "https://weworkremotely.com/remote-jobs/stripe-events-lead-product-financial-services?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/bitwarden-senior-site-reliability-engineer-fedramp",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/bitwarden-senior-site-reliability-engineer-fedramp",
+      "Senior Site Reliability Engineer - FedRAMP",
+      "Bitwarden",
+      "2026-11-28",
+      "2026-12-27",
+      "https://weworkremotely.com/remote-jobs/bitwarden-senior-site-reliability-engineer-fedramp?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/oportun-staff-technical-program-manager-r14286",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/oportun-staff-technical-program-manager-r14286",
+      "Staff Technical Program Manager (R14286)",
+      "Oportun",
+      "2026-11-28",
+      "2026-12-27",
+      "https://weworkremotely.com/remote-jobs/oportun-staff-technical-program-manager-r14286?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/pinterest-software-engineer-ii-epd-ads",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/pinterest-software-engineer-ii-epd-ads",
+      "Software Engineer II, EPD Ads",
+      "Pinterest",
+      "2026-11-28",
+      "2026-12-27",
+      "https://weworkremotely.com/remote-jobs/pinterest-software-engineer-ii-epd-ads?utm_source=rss&utm_medium=feed&utm_campaign=remote-back-end-programming-jobs"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/celonis-senior-value-engineer-public-sector",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/celonis-senior-value-engineer-public-sector",
+      "Senior Value Engineer - Public Sector",
+      "Celonis",
+      "2026-11-28",
+      "2026-12-27",
+      "https://weworkremotely.com/remote-jobs/celonis-senior-value-engineer-public-sector?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
+    ],
+    [
+      "wwr:WWR-https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible",
+      "wwr",
+      "WWR-https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible",
+      "Software Engineer II, AI Experience (Remote Eligible)",
+      "Smartsheet",
+      "2026-11-28",
+      "2026-12-27",
+      "https://weworkremotely.com/remote-jobs/smartsheet-software-engineer-ii-ai-experience-remote-eligible?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
+    ],
+    [
       "wwr:WWR-https://weworkremotely.com/remote-jobs/okx-mlro-indonesia",
       "wwr",
       "WWR-https://weworkremotely.com/remote-jobs/okx-mlro-indonesia",
       "MLRO, Indonesia",
       "OKX",
       "2026-11-28",
-      "2026-12-26",
+      "2026-12-27",
       "https://weworkremotely.com/remote-jobs/okx-mlro-indonesia?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
     ],
     [
@@ -19314,7 +19454,7 @@
       "Institutional Relationship Management",
       "OKX",
       "2026-11-28",
-      "2026-12-26",
+      "2026-12-27",
       "https://weworkremotely.com/remote-jobs/okx-institutional-relationship-management?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
     ],
     [
@@ -19878,24 +20018,54 @@
       "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-11-27"
     ],
     [
+      "emplea:EMP-24266",
+      "emplea",
+      "EMP-24266",
+      "Administrativo/a de tesorería",
+      "Automotor Canarias",
+      "2026-11-27",
+      "2026-12-27",
+      "https://cabildoemplea.es/anuncio/24266/administrativo-a-de-tesoreria-4"
+    ],
+    [
+      "emplea:EMP-24267",
+      "emplea",
+      "EMP-24267",
+      "Instalador/a de telecomunicaciones I+M",
+      "CEMETELCA SL",
+      "2026-11-27",
+      "2026-12-27",
+      "https://cabildoemplea.es/anuncio/24267/tenerife-instalador-telecomunicaciones-i-m"
+    ],
+    [
+      "emplea:EMP-24137",
+      "emplea",
+      "EMP-24137",
+      "Subgobernante/a",
+      "LUXURY TENERIFE HOTELS",
+      "2026-11-27",
+      "2026-12-27",
+      "https://cabildoemplea.es/anuncio/24137/subgobernante-a-68"
+    ],
+    [
+      "emplea:EMP-24136",
+      "emplea",
+      "EMP-24136",
+      "Cocinero/a",
+      "LUXURY TENERIFE HOTELS",
+      "2026-11-27",
+      "2026-12-27",
+      "https://cabildoemplea.es/anuncio/24136/cocinero-a-507"
+    ],
+    [
       "tecnoempleo:TEC-26771da50253f3a96b47",
       "tecnoempleo",
       "TEC-26771da50253f3a96b47",
       "Programador/a Senior SAS",
       "Baoss",
       "2026-11-27",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/programador-senior-sas-baoss/sas-base-sas-enterprise-guide-sas-viya/rf-26771da50253f3a96b47"
-    ],
-    [
-      "tecnoempleo:TEC-20e31a2322313337b743",
-      "tecnoempleo",
-      "TEC-20e31a2322313337b743",
-      "Senior Fullstack Developer",
-      "Baoss",
-      "2026-11-27",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/senior-fullstack-developer-baoss/java-spring-boot/rf-20e31a2322313337b743"
     ],
     [
       "tecnoempleo:TEC-bad31f7842d323b30647",
@@ -19904,48 +20074,18 @@
       "Frontend Developer Cells",
       "Baoss",
       "2026-11-27",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/frontend-developer-cells-baoss/ether/rf-bad31f7842d323b30647"
     ],
     [
-      "tecnoempleo:TEC-029d1ae5c293838cf548",
+      "tecnoempleo:TEC-20e31a2322313337b743",
       "tecnoempleo",
-      "TEC-029d1ae5c293838cf548",
-      "Especialista Modernizacion / Cloud Native (Remoto)",
-      "Grupo Digital",
+      "TEC-20e31a2322313337b743",
+      "Senior Fullstack Developer",
+      "Baoss",
       "2026-11-27",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/especialista-modernizacion-cloud-native-remoto-gru/aws/rf-029d1ae5c293838cf548"
-    ],
-    [
-      "tecnoempleo:TEC-973617eb2254f3f81147",
-      "tecnoempleo",
-      "TEC-973617eb2254f3f81147",
-      "Application Development - Tech Solutions",
-      "Michael Page",
-      "2026-11-27",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/application-development-tech-solutions-michael-pag/machine-learning-mlops/rf-973617eb2254f3f81147"
-    ],
-    [
-      "tecnoempleo:TEC-207c14c692ba7360ea47",
-      "tecnoempleo",
-      "TEC-207c14c692ba7360ea47",
-      "SRE/IT Operations Engineer",
-      "Michael Page",
-      "2026-11-27",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/sre-it-operations-engineer-michael-page/azure-kubernetes/rf-207c14c692ba7360ea47"
-    ],
-    [
-      "tecnoempleo:TEC-65b6183d527593cdb843",
-      "tecnoempleo",
-      "TEC-65b6183d527593cdb843",
-      "Fullstack IA & Microservicios Watson",
-      "Grupo Digital",
-      "2026-11-27",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/fullstack-ia-microservicios-watson-grupo-digital/python-java/rf-65b6183d527593cdb843"
+      "2026-12-27",
+      "https://www.tecnoempleo.com/senior-fullstack-developer-baoss/java-spring-boot/rf-20e31a2322313337b743"
     ],
     [
       "tecnoempleo:TEC-da6518caf26e33720d4e",
@@ -19954,8 +20094,28 @@
       "Data Scientist / Consultor Data",
       "Michael Page",
       "2026-11-27",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/data-scientist-consultor-data-michael-page/azure-aws/rf-da6518caf26e33720d4e"
+    ],
+    [
+      "tecnoempleo:TEC-65b6183d527593cdb843",
+      "tecnoempleo",
+      "TEC-65b6183d527593cdb843",
+      "Fullstack IA & Microservicios Watson",
+      "Grupo Digital",
+      "2026-11-27",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/fullstack-ia-microservicios-watson-grupo-digital/python-java/rf-65b6183d527593cdb843"
+    ],
+    [
+      "tecnoempleo:TEC-973617eb2254f3f81147",
+      "tecnoempleo",
+      "TEC-973617eb2254f3f81147",
+      "Application Development - Tech Solutions",
+      "Michael Page",
+      "2026-11-27",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/application-development-tech-solutions-michael-pag/machine-learning-mlops/rf-973617eb2254f3f81147"
     ],
     [
       "tecnoempleo:TEC-10761868b28b63367748",
@@ -19964,8 +20124,28 @@
       "Analista Programador PHP / PHPRunner",
       "Grupo Digital",
       "2026-11-27",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/analista-programador-php-phprunner-grupo-digital/javascript-oracle/rf-10761868b28b63367748"
+    ],
+    [
+      "tecnoempleo:TEC-207c14c692ba7360ea47",
+      "tecnoempleo",
+      "TEC-207c14c692ba7360ea47",
+      "SRE/IT Operations Engineer",
+      "Michael Page",
+      "2026-11-27",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/sre-it-operations-engineer-michael-page/azure-kubernetes/rf-207c14c692ba7360ea47"
+    ],
+    [
+      "tecnoempleo:TEC-029d1ae5c293838cf548",
+      "tecnoempleo",
+      "TEC-029d1ae5c293838cf548",
+      "Especialista Modernizacion / Cloud Native (Remoto)",
+      "Grupo Digital",
+      "2026-11-27",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/especialista-modernizacion-cloud-native-remoto-gru/aws/rf-029d1ae5c293838cf548"
     ],
     [
       "wwr:WWR-https://weworkremotely.com/remote-jobs/beyondtrust-sr-director-engineering",
@@ -19974,7 +20154,7 @@
       "Sr Director, Engineering",
       "BeyondTrust",
       "2026-11-27",
-      "2026-12-26",
+      "2026-12-27",
       "https://weworkremotely.com/remote-jobs/beyondtrust-sr-director-engineering?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
     ],
     [
@@ -19984,7 +20164,7 @@
       "Head of Tax Information Reporting",
       "OKX",
       "2026-11-27",
-      "2026-12-26",
+      "2026-12-27",
       "https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
     ],
     [
@@ -19994,7 +20174,7 @@
       "Head of Tax Information Reporting",
       "OKX",
       "2026-11-27",
-      "2026-12-26",
+      "2026-12-27",
       "https://weworkremotely.com/remote-jobs/okx-head-of-tax-information-reporting?utm_source=rss&utm_medium=feed&utm_campaign=remote-front-end-programming-jobs"
     ],
     [
@@ -20004,7 +20184,7 @@
       "Senior Client Success Manager",
       "Maven Clinic",
       "2026-11-27",
-      "2026-12-26",
+      "2026-12-27",
       "https://weworkremotely.com/remote-jobs/maven-clinic-senior-client-success-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-full-stack-programming-jobs"
     ],
     [
@@ -20768,53 +20948,13 @@
       "https://www.gobiernodecanarias.org/boc/2026/238/4164.html"
     ],
     [
-      "emplea:EMP-24266",
-      "emplea",
-      "EMP-24266",
-      "Administrativo/a de tesorería",
-      "Automotor Canarias",
-      "2026-11-26",
-      "2026-12-26",
-      "https://cabildoemplea.es/anuncio/24266/administrativo-a-de-tesoreria-4"
-    ],
-    [
-      "emplea:EMP-24267",
-      "emplea",
-      "EMP-24267",
-      "Instalador/a de telecomunicaciones I+M",
-      "CEMETELCA SL",
-      "2026-11-26",
-      "2026-12-26",
-      "https://cabildoemplea.es/anuncio/24267/tenerife-instalador-telecomunicaciones-i-m"
-    ],
-    [
-      "emplea:EMP-24137",
-      "emplea",
-      "EMP-24137",
-      "Subgobernante/a",
-      "LUXURY TENERIFE HOTELS",
-      "2026-11-26",
-      "2026-12-26",
-      "https://cabildoemplea.es/anuncio/24137/subgobernante-a-68"
-    ],
-    [
-      "emplea:EMP-24136",
-      "emplea",
-      "EMP-24136",
-      "Cocinero/a",
-      "LUXURY TENERIFE HOTELS",
-      "2026-11-26",
-      "2026-12-26",
-      "https://cabildoemplea.es/anuncio/24136/cocinero-a-507"
-    ],
-    [
       "tecnoempleo:TEC-051e10adf28b83bf4647",
       "tecnoempleo",
       "TEC-051e10adf28b83bf4647",
       "Helpdesk Junior (inglés y gallego)",
       "Sosmatic",
       "2026-11-26",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/helpdesk-junior-ingles-gallego-sosmatic/dhcp-dns/rf-051e10adf28b83bf4647"
     ],
     [
@@ -20824,7 +20964,7 @@
       "Ingeniero DevOps Azure",
       "PSS",
       "2026-11-26",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/ingeniero-devops-azure-pss/ci-cd-terraform/rf-5749101e123023582e44"
     ],
     [
@@ -24664,7 +24804,7 @@
       "Team Leader",
       "Baoss",
       "2026-11-20",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/team-leader-baoss/agile/rf-05561751b2d0232dfe4c"
     ],
     [
@@ -24674,18 +24814,8 @@
       "Consultor SAP FI + SAP DRC",
       "Grupo Digital",
       "2026-11-20",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-sap-fi-sap-drc-grupo-digital/sap-fi-sap-drc/rf-f5381225828c83741241"
-    ],
-    [
-      "tecnoempleo:TEC-6d3417d5f23bb3931941",
-      "tecnoempleo",
-      "TEC-6d3417d5f23bb3931941",
-      "Técnico de Red Core (3G, 4G, 5G)",
-      "Michael Page",
-      "2026-11-20",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/tecnico-red-core-3g-4g-5g-michael-page/redes-telco/rf-6d3417d5f23bb3931941"
     ],
     [
       "tecnoempleo:TEC-3fdd1b39a2eeb361964d",
@@ -24694,8 +24824,18 @@
       "AI FIRST - Product Engineer",
       "Michael Page",
       "2026-11-20",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/ai-first-product-engineer-michael-page/net-c/rf-3fdd1b39a2eeb361964d"
+    ],
+    [
+      "tecnoempleo:TEC-6d3417d5f23bb3931941",
+      "tecnoempleo",
+      "TEC-6d3417d5f23bb3931941",
+      "Técnico de Red Core (3G, 4G, 5G)",
+      "Michael Page",
+      "2026-11-20",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/tecnico-red-core-3g-4g-5g-michael-page/redes-telco/rf-6d3417d5f23bb3931941"
     ],
     [
       "tecnoempleo:TEC-5d4d1303d20a93380944",
@@ -24704,7 +24844,7 @@
       "Jefe/a de Proyecto de IT",
       "HAYS",
       "2026-11-20",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/jefe-proyecto-it-hays/cassiopae-salesforce/rf-5d4d1303d20a93380944"
     ],
     [
@@ -24714,7 +24854,7 @@
       "Analista programador/a para Medios Pago Emisión",
       "PANEL Sistemas Informáticos",
       "2026-11-20",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/analista-programador-para-medios-pago-emision-pane/cobol-mainframe/rf-854018719290a3cb5740"
     ],
     [
@@ -26054,7 +26194,7 @@
       "Técnico/a de Operaciones L2",
       "Baoss",
       "2026-11-19",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/tecnico-operaciones-l2-baoss/oracle-ibm-guardium/rf-c3131166127373c0e540"
     ],
     [
@@ -29894,7 +30034,7 @@
       "Ingeniero/a de IA y AWS",
       "masterlex",
       "2026-11-13",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/ingeniero-ia-aws-masterlex/rag/rf-8ac512bff2ed033e7d48"
     ],
     [
@@ -29904,18 +30044,8 @@
       "IAM / PAM ENGINEER (CYBERARK)",
       "PANEL Sistemas Informáticos",
       "2026-11-13",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/iam-pam-engineer-cyberark-panel-sistemas-informati/vault-cpm/rf-bb061cc592adb3de1f4b"
-    ],
-    [
-      "tecnoempleo:TEC-0498185f025b63977745",
-      "tecnoempleo",
-      "TEC-0498185f025b63977745",
-      "SAP Basis ECC / S/4HANA",
-      "Grupo Digital",
-      "2026-11-13",
-      "2026-12-26",
-      "https://www.tecnoempleo.com/sap-basis-ecc-s-4hana-grupo-digital/s-4hana/rf-0498185f025b63977745"
     ],
     [
       "tecnoempleo:TEC-712919ed5211c3521d4c",
@@ -29924,8 +30054,18 @@
       "Consultor/a SAP Logistica (MM/SD) Temporal",
       "Grupo Digital",
       "2026-11-13",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/consultor-sap-logistica-mm-sd-temporal-grupo-digit/sap-mm-sap-sd/rf-712919ed5211c3521d4c"
+    ],
+    [
+      "tecnoempleo:TEC-0498185f025b63977745",
+      "tecnoempleo",
+      "TEC-0498185f025b63977745",
+      "SAP Basis ECC / S/4HANA",
+      "Grupo Digital",
+      "2026-11-13",
+      "2026-12-27",
+      "https://www.tecnoempleo.com/sap-basis-ecc-s-4hana-grupo-digital/s-4hana/rf-0498185f025b63977745"
     ],
     [
       "tecnoempleo:TEC-a663185af2c0734ed04d",
@@ -35824,7 +35964,7 @@
       "Backend Developer",
       "CMV Consultores",
       "2026-11-02",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/backend-developer-cmv-consultores/java-microservicios/rf-134a1ab4321183df5f46"
     ],
     [
@@ -37478,6 +37618,46 @@
       "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-10-28"
     ],
     [
+      "emplea:EMP-23851",
+      "emplea",
+      "EMP-23851",
+      "Coordinador/a del departamento de obras",
+      "Alexandre Hotels",
+      "2026-10-28",
+      "2026-12-27",
+      "https://cabildoemplea.es/anuncio/23851/ingeniero-industrial"
+    ],
+    [
+      "emplea:EMP-23722",
+      "emplea",
+      "EMP-23722",
+      "Peón/a de empaquetado",
+      "Fincas Bethenalva SL",
+      "2026-10-28",
+      "2026-12-27",
+      "https://cabildoemplea.es/anuncio/23722/peon-a-de-empaquetado"
+    ],
+    [
+      "emplea:EMP-23668",
+      "emplea",
+      "EMP-23668",
+      "Peón/a agrícola",
+      "Fincas Bethengara SL",
+      "2026-10-28",
+      "2026-12-27",
+      "https://cabildoemplea.es/anuncio/23668/peon-a-agricola-en-guia-de-isora"
+    ],
+    [
+      "emplea:EMP-23686",
+      "emplea",
+      "EMP-23686",
+      "Peón/a agrícola",
+      "Fincas Bethengara SL",
+      "2026-10-28",
+      "2026-12-27",
+      "https://cabildoemplea.es/anuncio/23686/peon-a-agricola-en-granadilla"
+    ],
+    [
       "wwr:WWR-https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer",
       "wwr",
       "WWR-https://weworkremotely.com/remote-jobs/cambridge-information-group-inc-front-end-developer",
@@ -38006,46 +38186,6 @@
       "2026-10-27",
       null,
       "https://www.gobiernodecanarias.org/boc/2026/215/3708.html"
-    ],
-    [
-      "emplea:EMP-23851",
-      "emplea",
-      "EMP-23851",
-      "Coordinador/a del departamento de obras",
-      "Alexandre Hotels",
-      "2026-10-27",
-      "2026-12-26",
-      "https://cabildoemplea.es/anuncio/23851/ingeniero-industrial"
-    ],
-    [
-      "emplea:EMP-23722",
-      "emplea",
-      "EMP-23722",
-      "Peón/a de empaquetado",
-      "Fincas Bethenalva SL",
-      "2026-10-27",
-      "2026-12-26",
-      "https://cabildoemplea.es/anuncio/23722/peon-a-de-empaquetado"
-    ],
-    [
-      "emplea:EMP-23668",
-      "emplea",
-      "EMP-23668",
-      "Peón/a agrícola",
-      "Fincas Bethengara SL",
-      "2026-10-27",
-      "2026-12-26",
-      "https://cabildoemplea.es/anuncio/23668/peon-a-agricola-en-guia-de-isora"
-    ],
-    [
-      "emplea:EMP-23686",
-      "emplea",
-      "EMP-23686",
-      "Peón/a agrícola",
-      "Fincas Bethengara SL",
-      "2026-10-27",
-      "2026-12-26",
-      "https://cabildoemplea.es/anuncio/23686/peon-a-agricola-en-granadilla"
     ],
     [
       "remotive:REM-2091135",
@@ -45714,7 +45854,7 @@
       "Data Engineer (AI & Data)",
       "CMV Consultores",
       "2026-10-08",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/data-engineer-ai-data-cmv-consultores/sql-etl/rf-65cf1509329ab31bba45"
     ],
     [
@@ -48304,7 +48444,7 @@
       "DevOps Engineer",
       "Michael Page",
       "2026-10-02",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/devops-engineer-michael-page/azure-devops-kubernetes/rf-05fc1967320bd3d15a4e"
     ],
     [
@@ -49678,6 +49818,36 @@
       "https://www.gobiernodecanarias.org/boc/2026/195/3374.html"
     ],
     [
+      "emplea:EMP-23210",
+      "emplea",
+      "EMP-23210",
+      "Técnico/a de contabilidad",
+      "HOTEL BAHIA DE ÁVALOS, S.A.",
+      "2026-09-28",
+      "2026-12-27",
+      "https://cabildoemplea.es/anuncio/23210/tecnico-de-contabilidad"
+    ],
+    [
+      "emplea:EMP-23211",
+      "emplea",
+      "EMP-23211",
+      "Cocinero/a",
+      "HOTEL BAHIA DE ÁVALOS, S.A.",
+      "2026-09-28",
+      "2026-12-27",
+      "https://cabildoemplea.es/anuncio/23211/cocinero-a-481"
+    ],
+    [
+      "emplea:EMP-23187",
+      "emplea",
+      "EMP-23187",
+      "Monitor/a deportivo/a",
+      "EBONE Servicios Educativos y Deportivos S.L.",
+      "2026-09-28",
+      "2026-12-27",
+      "https://cabildoemplea.es/anuncio/23187/monitor-a-deportivo-a-12"
+    ],
+    [
       "boe:BOE-A-2026-20025",
       "boe",
       "BOE-A-2026-20025",
@@ -50356,36 +50526,6 @@
       "2026-09-28",
       null,
       "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-09-28"
-    ],
-    [
-      "emplea:EMP-23210",
-      "emplea",
-      "EMP-23210",
-      "Técnico/a de contabilidad",
-      "HOTEL BAHIA DE ÁVALOS, S.A.",
-      "2026-09-27",
-      "2026-12-26",
-      "https://cabildoemplea.es/anuncio/23210/tecnico-de-contabilidad"
-    ],
-    [
-      "emplea:EMP-23211",
-      "emplea",
-      "EMP-23211",
-      "Cocinero/a",
-      "HOTEL BAHIA DE ÁVALOS, S.A.",
-      "2026-09-27",
-      "2026-12-26",
-      "https://cabildoemplea.es/anuncio/23211/cocinero-a-481"
-    ],
-    [
-      "emplea:EMP-23187",
-      "emplea",
-      "EMP-23187",
-      "Monitor/a deportivo/a",
-      "EBONE Servicios Educativos y Deportivos S.L.",
-      "2026-09-27",
-      "2026-12-26",
-      "https://cabildoemplea.es/anuncio/23187/monitor-a-deportivo-a-12"
     ],
     [
       "boe:BOE-A-2026-19953",
@@ -55174,7 +55314,7 @@
       "Data Engineer AWS Data Services",
       "UST",
       "2026-09-14",
-      "2026-12-26",
+      "2026-12-27",
       "https://www.tecnoempleo.com/data-engineer-aws-data-services-ust/scala-spark/rf-1f79116622ec93bdb245"
     ],
     [
@@ -59876,146 +60016,6 @@
       "2026-09-02",
       null,
       "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-09-02"
-    ],
-    [
-      "bop:BOP-SCT-2026-09-02-cbe48c8c",
-      "bop",
-      "BOP-SCT-2026-09-02-cbe48c8c",
-      "Anuncio relativo a la Resolución de Alcaldía nº 2026-0754, de 25 de agosto de 2026, que aprueba la convocatoria y batería de 100 preguntas tipo test sin respuesta, para la provisión de 23 plazas de Gerocultor/a de Instituciones Sociosanitarias (Personal Laboral Fijo), mediante el sistema de concurso-oposición, contempladas en la Oferta de Empleo Público de 2023",
-      "AYUNTAMIENTO DE VILLA DE GARAFÍA",
-      "2026-09-02",
-      null,
-      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-09-02"
-    ],
-    [
-      "bop:BOP-SCT-2026-09-02-c6ae8f23",
-      "bop",
-      "BOP-SCT-2026-09-02-c6ae8f23",
-      "Anuncio relativo a la Resolución de Alcaldía nº 2026-0760, de 26 de agosto de 2026, que aprueba la convocatoria y batería de 100 preguntas tipo test sin respuesta, para la provisión de 1 plaza de Animador/a en Servicio de Ayuda a Domicilio (Personal Laboral Fijo), mediante el sistema de concurso-oposición, contempladas en la Oferta de Empleo Público de 2023",
-      "AYUNTAMIENTO DE VILLA DE GARAFÍA",
-      "2026-09-02",
-      null,
-      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-09-02"
-    ],
-    [
-      "bop:BOP-SCT-2026-09-02-791ea5ec",
-      "bop",
-      "BOP-SCT-2026-09-02-791ea5ec",
-      "Anuncio relativo a la Resolución de Alcaldía nº 2026-0755, de 25 de agosto de 2026, que aprueba la convocatoria y batería de 100 preguntas tipo test sin respuesta, para la provisión de 9 plazas de Gerocultor/a para el Servicio de Ayuda a Domicilio Dependencia (Personal Laboral Fijo), mediante el sistema de concurso-oposición, contempladas en la Oferta de Empleo Público de 2023",
-      "AYUNTAMIENTO DE VILLA DE GARAFÍA",
-      "2026-09-02",
-      null,
-      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-09-02"
-    ],
-    [
-      "bop:BOP-SCT-2026-09-02-f6733e0f",
-      "bop",
-      "BOP-SCT-2026-09-02-f6733e0f",
-      "Anuncio relativo a la Resolución de Alcaldía nº 2026-0759, de 26 de agosto de 2026, que aprueba la convocatoria y batería de 100 preguntas tipo test sin respuesta, para la provisión de 1 plaza de Auxiliar de Geriatría en Servicio de Ayuda a Domicilio (Personal Laboral Fijo), mediante el sistema de concurso-oposición, contempladas en la Oferta de Empleo Público de 2023",
-      "AYUNTAMIENTO DE VILLA DE GARAFÍA",
-      "2026-09-02",
-      null,
-      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-09-02"
-    ],
-    [
-      "bop:BOP-SCT-2026-09-02-46cfa006",
-      "bop",
-      "BOP-SCT-2026-09-02-46cfa006",
-      "Anuncio relativo a la convocatoria de las plazas contempladas en la Oferta de Empleo Público de 2023",
-      "AYUNTAMIENTO DE VILLA DE GARAFÍA",
-      "2026-09-02",
-      null,
-      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-09-02"
-    ],
-    [
-      "bop:BOP-SCT-2026-09-02-149ab0c7",
-      "bop",
-      "BOP-SCT-2026-09-02-149ab0c7",
-      "Convocatoria de la campaña anual del Programa Turismo Social campaña 2025-2026",
-      "AYUNTAMIENTO DE VILLA DE EL SAUZAL",
-      "2026-09-02",
-      null,
-      "https://bopsantacruzdetenerife.es/bopsc2/sumario.php?codigopub=1&fecha_mas_reciente=2026-09-02"
-    ],
-    [
-      "boe:BOE-A-2026-18371",
-      "boe",
-      "BOE-A-2026-18371",
-      "Acuerdo de 28 de julio de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se convoca concurso para la provisión de puesto de trabajo en la Escuela Judicial.",
-      "Consejo General del Poder Judicial",
-      "2026-09-01",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18371"
-    ],
-    [
-      "boe:BOE-A-2026-18372",
-      "boe",
-      "BOE-A-2026-18372",
-      "Acuerdo de 28 de julio de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se convoca concurso para la provisión de puesto de trabajo en la Escuela Judicial.",
-      "Consejo General del Poder Judicial",
-      "2026-09-01",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18372"
-    ],
-    [
-      "boe:BOE-A-2026-18373",
-      "boe",
-      "BOE-A-2026-18373",
-      "Acuerdo de 28 de julio de 2026, de la Comisión Permanente del Consejo General del Poder Judicial, por el que se convoca concurso para la provisión de puesto de trabajo en el Servicio de Formación Continua en la Escuela Judicial.",
-      "Consejo General del Poder Judicial",
-      "2026-09-01",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18373"
-    ],
-    [
-      "boe:BOE-A-2026-18374",
-      "boe",
-      "BOE-A-2026-18374",
-      "Resolución de 27 de agosto de 2026, de la Subsecretaría, por la que se publica la relación de aspirantes que han aprobado la fase de oposición del proceso selectivo para el ingreso, por el sistema general de acceso libre, en la Carrera Diplomática, convocado por Resolución de 5 de diciembre de 2025.",
-      "Ministerio de Asuntos Exteriores, Unión Europea y Cooperación",
-      "2026-09-01",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18374"
-    ],
-    [
-      "boe:BOE-A-2026-18375",
-      "boe",
-      "BOE-A-2026-18375",
-      "Orden PJC/908/2026, de 25 de agosto, por la que se convocan para su provisión destinos vacantes en la Carrera Fiscal.",
-      "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
-      "2026-09-01",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18375"
-    ],
-    [
-      "boe:BOE-A-2026-18376",
-      "boe",
-      "BOE-A-2026-18376",
-      "Resolución de 24 de agosto de 2026, de la Subsecretaría, por la que se convoca concurso específico para la provisión de puestos de trabajo.",
-      "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
-      "2026-09-01",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18376"
-    ],
-    [
-      "boe:BOE-A-2026-18377",
-      "boe",
-      "BOE-A-2026-18377",
-      "Orden PJC/909/2026, de 24 de agosto, por la que se convoca el procedimiento de selección para la propuesta de una candidatura por el Reino de España a la designación de Abogado General del Tribunal de Justicia de la Unión Europea.",
-      "Ministerio de la Presidencia, Justicia y Relaciones con las Cortes",
-      "2026-09-01",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18377"
-    ],
-    [
-      "boe:BOE-A-2026-18378",
-      "boe",
-      "BOE-A-2026-18378",
-      "Resolución de 30 de julio de 2026, de la Subsecretaría, por la que se convoca la provisión de puesto de trabajo por el sistema de libre designación.",
-      "Ministerio de Hacienda",
-      "2026-09-01",
-      null,
-      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-18378"
     ]
   ]
 }
