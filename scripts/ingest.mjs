@@ -296,12 +296,13 @@ async function main() {
   }
 
   // Tope de tamaño: el corpus se sirve como JSON. Si se pasa, se conservan las
-  // publicaciones más recientes.
+  // publicaciones más recientes, y siempre las ofertas de la lista.
   const MAX_CORPUS = 6000;
   let corpusItems = [...corpusMap.values()];
   if (corpusItems.length > MAX_CORPUS) {
+    const listed = new Set(finalOffers.map((o) => o.id));
     corpusItems = corpusItems
-      .sort((a, b) => String(b.publishedAt ?? b.firstSeenAt ?? '').localeCompare(String(a.publishedAt ?? a.firstSeenAt ?? '')))
+      .sort((a, b) => Number(listed.has(b.id)) - Number(listed.has(a.id)) || String(b.publishedAt ?? b.firstSeenAt ?? '').localeCompare(String(a.publishedAt ?? a.firstSeenAt ?? '')))
       .slice(0, MAX_CORPUS);
   }
 

@@ -138,6 +138,7 @@ export const TERMS = {
   'gestion-tic': [
     ['tecnologias de la informacion y las comunicaciones', 5],
     ['tecnologias de la informacion', 4],
+    ['tecnología de la información', 4],
     ['sistemas de informacion', 4],
     ['transformacion digital', 4],
     ['administracion electronica', 4],
@@ -177,7 +178,7 @@ export const TERMS = {
 export const CORE_FAMILIES = new Set(['desarrollo', 'sistemas', 'redes', 'ciberseguridad', 'datos', 'soporte', 'gestion-tic']);
 export const RELATED_FAMILIES = new Set(['geo', 'electronica', 'docencia-tic']);
 
-export const CLASSIFIER_VERSION = 7;
+export const CLASSIFIER_VERSION = 8;
 
 /** Términos de una sola palabra que sí valen como prueba dentro del texto. */
 const BODY_SINGLE_WORDS = new Set([
@@ -272,7 +273,7 @@ export function classifyIT(title, body = '') {
   const onlyWeakInformatica =
     Object.keys(families).length === 1 &&
     families['gestion-tic'] != null &&
-    !/informatic|tecnologias de la informacion|sistemas de informacion|tic\b/.test(t);
+    !/informatic|tecnologias? de la informacion|sistemas de informacion|tic\b/.test(t);
 
   const titleFamilies = reasons.filter((r) => r.where === 'titulo');
   const coreTitle = titleFamilies.some((r) => CORE_FAMILIES.has(r.family) && r.weight >= 3);

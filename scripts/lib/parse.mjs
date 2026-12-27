@@ -30,6 +30,11 @@ export function extractPlazas(...texts) {
   return null;
 }
 
+// Categorías TIC del personal estatutario. Las convocatorias de sanidad (SCS,
+// INGESA…) reúnen decenas de categorías y nombran estas solo en un anexo.
+const STATUTORY_IT =
+  /T[eé]cnic[oa](?:\/[oa])? (?:(?:Especialista|Auxiliar) (?:de|en) Sistemas y Tecnolog[ií]as? de la Informaci[oó]n|Titulad[oa](?:\/[oa])? (?:Medi[oa]|Superior)(?:\/[oa])? en Inform[aá]tica)/gi;
+
 /**
  * Nombres de plaza tal y como los escribe la convocatoria:
  *   "plazas de Técnico/a de Grado Superior en Informática"
@@ -48,6 +53,12 @@ export function extractPlazaNames(text, limit = 8) {
   ];
   const out = [];
   const seen = new Set();
+  // Van primero para que el límite no las deje fuera.
+  for (const [name] of flat.matchAll(STATUTORY_IT)) {
+    if (seen.has(normalize(name))) continue;
+    seen.add(normalize(name));
+    out.push(name);
+  }
   const stopStart = /^(otras?|otros?|la|el|los|las|su|sus|todas?|todos?|alguna|alguno|estas?|estos?|diferentes|personal|administraciones?|consejer[ií]a|servicio|centros?|exterior|distinta|misma)\b/i;
 
   for (const re of patterns) {

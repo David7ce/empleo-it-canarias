@@ -130,6 +130,22 @@ describe('clasificación TIC', () => {
     expect(result.plazaNames.join(' ')).toContain('Informática');
   });
 
+  it('reconoce la categoría TIC en una convocatoria sanitaria con decenas de categorías', () => {
+    const title =
+      'Servicio Canario de la Salud.- Resolución por la que se convocan pruebas selectivas para personal sanitario y de gestión y servicios';
+    const others = 'plazas de Enfermera/o, plazas de Celador/a, plazas de Pinche, plazas de Matrona, plazas de Fisioterapeuta. ';
+    for (const name of [
+      'Técnica/o Especialista de Sistemas y Tecnología de la Información',
+      'Técnica/o Titulada/o Medio en Informática',
+      'Técnica/o Titulada/o Superior en Informática',
+    ]) {
+      const result = classifyOffer(title, `${others}Anexo I. Cocinera/o C1GES ${name} C1GES`);
+      expect(result.isIT).toBe(true);
+      expect(result.plazaNames).toContain(name);
+    }
+    expect(classifyOffer(title, others).isIT).toBe(false);
+  });
+
   it('descarta indicios sueltos si las plazas nombradas no son TIC', () => {
     const body =
       'Se convocan plazas de Auxiliar Administrativo. El temario incluye seguridad informática y administración electrónica. ' +

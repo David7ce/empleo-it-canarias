@@ -41,6 +41,12 @@ export const MANUAL_SOURCES = [
     whyNotIndexed: 'Cambia una vez al año y las plazas se convocan después; la convocatoria es la que se indexa vía BOC.',
   },
   {
+    label: 'Servicio Canario de la Salud (SCS) · listas de empleo',
+    url: 'https://www3.gobiernodecanarias.org/sanidad/scs/contenidoGenerico.jsp?idDocument=b66c1847-b3d7-11eb-9269-832e239ed123&idCarpeta=61e907e3-d473-11e9-9a19-e5198e027117',
+    what: 'Listas de empleo y supletorias por categoría, incluidas las de informática y sistemas, de cada gerencia sanitaria.',
+    whyNotIndexed: 'Cada lista se publica como PDFs en la página de su categoría, sin fecha de fin de plazo; las oposiciones salen en el BOC, que sí se indexa.',
+  },
+  {
     label: 'Servicio Canario de Empleo (SCE)',
     url: 'https://www.gobiernodecanarias.org/empleo/sce/',
     what: 'Ofertas de empleo privado y programas de intermediación laboral en Canarias.',
