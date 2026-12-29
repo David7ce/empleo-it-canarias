@@ -215,7 +215,7 @@ Reglas principales (`scripts/lib/classify.mjs`):
 | A mano | Lo que añade el dueño | `data/manual/offers.json`, escrito por `scripts/add-offer.mjs` |
 
 Las fuentes que se consultan a mano (Función Pública del Gobierno de Canarias,
-Oferta de Empleo Público, SCE, sede del Cabildo y buscador del Estado) están en
+Oferta de Empleo Público, listas del SCS, SCE, sede del Cabildo y buscador del Estado) están en
 la pestaña **Fuentes**, con el motivo de no estar indexadas.
 
 ## Empresas
