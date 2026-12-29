@@ -1,5 +1,7 @@
 # AGENTS.md — empleo-it-canarias
 
+Se sigue el [estándar de ingeniería](https://github.com/David7ce/AgenticHub/blob/main/STANDARDS.md); las reglas de este archivo se suman.
+
 Punto de entrada para cualquier agente que toque este repositorio. Lee también
 [`README.md`](README.md). El trabajo abierto está en el ROADMAP central de
 AgenticHub; el HANDOFF del repo es archivo.
