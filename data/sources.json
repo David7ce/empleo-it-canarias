@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T14:55:20.983Z",
+  "generatedAt": "2026-12-31T15:08:00.494Z",
   "sources": [
     {
       "id": "boe",
@@ -140,19 +140,19 @@
     }
   ],
   "report": {
-    "generatedAt": "2026-12-30T14:55:20.983Z",
+    "generatedAt": "2026-12-31T15:08:00.494Z",
     "window": {
       "days": 90,
-      "from": "2026-10-02",
-      "to": "2026-12-30"
+      "from": "2026-10-03",
+      "to": "2026-12-31"
     },
     "sources": {
       "boe": {
         "ok": true,
-        "ms": 12266,
+        "ms": 18670,
         "days": 77,
         "daysWithoutBulletin": 13,
-        "items": 2534,
+        "items": 2561,
         "itCandidates": 12,
         "textFetched": 22,
         "errors": [],
@@ -160,18 +160,18 @@
       },
       "boc": {
         "ok": true,
-        "ms": 62195,
+        "ms": 85248,
         "bulletins": 65,
-        "items": 1267,
+        "items": 1273,
         "itCandidates": 11,
-        "textFetched": 314,
+        "textFetched": 315,
         "errors": [],
         "daysWithoutBulletin": 25,
         "offers": 11
       },
       "cabildo": {
         "ok": true,
-        "ms": 2130,
+        "ms": 3114,
         "items": 32,
         "itCandidates": 4,
         "errors": [],
@@ -179,17 +179,17 @@
       },
       "bop": {
         "ok": true,
-        "ms": 43805,
+        "ms": 15329,
         "days": 41,
         "daysWithoutBulletin": 49,
-        "items": 1418,
+        "items": 1384,
         "employmentItems": 249,
         "offers": 1,
         "errors": []
       },
       "emplea": {
         "ok": true,
-        "ms": 46823,
+        "ms": 53762,
         "items": 100,
         "pages": 9,
         "details": 100,
@@ -199,15 +199,15 @@
       },
       "remotive": {
         "ok": true,
-        "ms": 108,
-        "items": 10,
-        "kept": 2,
+        "ms": 150,
+        "items": 9,
+        "kept": 1,
         "errors": [],
-        "offers": 2
+        "offers": 1
       },
       "tecnoempleo": {
         "ok": true,
-        "ms": 12087,
+        "ms": 13311,
         "items": 294,
         "pages": 20,
         "errors": [],
@@ -219,11 +219,11 @@
       },
       "wwr": {
         "ok": true,
-        "ms": 87,
+        "ms": 110,
         "items": 25,
-        "kept": 22,
+        "kept": 17,
         "errors": [],
-        "offers": 22
+        "offers": 17
       },
       "manual": {
         "ok": true,
@@ -238,6 +238,6 @@
   },
   "cache": {
     "hits": 0,
-    "misses": 701
+    "misses": 702
   }
 }
