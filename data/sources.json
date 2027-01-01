@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T15:08:00.494Z",
+  "generatedAt": "2027-01-01T15:39:23.390Z",
   "sources": [
     {
       "id": "boe",
@@ -140,19 +140,19 @@
     }
   ],
   "report": {
-    "generatedAt": "2026-12-31T15:08:00.494Z",
+    "generatedAt": "2027-01-01T15:39:23.390Z",
     "window": {
       "days": 90,
-      "from": "2026-10-03",
-      "to": "2026-12-31"
+      "from": "2026-10-04",
+      "to": "2027-01-01"
     },
     "sources": {
       "boe": {
         "ok": true,
-        "ms": 18670,
+        "ms": 19297,
         "days": 77,
         "daysWithoutBulletin": 13,
-        "items": 2561,
+        "items": 2534,
         "itCandidates": 12,
         "textFetched": 22,
         "errors": [],
@@ -160,18 +160,20 @@
       },
       "boc": {
         "ok": true,
-        "ms": 85248,
+        "ms": 94613,
         "bulletins": 65,
         "items": 1273,
         "itCandidates": 11,
         "textFetched": 315,
-        "errors": [],
+        "errors": [
+          "archivo 2027: HTTP 404 en https://www.gobiernodecanarias.org/boc/archivo/2027"
+        ],
         "daysWithoutBulletin": 25,
         "offers": 11
       },
       "cabildo": {
         "ok": true,
-        "ms": 3114,
+        "ms": 3267,
         "items": 32,
         "itCandidates": 4,
         "errors": [],
@@ -179,27 +181,27 @@
       },
       "bop": {
         "ok": true,
-        "ms": 15329,
-        "days": 41,
-        "daysWithoutBulletin": 49,
-        "items": 1384,
-        "employmentItems": 249,
+        "ms": 32457,
+        "days": 42,
+        "daysWithoutBulletin": 48,
+        "items": 1397,
+        "employmentItems": 254,
         "offers": 1,
         "errors": []
       },
       "emplea": {
         "ok": true,
-        "ms": 53762,
-        "items": 100,
-        "pages": 9,
-        "details": 100,
-        "itCandidates": 2,
+        "ms": 41814,
+        "items": 75,
+        "pages": 7,
+        "details": 75,
+        "itCandidates": 1,
         "errors": [],
-        "offers": 2
+        "offers": 1
       },
       "remotive": {
         "ok": true,
-        "ms": 150,
+        "ms": 74,
         "items": 9,
         "kept": 1,
         "errors": [],
@@ -207,7 +209,7 @@
       },
       "tecnoempleo": {
         "ok": true,
-        "ms": 13311,
+        "ms": 15115,
         "items": 294,
         "pages": 20,
         "errors": [],
@@ -219,15 +221,15 @@
       },
       "wwr": {
         "ok": true,
-        "ms": 110,
+        "ms": 96,
         "items": 25,
-        "kept": 17,
+        "kept": 13,
         "errors": [],
-        "offers": 17
+        "offers": 13
       },
       "manual": {
         "ok": true,
-        "ms": 2,
+        "ms": 5,
         "items": 0,
         "itCandidates": 0,
         "errors": [],
@@ -238,6 +240,6 @@
   },
   "cache": {
     "hits": 0,
-    "misses": 702
+    "misses": 675
   }
 }
