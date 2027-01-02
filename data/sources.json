@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T15:39:23.390Z",
+  "generatedAt": "2027-01-02T14:18:02.158Z",
   "sources": [
     {
       "id": "boe",
@@ -140,19 +140,19 @@
     }
   ],
   "report": {
-    "generatedAt": "2027-01-01T15:39:23.390Z",
+    "generatedAt": "2027-01-02T14:18:02.158Z",
     "window": {
       "days": 90,
-      "from": "2026-10-04",
-      "to": "2027-01-01"
+      "from": "2026-10-05",
+      "to": "2027-01-02"
     },
     "sources": {
       "boe": {
         "ok": true,
-        "ms": 19297,
-        "days": 77,
-        "daysWithoutBulletin": 13,
-        "items": 2534,
+        "ms": 22017,
+        "days": 78,
+        "daysWithoutBulletin": 12,
+        "items": 2543,
         "itCandidates": 12,
         "textFetched": 22,
         "errors": [],
@@ -160,7 +160,7 @@
       },
       "boc": {
         "ok": true,
-        "ms": 94613,
+        "ms": 102255,
         "bulletins": 65,
         "items": 1273,
         "itCandidates": 11,
@@ -173,7 +173,7 @@
       },
       "cabildo": {
         "ok": true,
-        "ms": 3267,
+        "ms": 14529,
         "items": 32,
         "itCandidates": 4,
         "errors": [],
@@ -181,7 +181,7 @@
       },
       "bop": {
         "ok": true,
-        "ms": 32457,
+        "ms": 33002,
         "days": 42,
         "daysWithoutBulletin": 48,
         "items": 1397,
@@ -191,7 +191,7 @@
       },
       "emplea": {
         "ok": true,
-        "ms": 41814,
+        "ms": 48575,
         "items": 75,
         "pages": 7,
         "details": 75,
@@ -201,7 +201,7 @@
       },
       "remotive": {
         "ok": true,
-        "ms": 74,
+        "ms": 112,
         "items": 9,
         "kept": 1,
         "errors": [],
@@ -209,7 +209,7 @@
       },
       "tecnoempleo": {
         "ok": true,
-        "ms": 15115,
+        "ms": 14049,
         "items": 294,
         "pages": 20,
         "errors": [],
@@ -221,15 +221,15 @@
       },
       "wwr": {
         "ok": true,
-        "ms": 96,
+        "ms": 280,
         "items": 25,
-        "kept": 13,
+        "kept": 16,
         "errors": [],
-        "offers": 13
+        "offers": 16
       },
       "manual": {
         "ok": true,
-        "ms": 5,
+        "ms": 1,
         "items": 0,
         "itCandidates": 0,
         "errors": [],
@@ -240,6 +240,6 @@
   },
   "cache": {
     "hits": 0,
-    "misses": 675
+    "misses": 676
   }
 }
